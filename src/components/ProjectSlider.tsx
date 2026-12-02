@@ -54,23 +54,23 @@ export const ProjectSlider: React.FC<ProjectSliderProps> = ({ projects, onSelect
 
   return (
     <div
-      className="relative glass-card rounded-3xl border border-purple-500/30 bg-[#090b14] overflow-hidden p-6 sm:p-10"
+      className="relative surface-card rounded-3xl border border-[#344B69] bg-[#263B58] overflow-hidden p-6 sm:p-10"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
     >
-      {/* Background Subtle Gradient Glow */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-purple-600/10 rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-cyan-600/10 rounded-full blur-[100px] pointer-events-none" />
+      {/* Background Subtle Glow */}
+      <div className="absolute top-0 right-0 w-96 h-96 bg-[#63A9FF]/10 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#B9D5F5]/10 rounded-full blur-[100px] pointer-events-none" />
 
       {/* Header controls */}
-      <div className="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+      <div className="flex items-center justify-between border-b border-[#344B69] pb-4 mb-6">
         <div className="flex items-center gap-3">
-          <span className="text-xs font-mono font-extrabold text-purple-400 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20">
+          <span className="text-xs font-mono font-extrabold text-[#63A9FF] px-3 py-1 rounded-full bg-[#101827]/75 border border-[#344B69]">
             SLIDER — {currentIndex + 1} OF {projects.length}
           </span>
-          <span className="text-xs font-mono text-cyan-400 hidden sm:inline-block">
+          <span className="text-xs font-mono text-[#B9D5F5] hidden sm:inline-block">
             {currentProject.category}
           </span>
         </div>
@@ -79,14 +79,14 @@ export const ProjectSlider: React.FC<ProjectSliderProps> = ({ projects, onSelect
         <div className="flex items-center gap-2">
           <button
             onClick={prevSlide}
-            className="p-2.5 rounded-xl glass-card border border-white/10 text-slate-300 hover:text-white hover:border-purple-500/40 transition-all focus:outline-none"
+            className="p-2.5 rounded-xl bg-[#101827]/75 border border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF] transition-all focus:outline-none cursor-pointer"
             aria-label="Previous Slide"
           >
             <ChevronLeft className="w-4 h-4" />
           </button>
           <button
             onClick={nextSlide}
-            className="p-2.5 rounded-xl glass-card border border-white/10 text-slate-300 hover:text-white hover:border-purple-500/40 transition-all focus:outline-none"
+            className="p-2.5 rounded-xl bg-[#101827]/75 border border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF] transition-all focus:outline-none cursor-pointer"
             aria-label="Next Slide"
           >
             <ChevronRight className="w-4 h-4" />
@@ -106,16 +106,16 @@ export const ProjectSlider: React.FC<ProjectSliderProps> = ({ projects, onSelect
             className="space-y-4"
           >
             <div className="flex items-center justify-between gap-2">
-              <h3 className="text-2xl sm:text-4xl font-extrabold font-display text-white hover:text-purple-300 transition-colors cursor-pointer"
+              <h3 className="text-2xl sm:text-4xl font-extrabold font-display text-[#F4F7FB] hover:text-[#8BC5FF] transition-colors cursor-pointer"
                   onClick={() => onSelectProject(currentProject)}>
                 {currentProject.title}
               </h3>
-              <span className="text-xs font-mono text-purple-400 font-bold">
+              <span className="text-xs font-mono text-[#63A9FF] font-bold">
                 {currentProject.number}
               </span>
             </div>
 
-            <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
+            <p className="text-[#B9D5F5] text-sm sm:text-base leading-relaxed">
               {currentProject.description}
             </p>
 
@@ -124,7 +124,7 @@ export const ProjectSlider: React.FC<ProjectSliderProps> = ({ projects, onSelect
               {currentProject.technologies.map((tech, idx) => (
                 <span
                   key={idx}
-                  className="text-xs font-mono px-3 py-1 rounded-xl bg-purple-950/40 border border-purple-500/30 text-purple-300"
+                  className="text-xs font-mono px-3 py-1 rounded-xl bg-[#101827]/75 border border-[#344B69] text-[#B9D5F5]"
                 >
                   {tech}
                 </span>
@@ -134,11 +134,11 @@ export const ProjectSlider: React.FC<ProjectSliderProps> = ({ projects, onSelect
         </AnimatePresence>
 
         {/* Action Controls & Pagination */}
-        <div className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 mt-6">
+        <div className="pt-6 border-t border-[#344B69] flex flex-wrap items-center justify-between gap-4 mt-6">
           <div className="flex items-center gap-3">
             <button
               onClick={() => onSelectProject(currentProject)}
-              className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-display font-bold text-xs tracking-wider shadow-lg shadow-purple-600/30 hover:scale-105 transition-all flex items-center gap-2"
+              className="px-6 py-2.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] font-display font-bold text-xs tracking-wider shadow-[0_0_24px_rgba(99,169,255,0.18)] hover:scale-105 transition-all flex items-center gap-2 cursor-pointer"
             >
               <Sparkles className="w-3.5 h-3.5" />
               <span>EXPLORE DETAILS</span>
@@ -147,7 +147,7 @@ export const ProjectSlider: React.FC<ProjectSliderProps> = ({ projects, onSelect
               href={currentProject.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2.5 rounded-xl glass-card text-slate-300 hover:text-white text-xs font-mono flex items-center gap-1.5"
+              className="px-4 py-2.5 rounded-xl bg-[#101827]/75 border border-[#344B69] hover:border-[#63A9FF] text-[#B9D5F5] hover:text-[#F4F7FB] text-xs font-mono flex items-center gap-1.5 transition-colors"
             >
               <ExternalLink className="w-3.5 h-3.5" />
               <span>LIVE SITE</span>
@@ -160,10 +160,10 @@ export const ProjectSlider: React.FC<ProjectSliderProps> = ({ projects, onSelect
               <button
                 key={idx}
                 onClick={() => setCurrentIndex(idx)}
-                className={`h-2 rounded-full transition-all duration-300 ${
+                className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
                   currentIndex === idx
-                    ? 'w-8 bg-purple-400 shadow-md shadow-purple-500/50'
-                    : 'w-2 bg-white/20 hover:bg-white/40'
+                    ? 'w-8 bg-[#63A9FF] shadow-md shadow-[#63A9FF]/40'
+                    : 'w-2 bg-[#344B69] hover:bg-[#63A9FF]/60'
                 }`}
                 aria-label={`Go to slide ${idx + 1}`}
               />

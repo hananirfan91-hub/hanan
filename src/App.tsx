@@ -9,12 +9,18 @@ import { ErrorBoundary } from './components/ErrorBoundary';
 import { OfflineIndicator } from './components/OfflineIndicator';
 import { MobileBottomNav } from './components/MobileBottomNav';
 import { AnnouncementBanner } from './components/AnnouncementBanner';
+import { SnowfallCanvas } from './components/SnowfallCanvas';
 import { applyPageSeo } from './lib/seo';
 
 import { HomePage } from './pages/HomePage';
 
 const ProjectModal = lazy(() => import('./components/ProjectModal').then((m) => ({ default: m.ProjectModal })));
 const PWAInstallModal = lazy(() => import('./components/PWAInstallModal').then((m) => ({ default: m.PWAInstallModal })));
+const PortfolioVoiceAssistant = lazy(() =>
+  import('./components/PortfolioVoiceAssistant').then((m) => ({
+    default: m.PortfolioVoiceAssistant,
+  }))
+);
 const AboutPage = lazy(() => import('./pages/AboutPage').then((m) => ({ default: m.AboutPage })));
 const SkillsPage = lazy(() => import('./pages/SkillsPage').then((m) => ({ default: m.SkillsPage })));
 const ExperiencePage = lazy(() => import('./pages/ExperiencePage').then((m) => ({ default: m.ExperiencePage })));
@@ -179,8 +185,8 @@ export default function App() {
   return (
     <ErrorBoundary>
       <SmoothLenis>
-        <div className="min-h-screen bg-[#080D1B] text-[#F8FAFC] font-sans relative overflow-x-clip selection:bg-[#3B82F6]/30 selection:text-[#F8FAFC]">
-          {/* Midnight Navy radial blue/violet ambient backdrop */}
+        <div className="min-h-screen bg-[#101827] text-[#F4F7FB] font-sans relative overflow-x-clip selection:bg-[#63A9FF]/30 selection:text-[#F4F7FB]">
+          {/* Midnight & Ice radial ambient backdrop */}
           <div
             aria-hidden="true"
             className="fixed inset-0 pointer-events-none z-0 editorial-grid-bg"
@@ -189,23 +195,25 @@ export default function App() {
             aria-hidden="true"
             className="fixed -top-48 -left-40 w-[620px] h-[620px] rounded-full pointer-events-none z-0 aurora-orb-a"
             style={{
-              background: 'radial-gradient(circle, rgba(59, 130, 246, 0.16) 0%, rgba(59, 130, 246, 0) 70%)',
+              background: 'radial-gradient(circle, rgba(99, 169, 255, 0.18) 0%, rgba(99, 169, 255, 0) 70%)',
             }}
           />
           <div
             aria-hidden="true"
             className="fixed top-1/3 -right-40 w-[560px] h-[560px] rounded-full pointer-events-none z-0 aurora-orb-b"
             style={{
-              background: 'radial-gradient(circle, rgba(139, 92, 246, 0.13) 0%, rgba(139, 92, 246, 0) 70%)',
+              background: 'radial-gradient(circle, rgba(185, 213, 245, 0.12) 0%, rgba(185, 213, 245, 0) 70%)',
             }}
           />
           <div
             aria-hidden="true"
             className="fixed -bottom-48 left-1/4 w-[520px] h-[520px] rounded-full pointer-events-none z-0 aurora-orb-a"
             style={{
-              background: 'radial-gradient(circle, rgba(59, 130, 246, 0.10) 0%, rgba(59, 130, 246, 0) 70%)',
+              background: 'radial-gradient(circle, rgba(99, 169, 255, 0.10) 0%, rgba(99, 169, 255, 0) 70%)',
             }}
           />
+
+          <SnowfallCanvas />
 
           <AnnouncementBanner />
 
@@ -257,6 +265,13 @@ export default function App() {
           <BackgroundMusicControl isPlaying={audioEnabled} onToggle={toggleAudio} disabled={audioError} />
 
           <OfflineIndicator />
+
+          <Suspense fallback={null}>
+            <PortfolioVoiceAssistant
+              onNavigate={handleNavigate}
+              onSelectProject={(p) => setSelectedProject(p)}
+            />
+          </Suspense>
 
           <Suspense fallback={null}>
             <PWAInstallModal />

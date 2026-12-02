@@ -35,7 +35,7 @@ export const ParticleCanvas: React.FC = () => {
       alpha: number;
     }> = [];
 
-    const colors = ['#8b5cf6', '#a855f7', '#38bdf8', '#c084fc', '#818cf8'];
+    const colors = ['#63A9FF', '#8BC5FF', '#B9D5F5', '#344B69', '#63A9FF'];
 
     for (let i = 0; i < particleCount; i++) {
       particles.push({
@@ -45,7 +45,7 @@ export const ParticleCanvas: React.FC = () => {
         vy: (Math.random() - 0.5) * 0.35,
         radius: Math.random() * 1.8 + 0.8,
         color: colors[Math.floor(Math.random() * colors.length)],
-        alpha: Math.random() * 0.5 + 0.2
+        alpha: Math.random() * 0.45 + 0.2
       });
     }
 
@@ -110,8 +110,8 @@ export const ParticleCanvas: React.FC = () => {
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(p2.x, p2.y);
-            ctx.strokeStyle = '#8b5cf6';
-            ctx.globalAlpha = (1 - dist / 120) * 0.15;
+            ctx.strokeStyle = '#63A9FF';
+            ctx.globalAlpha = (1 - dist / 120) * 0.14;
             ctx.lineWidth = 0.6;
             ctx.stroke();
           }
@@ -127,8 +127,8 @@ export const ParticleCanvas: React.FC = () => {
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(mouseX, mouseY);
-            ctx.strokeStyle = '#38bdf8';
-            ctx.globalAlpha = (1 - mdist / 150) * 0.25;
+            ctx.strokeStyle = '#8BC5FF';
+            ctx.globalAlpha = (1 - mdist / 150) * 0.24;
             ctx.lineWidth = 0.8;
             ctx.stroke();
           }

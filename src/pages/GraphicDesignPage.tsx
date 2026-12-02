@@ -67,19 +67,19 @@ export const GraphicDesignPage: React.FC<GraphicDesignPageProps> = ({ onNavigate
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       {/* Header */}
       <div className="space-y-4">
-        <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#94A3B8]">
-          <span className="font-semibold text-[#8B5CF6] uppercase tracking-wider">
+        <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#AAB8CA]">
+          <span className="font-semibold text-[#63A9FF] uppercase tracking-wider">
             UI/UX &amp; Visual Design
           </span>
           <span aria-hidden="true">&middot;</span>
           <span>Brand Systems &amp; Creative Assets</span>
         </div>
 
-        <h1 className="text-3xl sm:text-6xl font-black font-display text-[#F8FAFC] tracking-tight leading-tight">
+        <h1 className="text-3xl sm:text-6xl font-black font-display text-[#F4F7FB] tracking-tight leading-tight">
           UI/UX &amp; Graphic Design
         </h1>
 
-        <p className="text-[#94A3B8] text-base sm:text-lg max-w-3xl leading-relaxed">
+        <p className="text-[#B9D5F5] text-base sm:text-lg max-w-3xl leading-relaxed">
           Clean interface systems, brand identities, logos, and social graphics crafted by {PERSONAL_INFO.name} with clear typography, contrast, and responsive precision.
         </p>
 
@@ -87,14 +87,14 @@ export const GraphicDesignPage: React.FC<GraphicDesignPageProps> = ({ onNavigate
           <button
             type="button"
             onClick={() => onNavigate('contact')}
-            className="px-6 py-3 rounded-xl bg-[#8B5CF6] hover:bg-[#7C3AED] text-[#F8FAFC] font-semibold text-xs tracking-wide transition-colors inline-flex items-center gap-2 cursor-pointer"
+            className="px-6 py-3 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] font-bold text-xs tracking-wide transition-colors inline-flex items-center gap-2 cursor-pointer"
           >
             <Sparkles className="w-4 h-4" /> Discuss a Design Project
           </button>
           <button
             type="button"
             onClick={() => onNavigate('projects')}
-            className="px-6 py-3 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] text-[#F8FAFC] border border-white/[0.12] text-xs font-mono font-semibold inline-flex items-center gap-2 cursor-pointer transition-colors"
+            className="px-6 py-3 rounded-xl bg-[#263B58]/70 hover:bg-[#263B58] text-[#F4F7FB] border border-[#344B69] hover:border-[#63A9FF]/50 text-xs font-mono font-semibold inline-flex items-center gap-2 cursor-pointer transition-colors"
           >
             View Portfolio Projects <ArrowRight className="w-4 h-4" />
           </button>
@@ -103,10 +103,10 @@ export const GraphicDesignPage: React.FC<GraphicDesignPageProps> = ({ onNavigate
 
       {/* Overview */}
       <section className="surface-card rounded-3xl p-7 sm:p-10 space-y-6">
-        <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F8FAFC]">
+        <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
           Visual Clarity Across Web &amp; Social Channels
         </h2>
-        <p className="text-[#94A3B8] text-sm sm:text-base leading-relaxed max-w-4xl">
+        <p className="text-[#B9D5F5] text-sm sm:text-base leading-relaxed max-w-4xl">
           Strong visual design supports usability and credibility. From vector logos to responsive product UI kits and campus event creatives, every visual asset is designed for readability and consistency.
         </p>
 
@@ -121,9 +121,9 @@ export const GraphicDesignPage: React.FC<GraphicDesignPageProps> = ({ onNavigate
           ].map((item) => (
             <div
               key={item}
-              className="flex items-center gap-3 p-3.5 rounded-xl bg-[#0D1425]/80 border border-white/[0.1] text-[#F8FAFC]/90 text-xs font-medium"
+              className="flex items-center gap-3 p-3.5 rounded-xl bg-[#101827]/75 border border-[#344B69] text-[#F4F7FB] text-xs font-medium"
             >
-              <CheckCircle2 className="w-4 h-4 text-[#8B5CF6] shrink-0" />
+              <CheckCircle2 className="w-4 h-4 text-[#63A9FF] shrink-0" />
               <span>{item}</span>
             </div>
           ))}
@@ -134,15 +134,15 @@ export const GraphicDesignPage: React.FC<GraphicDesignPageProps> = ({ onNavigate
       <section className="space-y-8">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="space-y-1.5">
-            <span className="text-xs font-mono font-semibold text-[#8B5CF6] uppercase tracking-wider">
+            <span className="text-xs font-mono font-semibold text-[#8BC5FF] uppercase tracking-wider">
               Creative Scope
             </span>
-            <h2 className="text-2xl sm:text-4xl font-extrabold font-display text-[#F8FAFC]">
+            <h2 className="text-2xl sm:text-4xl font-extrabold font-display text-[#F4F7FB]">
               Design Services
             </h2>
           </div>
 
-          <div className="flex flex-wrap gap-1.5 bg-[#0D1425]/90 p-1.5 rounded-2xl border border-white/[0.12]">
+          <div className="flex flex-wrap gap-1.5 bg-[#101827]/90 p-1.5 rounded-2xl border border-[#344B69]">
             {[
               { id: 'ALL', label: 'All' },
               { id: 'LOGO', label: 'Logo Design' },
@@ -155,8 +155,8 @@ export const GraphicDesignPage: React.FC<GraphicDesignPageProps> = ({ onNavigate
                 onClick={() => setActiveTab(tab.id as 'ALL' | 'LOGO' | 'SOCIAL' | 'BRANDING')}
                 className={`px-4 py-1.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
                   activeTab === tab.id
-                    ? 'bg-[#8B5CF6] text-[#F8FAFC] shadow-[0_0_20px_rgba(139,92,246,0.28)]'
-                    : 'text-[#94A3B8] hover:text-[#F8FAFC]'
+                    ? 'bg-[#63A9FF] text-[#101827] font-bold shadow-[0_0_20px_rgba(99,169,255,0.22)]'
+                    : 'text-[#B9D5F5] hover:text-[#F4F7FB]'
                 }`}
               >
                 {tab.label}
@@ -173,13 +173,13 @@ export const GraphicDesignPage: React.FC<GraphicDesignPageProps> = ({ onNavigate
                 key={item.title}
                 className="surface-card surface-card-hover rounded-2xl p-6 space-y-4 group"
               >
-                <div className="w-11 h-11 rounded-xl bg-[#8B5CF6]/15 border border-[#8B5CF6]/30 flex items-center justify-center text-[#8B5CF6]">
+                <div className="w-11 h-11 rounded-xl bg-[#63A9FF]/15 border border-[#63A9FF]/30 flex items-center justify-center text-[#63A9FF]">
                   <Icon className="w-5 h-5" />
                 </div>
-                <h3 className="text-lg font-bold font-display text-[#F8FAFC] group-hover:text-[#8B5CF6] transition-colors">
+                <h3 className="text-lg font-bold font-display text-[#F4F7FB] group-hover:text-[#63A9FF] transition-colors">
                   {item.title}
                 </h3>
-                <p className="text-[#94A3B8] text-xs leading-relaxed">{item.desc}</p>
+                <p className="text-[#B9D5F5] text-xs leading-relaxed">{item.desc}</p>
               </div>
             );
           })}
@@ -189,28 +189,28 @@ export const GraphicDesignPage: React.FC<GraphicDesignPageProps> = ({ onNavigate
       {/* Bottom CTA */}
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
         <div className="space-y-4">
-          <span className="text-xs font-mono font-semibold text-[#8B5CF6] uppercase tracking-wider">
+          <span className="text-xs font-mono font-semibold text-[#8BC5FF] uppercase tracking-wider">
             Brand Identity
           </span>
-          <h3 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F8FAFC]">
+          <h3 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
             Cohesive Visual Systems That Scale
           </h3>
-          <p className="text-[#94A3B8] text-sm leading-relaxed">
+          <p className="text-[#B9D5F5] text-sm leading-relaxed">
             A cohesive visual identity ensures your website, mobile app, and social channels feel unified and trustworthy from the very first impression.
           </p>
         </div>
 
-        <div className="surface-card rounded-3xl p-8 space-y-4 border-[#8B5CF6]/30 bg-gradient-to-br from-[#8B5CF6]/10 via-white/[0.04] to-[#3B82F6]/10">
-          <h3 className="text-xl font-bold font-display text-[#F8FAFC]">
+        <div className="surface-card rounded-3xl p-8 space-y-4 border-[#63A9FF]/35 bg-gradient-to-br from-[#263B58] via-[#1B2B44] to-[#101827]">
+          <h3 className="text-xl font-bold font-display text-[#F4F7FB]">
             Need UI/UX or Brand Design Support?
           </h3>
-          <p className="text-[#94A3B8] text-xs sm:text-sm leading-relaxed">
+          <p className="text-[#B9D5F5] text-xs sm:text-sm leading-relaxed">
             Get in touch with {PERSONAL_INFO.name} via email or social channels to discuss brand kits, product UI design, or social visual packages.
           </p>
           <button
             type="button"
             onClick={() => onNavigate('contact')}
-            className="w-full py-3.5 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-[#F8FAFC] font-semibold text-xs tracking-wide transition-colors flex items-center justify-center gap-2 cursor-pointer"
+            className="w-full py-3.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] font-bold text-xs tracking-wide transition-colors flex items-center justify-center gap-2 cursor-pointer"
           >
             Discuss Your Design Project <ArrowRight className="w-4 h-4" />
           </button>

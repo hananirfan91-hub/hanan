@@ -52,13 +52,13 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
       {/* Header Overview */}
       <div className="space-y-4">
-        <span className="text-xs font-mono font-semibold text-[#3B82F6] uppercase tracking-wider block">
+        <span className="text-xs font-mono font-semibold text-[#63A9FF] uppercase tracking-wider block">
           Portfolio Work &amp; Case Studies
         </span>
-        <h1 className="text-4xl sm:text-6xl font-black font-display text-[#F8FAFC] tracking-tight">
+        <h1 className="text-4xl sm:text-6xl font-black font-display text-[#F4F7FB] tracking-tight">
           Projects &amp; Digital Products
         </h1>
-        <p className="text-[#94A3B8] text-base sm:text-lg max-w-3xl leading-relaxed">
+        <p className="text-[#B9D5F5] text-base sm:text-lg max-w-3xl leading-relaxed">
           Live software applications, sports media platforms, SaaS utilities, AI guides, and search-engineered websites built by {PERSONAL_INFO.name}.
         </p>
 
@@ -71,17 +71,17 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
               className="surface-card surface-card-hover p-5 rounded-2xl text-left flex flex-col justify-between cursor-pointer group"
             >
               <div className="space-y-2.5">
-                <div className="w-10 h-10 rounded-xl bg-[#3B82F6]/15 border border-[#3B82F6]/30 flex items-center justify-center text-[#3B82F6]">
+                <div className="w-10 h-10 rounded-xl bg-[#101827] border border-[#344B69] flex items-center justify-center text-[#63A9FF]">
                   <Code2 className="w-5 h-5" />
                 </div>
-                <h2 className="text-lg font-bold font-display text-[#F8FAFC] group-hover:text-[#3B82F6] transition-colors">
+                <h2 className="text-lg font-bold font-display text-[#F4F7FB] group-hover:text-[#8BC5FF] transition-colors">
                   Web Development
                 </h2>
-                <p className="text-xs text-[#94A3B8] leading-relaxed">
+                <p className="text-xs text-[#B9D5F5] leading-relaxed">
                   Full-stack React, Next.js, TypeScript, and WordPress engineering.
                 </p>
               </div>
-              <div className="pt-4 flex items-center gap-1 text-xs font-mono font-semibold text-[#3B82F6]">
+              <div className="pt-4 flex items-center gap-1 text-xs font-mono font-semibold text-[#63A9FF] group-hover:text-[#8BC5FF]">
                 <span>View Web Development</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </div>
@@ -93,17 +93,17 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
               className="surface-card surface-card-hover p-5 rounded-2xl text-left flex flex-col justify-between cursor-pointer group"
             >
               <div className="space-y-2.5">
-                <div className="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400">
+                <div className="w-10 h-10 rounded-xl bg-[#101827] border border-[#344B69] flex items-center justify-center text-[#63A9FF]">
                   <SearchCheck className="w-5 h-5" />
                 </div>
-                <h2 className="text-lg font-bold font-display text-[#F8FAFC] group-hover:text-emerald-400 transition-colors">
+                <h2 className="text-lg font-bold font-display text-[#F4F7FB] group-hover:text-[#8BC5FF] transition-colors">
                   SEO, AEO &amp; GEO
                 </h2>
-                <p className="text-xs text-[#94A3B8] leading-relaxed">
+                <p className="text-xs text-[#B9D5F5] leading-relaxed">
                   Technical SEO, answer engine structure, keyword clustering, and content strategy.
                 </p>
               </div>
-              <div className="pt-4 flex items-center gap-1 text-xs font-mono font-semibold text-emerald-400">
+              <div className="pt-4 flex items-center gap-1 text-xs font-mono font-semibold text-[#63A9FF] group-hover:text-[#8BC5FF]">
                 <span>View Search Strategy</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </div>
@@ -115,17 +115,17 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
               className="surface-card surface-card-hover p-5 rounded-2xl text-left flex flex-col justify-between cursor-pointer group"
             >
               <div className="space-y-2.5">
-                <div className="w-10 h-10 rounded-xl bg-[#8B5CF6]/15 border border-[#8B5CF6]/30 flex items-center justify-center text-[#8B5CF6]">
+                <div className="w-10 h-10 rounded-xl bg-[#101827] border border-[#344B69] flex items-center justify-center text-[#63A9FF]">
                   <Palette className="w-5 h-5" />
                 </div>
-                <h2 className="text-lg font-bold font-display text-[#F8FAFC] group-hover:text-[#8B5CF6] transition-colors">
+                <h2 className="text-lg font-bold font-display text-[#F4F7FB] group-hover:text-[#8BC5FF] transition-colors">
                   UI/UX &amp; Graphic Design
                 </h2>
-                <p className="text-xs text-[#94A3B8] leading-relaxed">
+                <p className="text-xs text-[#B9D5F5] leading-relaxed">
                   Clean visual systems, brand assets, and responsive product layouts.
                 </p>
               </div>
-              <div className="pt-4 flex items-center gap-1 text-xs font-mono font-semibold text-[#8B5CF6]">
+              <div className="pt-4 flex items-center gap-1 text-xs font-mono font-semibold text-[#63A9FF] group-hover:text-[#8BC5FF]">
                 <span>View Design Capabilities</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </div>
@@ -139,23 +139,23 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
         <MotionReveal>
           <SpotlightCard
             onClick={() => onSelectProject(flagshipProject)}
-            className="rounded-3xl p-6 sm:p-10 border-[#3B82F6]/30 bg-gradient-to-br from-[#3B82F6]/10 via-white/[0.04] to-[#8B5CF6]/10 group"
+            className="rounded-3xl p-6 sm:p-10 border-[#344B69] bg-gradient-to-br from-[#263B58] via-[#1B2B44] to-[#101827] group"
           >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#94A3B8]">
-                <span className="font-bold text-[#3B82F6]">
+              <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#AAB8CA]">
+                <span className="font-bold text-[#63A9FF]">
                   Flagship Venture &bull; {flagshipProject.number}
                 </span>
                 <span aria-hidden="true">&middot;</span>
-                <span className="text-[#8B5CF6] font-semibold">{flagshipProject.category}</span>
+                <span className="text-[#8BC5FF] font-semibold">{flagshipProject.category}</span>
               </div>
 
-              <h2 className="text-3xl sm:text-5xl font-black font-display text-[#F8FAFC] group-hover:text-[#3B82F6] transition-colors">
+              <h2 className="text-3xl sm:text-5xl font-black font-display text-[#F4F7FB] group-hover:text-[#8BC5FF] transition-colors">
                 {flagshipProject.title}
               </h2>
 
-              <p className="text-[#94A3B8] text-sm sm:text-base leading-relaxed">
+              <p className="text-[#B9D5F5] text-sm sm:text-base leading-relaxed">
                 {flagshipProject.description}
               </p>
 
@@ -163,7 +163,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
                 {flagshipProject.technologies.map((tech) => (
                   <span
                     key={tech}
-                    className="text-xs font-mono px-3 py-1 rounded-lg bg-[#0D1425]/85 border border-white/[0.12] text-[#F8FAFC]"
+                    className="text-xs font-mono px-3 py-1 rounded-lg bg-[#101827] border border-[#344B69] text-[#B9D5F5]"
                   >
                     {tech}
                   </span>
@@ -171,7 +171,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
               </div>
 
               <div className="pt-3 flex flex-wrap items-center gap-3">
-                <span className="px-5 py-2.5 rounded-xl bg-[#3B82F6] text-[#F8FAFC] font-semibold text-xs tracking-wide inline-flex items-center gap-2 shadow-[0_0_24px_rgba(59,130,246,0.22)]">
+                <span className="px-5 py-2.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] font-bold text-xs tracking-wide inline-flex items-center gap-2 shadow-[0_0_24px_rgba(99,169,255,0.18)]">
                   <Sparkles className="w-4 h-4" /> View Project Details
                 </span>
                 <a
@@ -179,7 +179,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={(e) => e.stopPropagation()}
-                  className="px-4 py-2.5 rounded-xl bg-white/[0.05] border border-white/[0.12] text-[#F8FAFC] hover:border-[#3B82F6]/50 hover:bg-white/[0.09] text-xs font-mono font-semibold inline-flex items-center gap-1.5 transition-colors"
+                  className="px-4 py-2.5 rounded-xl bg-[#101827]/75 border border-[#344B69] text-[#F4F7FB] hover:border-[#63A9FF] hover:bg-[#263B58] text-xs font-mono font-semibold inline-flex items-center gap-1.5 transition-colors"
                 >
                   <ExternalLink className="w-3.5 h-3.5" /> Visit Live Site
                 </a>
@@ -187,13 +187,13 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
             </div>
 
             <div className="lg:col-span-5">
-              <div className="p-6 rounded-2xl bg-[#0D1425]/85 border border-white/[0.12] space-y-3 font-mono text-xs">
-                <div className="text-[#3B82F6] font-bold uppercase tracking-wider">Key Highlights</div>
-                <ul className="text-[#94A3B8] space-y-2">
+              <div className="p-6 rounded-2xl bg-[#101827]/85 border border-[#344B69] space-y-3 font-mono text-xs">
+                <div className="text-[#63A9FF] font-bold uppercase tracking-wider">Key Highlights</div>
+                <ul className="text-[#B9D5F5] space-y-2">
                   {flagshipProject.features.slice(0, 5).map((feat) => (
                     <li key={feat} className="flex items-start gap-2">
-                      <span className="text-[#3B82F6] font-bold">&bull;</span>
-                      <span className="text-[#F8FAFC]/90">{feat}</span>
+                      <span className="text-[#63A9FF] font-bold">&bull;</span>
+                      <span className="text-[#F4F7FB]">{feat}</span>
                     </li>
                   ))}
                 </ul>
@@ -206,16 +206,16 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
 
       {/* Free Tools Hub Banner */}
       <MotionReveal>
-        <div className="surface-card rounded-3xl p-6 sm:p-10 bg-[#0D1425]/70">
+        <div className="surface-card rounded-3xl p-6 sm:p-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             <div className="lg:col-span-8 space-y-2.5">
-              <span className="text-xs font-mono font-semibold text-[#3B82F6] uppercase tracking-wider">
+              <span className="text-xs font-mono font-semibold text-[#63A9FF] uppercase tracking-wider">
                 Browser Utility Suite
               </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F8FAFC]">
+              <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
                 Free Tools Hub — Client-Side Web Utilities
               </h2>
-              <p className="text-xs sm:text-sm text-[#94A3B8] leading-relaxed">
+              <p className="text-xs sm:text-sm text-[#B9D5F5] leading-relaxed">
                 Browser utilities including JSON Formatting, Base64 encoding, Text Case Conversion, Word Counting, and Password Generation that execute directly inside your browser without backend storage.
               </p>
             </div>
@@ -224,7 +224,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
                 href="https://freetoolshub1.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-[#F8FAFC] font-semibold text-xs tracking-wide transition-colors inline-flex items-center gap-2 shadow-[0_0_24px_rgba(59,130,246,0.2)]"
+                className="px-6 py-3 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] font-bold text-xs tracking-wide transition-colors inline-flex items-center gap-2 shadow-[0_0_24px_rgba(99,169,255,0.18)]"
               >
                 <span>Open Free Tools Hub</span>
                 <ExternalLink className="w-4 h-4" />
@@ -243,17 +243,17 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
               key={f.id}
               type="button"
               onClick={() => setSelectedFilter(f.id)}
-              className={`relative px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
+              className={`relative px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 selectedFilter === f.id
-                  ? 'text-[#F8FAFC]'
-                  : 'text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-white/[0.06]'
+                  ? 'text-[#101827] font-bold'
+                  : 'text-[#B9D5F5] hover:text-[#F4F7FB] hover:bg-[#101827]/60'
               }`}
             >
               {selectedFilter === f.id && (
                 <motion.span
                   layoutId="projects-active-filter"
                   transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                  className="absolute inset-0 rounded-xl bg-[#3B82F6] shadow-[0_0_20px_rgba(59,130,246,0.28)] -z-10"
+                  className="absolute inset-0 rounded-xl bg-[#63A9FF] shadow-[0_0_20px_rgba(99,169,255,0.22)] -z-10"
                 />
               )}
               <span className="relative z-10">{f.label}</span>
@@ -262,14 +262,14 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
         </div>
 
         <div className="relative w-full md:w-72">
-          <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-[#94A3B8]" />
+          <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-[#AAB8CA]" />
           <input
             type="text"
             aria-label="Search projects"
             placeholder="Search projects or stack..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full bg-[#0D1425]/90 border border-white/[0.12] rounded-xl pl-9 pr-4 py-2 text-xs text-[#F8FAFC] placeholder-[#94A3B8]/70 focus:outline-none focus:border-[#3B82F6]"
+            className="w-full bg-[#101827] border border-[#344B69] rounded-xl pl-9 pr-4 py-2 text-xs text-[#F4F7FB] placeholder-[#AAB8CA]/75 focus:outline-none focus:border-[#63A9FF]"
           />
         </div>
         </div>
@@ -279,14 +279,14 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
       <MotionReveal>
       {filteredProjects.length === 0 ? (
         <div className="surface-card rounded-3xl p-10 text-center space-y-3">
-          <p className="text-sm font-semibold text-[#F8FAFC]">No projects match your current filter.</p>
+          <p className="text-sm font-semibold text-[#F4F7FB]">No projects match your current filter.</p>
           <button
             type="button"
             onClick={() => {
               setSelectedFilter('ALL');
               setSearchQuery('');
             }}
-            className="px-4 py-2 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-[#F8FAFC] text-xs font-semibold cursor-pointer"
+            className="px-4 py-2 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] text-xs font-bold cursor-pointer"
           >
             Reset Filters
           </button>
@@ -313,20 +313,20 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
 
                 <div>
                   <div className="flex items-center justify-between mb-4 text-xs font-mono">
-                    <span className="font-extrabold text-[#3B82F6]">
+                    <span className="font-extrabold text-[#63A9FF]">
                       {project.number}
                     </span>
-                    <span className="text-[11px] text-[#94A3B8] truncate max-w-[70%] text-right">
+                    <span className="text-[11px] text-[#AAB8CA] truncate max-w-[70%] text-right">
                       {project.category}
                     </span>
                   </div>
 
                   {project.image && (
                     <div
-                      className={`h-44 rounded-2xl overflow-hidden border border-white/[0.12] mb-4 ${
+                      className={`h-44 rounded-2xl overflow-hidden border border-[#344B69] mb-4 ${
                         project.preserveAspectRatio
-                          ? 'bg-[#0D1425] flex items-center justify-center p-4'
-                          : 'bg-[#0D1425]'
+                          ? 'bg-[#101827] flex items-center justify-center p-4'
+                          : 'bg-[#101827]'
                       }`}
                     >
                       <img
@@ -353,11 +353,11 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
                     </div>
                   )}
 
-                  <h3 className="text-xl font-bold font-display text-[#F8FAFC] group-hover:text-[#3B82F6] transition-colors mb-2.5">
+                  <h3 className="text-xl font-bold font-display text-[#F4F7FB] group-hover:text-[#8BC5FF] transition-colors mb-2.5">
                     {project.title}
                   </h3>
 
-                  <p className="text-[#94A3B8] text-xs leading-relaxed line-clamp-3 mb-5">
+                  <p className="text-[#B9D5F5] text-xs leading-relaxed line-clamp-3 mb-5">
                     {project.description}
                   </p>
                 </div>
@@ -367,15 +367,15 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
                     {project.technologies.map((tech) => (
                       <span
                         key={tech}
-                        className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-white/[0.04] border border-white/[0.1] text-[#94A3B8]"
+                        className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-[#101827]/75 border border-[#344B69] text-[#B9D5F5]"
                       >
                         {tech}
                       </span>
                     ))}
                   </div>
 
-                  <div className="flex items-center justify-between pt-4 border-t border-white/[0.1]">
-                    <span className="text-xs font-mono font-semibold text-[#3B82F6] group-hover:text-[#F8FAFC] transition-colors">
+                  <div className="flex items-center justify-between pt-4 border-t border-[#344B69]">
+                    <span className="text-xs font-mono font-semibold text-[#63A9FF] group-hover:text-[#8BC5FF] transition-colors">
                       View Details
                     </span>
                     <a
@@ -384,7 +384,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
                       rel="noopener noreferrer"
                       onClick={(e) => e.stopPropagation()}
                       aria-label={`Open ${project.title} live site`}
-                      className="p-2 rounded-xl bg-white/[0.05] hover:bg-[#3B82F6] text-[#94A3B8] hover:text-[#F8FAFC] border border-white/[0.1] transition-colors"
+                      className="p-2 rounded-xl bg-[#101827]/75 hover:bg-[#63A9FF] text-[#B9D5F5] hover:text-[#101827] border border-[#344B69] hover:border-[#63A9FF] transition-colors"
                     >
                       <ExternalLink className="w-4 h-4" />
                     </a>
@@ -400,26 +400,26 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
       {/* Architecture Standards */}
       <MotionReveal>
         <div className="surface-card rounded-3xl p-7 sm:p-10 space-y-6">
-          <div className="flex items-center gap-2 text-xs font-mono font-semibold text-[#3B82F6] uppercase tracking-wider">
+          <div className="flex items-center gap-2 text-xs font-mono font-semibold text-[#63A9FF] uppercase tracking-wider">
             <Layers className="w-4 h-4" /> Engineering Principles
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F8FAFC]">
+          <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
             Architecture &amp; Quality Approach
           </h2>
-          <p className="text-[#94A3B8] text-sm sm:text-base leading-relaxed max-w-4xl">
+          <p className="text-[#B9D5F5] text-sm sm:text-base leading-relaxed max-w-4xl">
             Every project is built around modular TypeScript components, mobile-first layouts, clean asset loading, and semantic markup for reliable performance across browsers and mobile webviews.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 font-mono text-xs text-[#94A3B8]">
-            <div className="p-4 rounded-2xl bg-[#0D1425]/80 border border-white/[0.1] space-y-1">
-              <span className="text-[#3B82F6] font-bold block">Frontend Engineering</span>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 font-mono text-xs text-[#B9D5F5]">
+            <div className="p-4 rounded-2xl bg-[#101827]/80 border border-[#344B69] space-y-1">
+              <span className="text-[#63A9FF] font-bold block">Frontend Engineering</span>
               <span>React, Next.js, TypeScript, Tailwind CSS, and accessible navigation.</span>
             </div>
-            <div className="p-4 rounded-2xl bg-[#0D1425]/80 border border-white/[0.1] space-y-1">
-              <span className="text-emerald-400 font-bold block">Data &amp; Auth</span>
+            <div className="p-4 rounded-2xl bg-[#101827]/80 border border-[#344B69] space-y-1">
+              <span className="text-[#8BC5FF] font-bold block">Data &amp; Auth</span>
               <span>Supabase PostgreSQL, Firebase Firestore, and validated REST workflows.</span>
             </div>
-            <div className="p-4 rounded-2xl bg-[#0D1425]/80 border border-white/[0.1] space-y-1">
-              <span className="text-[#8B5CF6] font-bold block">Search &amp; Speed</span>
+            <div className="p-4 rounded-2xl bg-[#101827]/80 border border-[#344B69] space-y-1">
+              <span className="text-[#63A9FF] font-bold block">Search &amp; Speed</span>
               <span>Semantic HTML, JSON-LD Schema, AEO/GEO structuring, and fast loading.</span>
             </div>
           </div>
@@ -428,11 +428,11 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
 
       {/* Call to Action */}
       <MotionReveal delay={0.05}>
-        <div className="surface-card rounded-3xl p-8 sm:p-12 border-[#3B82F6]/30 text-center space-y-5 bg-gradient-to-br from-[#3B82F6]/10 via-white/[0.04] to-[#8B5CF6]/10">
-          <h2 className="text-2xl sm:text-4xl font-extrabold font-display text-[#F8FAFC]">
+        <div className="surface-card rounded-3xl p-8 sm:p-12 border-[#344B69] text-center space-y-5 bg-gradient-to-br from-[#263B58] via-[#1B2B44] to-[#101827]">
+          <h2 className="text-2xl sm:text-4xl font-extrabold font-display text-[#F4F7FB]">
             Have a Web App, AI Feature, or SEO Project in Mind?
           </h2>
-          <p className="text-xs sm:text-sm text-[#94A3B8] max-w-xl mx-auto leading-relaxed">
+          <p className="text-xs sm:text-sm text-[#B9D5F5] max-w-xl mx-auto leading-relaxed">
             Connect with {PERSONAL_INFO.name} to discuss custom web development, AI workflows, or technical search optimization.
           </p>
           <div className="pt-1">
@@ -440,7 +440,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
               <button
                 type="button"
                 onClick={() => onNavigate('contact')}
-                className="px-7 py-3.5 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-[#F8FAFC] font-semibold text-sm inline-flex items-center gap-2 transition-colors cursor-pointer"
+                className="px-7 py-3.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] font-bold text-sm inline-flex items-center gap-2 transition-colors cursor-pointer"
               >
                 <span>Start a Conversation</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -448,7 +448,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onSelectProject, onN
             ) : (
               <a
                 href={`mailto:${PERSONAL_INFO.email}`}
-                className="px-7 py-3.5 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-[#F8FAFC] font-semibold text-sm inline-flex items-center gap-2 transition-colors"
+                className="px-7 py-3.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] font-bold text-sm inline-flex items-center gap-2 transition-colors"
               >
                 <span>Start a Conversation</span>
                 <ArrowUpRight className="w-4 h-4" />

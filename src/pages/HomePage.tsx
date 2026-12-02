@@ -147,15 +147,15 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-7 space-y-6"
           >
-            <div className="flex flex-wrap items-center gap-2 text-[#3B82F6] font-mono text-xs font-semibold">
+            <div className="flex flex-wrap items-center gap-2 text-[#63A9FF] font-mono text-xs font-semibold">
               <MapPin className="w-3.5 h-3.5" />
               <span>{PERSONAL_INFO.location}</span>
-              <span aria-hidden="true" className="text-[#94A3B8]/50">&middot;</span>
-              <span className="text-[#94A3B8]">BSCS 5th Semester &bull; CGPA 3.65</span>
+              <span aria-hidden="true" className="text-[#AAB8CA]/60">&middot;</span>
+              <span className="text-[#B9D5F5]">BSCS 5th Semester &bull; CGPA 3.65</span>
             </div>
 
             <div className="space-y-3">
-              <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black font-display tracking-tight text-[#F8FAFC] leading-[1.05]">
+              <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black font-display tracking-tight text-[#F4F7FB] leading-[1.05]">
                 {PERSONAL_INFO.name}
               </h1>
               <div className="min-h-[2.25rem] sm:min-h-[2.5rem] flex items-center overflow-hidden">
@@ -166,7 +166,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     animate={{ opacity: 1, y: 0 }}
                     exit={shouldReduceMotion ? undefined : { opacity: 0, y: -10 }}
                     transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
-                    className="text-lg sm:text-2xl font-bold bg-gradient-to-r from-[#3B82F6] via-[#60A5FA] to-[#8B5CF6] bg-clip-text text-transparent font-display"
+                    className="text-lg sm:text-2xl font-bold bg-gradient-to-r from-[#63A9FF] via-[#8BC5FF] to-[#B9D5F5] bg-clip-text text-transparent font-display"
                   >
                     {HERO_ROLES[roleIndex]}
                   </motion.p>
@@ -180,14 +180,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     onClick={() => setRoleIndex(idx)}
                     aria-label={`Show role ${idx + 1}`}
                     className={`h-1.5 rounded-full transition-all cursor-pointer ${
-                      roleIndex === idx ? 'w-5 bg-[#3B82F6]' : 'w-1.5 bg-white/[0.25]'
+                      roleIndex === idx ? 'w-5 bg-[#63A9FF]' : 'w-1.5 bg-[#344B69]'
                     }`}
                   />
                 ))}
               </div>
             </div>
 
-            <p className="text-[#94A3B8] text-base sm:text-lg leading-relaxed max-w-2xl">
+            <p className="text-[#B9D5F5] text-base sm:text-lg leading-relaxed max-w-2xl">
               {PERSONAL_INFO.bioSummary}
             </p>
 
@@ -198,7 +198,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                 whileHover={shouldReduceMotion ? undefined : { y: -2 }}
                 whileTap={shouldReduceMotion ? undefined : { scale: 0.97 }}
                 onClick={() => onNavigate('projects')}
-                className="group px-6 py-3.5 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-[#F8FAFC] font-semibold text-sm shadow-[0_0_28px_rgba(59,130,246,0.28)] transition-all inline-flex items-center gap-2 cursor-pointer"
+                className="group px-6 py-3.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] font-bold text-sm shadow-[0_0_24px_rgba(99,169,255,0.18)] transition-all inline-flex items-center gap-2 cursor-pointer"
               >
                 <span>Explore Projects</span>
                 <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -208,18 +208,18 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                 whileHover={shouldReduceMotion ? undefined : { y: -2 }}
                 whileTap={shouldReduceMotion ? undefined : { scale: 0.97 }}
                 onClick={() => onNavigate('contact')}
-                className="px-6 py-3.5 rounded-xl bg-white/[0.05] border border-white/[0.14] hover:border-[#3B82F6]/50 hover:bg-white/[0.08] text-[#F8FAFC] font-semibold text-sm transition-all inline-flex items-center gap-2 cursor-pointer"
+                className="px-6 py-3.5 rounded-xl bg-[#263B58]/80 border border-[#344B69] hover:border-[#63A9FF] hover:bg-[#263B58] text-[#F4F7FB] font-semibold text-sm transition-all inline-flex items-center gap-2 cursor-pointer"
               >
                 <span>Direct Contact</span>
               </motion.button>
             </div>
 
             {/* Clean Typographic Highlights */}
-            <div className="pt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-mono text-[#94A3B8]">
+            <div className="pt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-mono text-[#AAB8CA]">
               <span>Founder &amp; AI Developer — The Sports Room</span>
-              <span aria-hidden="true" className="text-white/25">&middot;</span>
+              <span aria-hidden="true" className="text-[#344B69]">&middot;</span>
               <span>ACM KFUEIT Dev Team Head</span>
-              <span aria-hidden="true" className="text-white/25">&middot;</span>
+              <span aria-hidden="true" className="text-[#344B69]">&middot;</span>
               <span>Ambassador of D&apos;Educationist</span>
             </div>
           </motion.div>
@@ -231,10 +231,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
             transition={{ duration: 0.45, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-5"
           >
-            <SpotlightCard className="rounded-3xl p-6 sm:p-7 border-[#3B82F6]/25">
+            <SpotlightCard className="rounded-3xl p-6 sm:p-7 border-[#344B69]">
               <div className="space-y-5">
                 <div className="flex items-center gap-4">
-                  <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border border-[#3B82F6]/40 shadow-[0_0_24px_rgba(59,130,246,0.18)] shrink-0 bg-[#0D1425] group/avatar">
+                  <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border border-[#63A9FF]/50 shadow-[0_0_24px_rgba(99,169,255,0.18)] shrink-0 bg-[#101827] group/avatar">
                     <img
                       src="/avatar.webp"
                       alt="Hanan Irfan — Developer & SEO Specialist"
@@ -253,39 +253,39 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     />
                   </div>
                   <div className="space-y-1">
-                    <div className="text-xs font-mono text-[#3B82F6] font-semibold">Verified Profile</div>
-                    <h2 className="text-xl font-extrabold font-display text-[#F8FAFC]">
+                    <div className="text-xs font-mono text-[#63A9FF] font-semibold">Verified Profile</div>
+                    <h2 className="text-xl font-extrabold font-display text-[#F4F7FB]">
                       {PERSONAL_INFO.name}
                     </h2>
-                    <p className="text-xs text-[#94A3B8]">
+                    <p className="text-xs text-[#B9D5F5]">
                       {PERSONAL_INFO.education.degree} &bull; KFUEIT
                     </p>
                   </div>
                 </div>
 
-                <div className="border-t border-white/[0.1] pt-4 space-y-2.5 text-xs">
+                <div className="border-t border-[#344B69] pt-4 space-y-2.5 text-xs">
                   <div className="flex items-center justify-between py-1 gap-2">
-                    <span className="text-[#94A3B8] font-mono">Academic Standing</span>
-                    <span className="font-semibold text-[#F8FAFC] text-right">5th Semester (CGPA 3.65)</span>
+                    <span className="text-[#AAB8CA] font-mono">Academic Standing</span>
+                    <span className="font-semibold text-[#F4F7FB] text-right">5th Semester (CGPA 3.65)</span>
                   </div>
-                  <div className="flex items-center justify-between py-1 border-t border-white/[0.08] gap-2">
-                    <span className="text-[#94A3B8] font-mono">Founder Role</span>
+                  <div className="flex items-center justify-between py-1 border-t border-[#344B69]/70 gap-2">
+                    <span className="text-[#AAB8CA] font-mono">Founder Role</span>
                     <a
                       href="https://thesportsroom.online"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-semibold text-[#3B82F6] hover:underline inline-flex items-center gap-1"
+                      className="font-semibold text-[#63A9FF] hover:text-[#8BC5FF] hover:underline inline-flex items-center gap-1"
                     >
                       The Sports Room <ExternalLink className="w-3 h-3" />
                     </a>
                   </div>
-                  <div className="flex items-center justify-between py-1 border-t border-white/[0.08] gap-2">
-                    <span className="text-[#94A3B8] font-mono">Campus Leadership</span>
-                    <span className="font-semibold text-[#F8FAFC] text-right">ACM Dev Head &bull; D&apos;Educationist</span>
+                  <div className="flex items-center justify-between py-1 border-t border-[#344B69]/70 gap-2">
+                    <span className="text-[#AAB8CA] font-mono">Campus Leadership</span>
+                    <span className="font-semibold text-[#F4F7FB] text-right">ACM Dev Head &bull; D&apos;Educationist</span>
                   </div>
-                  <div className="flex items-center justify-between py-1 border-t border-white/[0.08] gap-2">
-                    <span className="text-[#94A3B8] font-mono">Core Focus</span>
-                    <span className="font-semibold text-[#F8FAFC] text-right">AI Dev &bull; Full-Stack &bull; SEO/AEO/GEO</span>
+                  <div className="flex items-center justify-between py-1 border-t border-[#344B69]/70 gap-2">
+                    <span className="text-[#AAB8CA] font-mono">Core Focus</span>
+                    <span className="font-semibold text-[#F4F7FB] text-right">AI Dev &bull; Full-Stack &bull; SEO/AEO/GEO</span>
                   </div>
                 </div>
 
@@ -294,7 +294,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     href={PERSONAL_INFO.socials.github.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3.5 py-2 rounded-xl bg-white/[0.05] border border-white/[0.1] hover:border-[#3B82F6]/50 hover:text-[#3B82F6] text-[#F8FAFC] text-xs font-medium transition-colors"
+                    className="px-3.5 py-2 rounded-xl bg-[#101827]/75 border border-[#344B69] hover:border-[#63A9FF] hover:text-[#8BC5FF] text-[#F4F7FB] text-xs font-medium transition-colors"
                   >
                     GitHub
                   </a>
@@ -302,7 +302,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     href={PERSONAL_INFO.socials.linkedin.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3.5 py-2 rounded-xl bg-white/[0.05] border border-white/[0.1] hover:border-[#3B82F6]/50 hover:text-[#3B82F6] text-[#F8FAFC] text-xs font-medium transition-colors"
+                    className="px-3.5 py-2 rounded-xl bg-[#101827]/75 border border-[#344B69] hover:border-[#63A9FF] hover:text-[#8BC5FF] text-[#F4F7FB] text-xs font-medium transition-colors"
                   >
                     LinkedIn
                   </a>
@@ -310,7 +310,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     href={PERSONAL_INFO.socials.x.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3.5 py-2 rounded-xl bg-white/[0.05] border border-white/[0.1] hover:border-[#3B82F6]/50 hover:text-[#3B82F6] text-[#F8FAFC] text-xs font-medium transition-colors"
+                    className="px-3.5 py-2 rounded-xl bg-[#101827]/75 border border-[#344B69] hover:border-[#63A9FF] hover:text-[#8BC5FF] text-[#F4F7FB] text-xs font-medium transition-colors"
                   >
                     X (@hananirfan91)
                   </a>
@@ -318,7 +318,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     href={PERSONAL_INFO.socials.instagram.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3.5 py-2 rounded-xl bg-white/[0.05] border border-white/[0.1] hover:border-[#3B82F6]/50 hover:text-[#3B82F6] text-[#F8FAFC] text-xs font-medium transition-colors"
+                    className="px-3.5 py-2 rounded-xl bg-[#101827]/75 border border-[#344B69] hover:border-[#63A9FF] hover:text-[#8BC5FF] text-[#F4F7FB] text-xs font-medium transition-colors"
                   >
                     Instagram
                   </a>
@@ -332,42 +332,42 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
         <MotionReveal delay={0.08}>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             <SpotlightCard className="rounded-2xl p-5 space-y-1.5">
-              <div className="text-2xl sm:text-3xl font-black font-mono text-[#F8FAFC]">
+              <div className="text-2xl sm:text-3xl font-black font-mono text-[#F4F7FB]">
                 <AnimatedStat target={3.65} decimals={2} />
-                <span className="text-xs text-[#94A3B8] font-normal ml-1">/ 4.00</span>
+                <span className="text-xs text-[#AAB8CA] font-normal ml-1">/ 4.00</span>
               </div>
-              <div className="text-xs font-semibold text-[#3B82F6]">BSCS CGPA &bull; 5th Sem</div>
-              <p className="text-[11px] text-[#94A3B8]">KFUEIT Dean&apos;s Honor Roll</p>
+              <div className="text-xs font-semibold text-[#63A9FF]">BSCS CGPA &bull; 5th Sem</div>
+              <p className="text-[11px] text-[#B9D5F5]">KFUEIT Dean&apos;s Honor Roll</p>
             </SpotlightCard>
 
             <SpotlightCard
               onClick={() => onNavigate('projects')}
               className="rounded-2xl p-5 space-y-1.5"
             >
-              <div className="text-2xl sm:text-3xl font-black font-mono text-[#F8FAFC]">
+              <div className="text-2xl sm:text-3xl font-black font-mono text-[#F4F7FB]">
                 <AnimatedStat target={PROJECTS.length} suffix="+" />
               </div>
-              <div className="text-xs font-semibold text-[#8B5CF6]">Live Digital Products</div>
-              <p className="text-[11px] text-[#94A3B8]">Web Apps, SaaS, AI &amp; Media</p>
+              <div className="text-xs font-semibold text-[#8BC5FF]">Live Digital Products</div>
+              <p className="text-[11px] text-[#B9D5F5]">Web Apps, SaaS, AI &amp; Media</p>
             </SpotlightCard>
 
             <SpotlightCard className="rounded-2xl p-5 space-y-1.5">
-              <div className="text-2xl sm:text-3xl font-black font-mono text-[#F8FAFC]">
+              <div className="text-2xl sm:text-3xl font-black font-mono text-[#F4F7FB]">
                 <AnimatedStat target={GOOGLE_AI_BADGES.length + 4} />
               </div>
-              <div className="text-xs font-semibold text-emerald-400">Honors &amp; AI Credentials</div>
-              <p className="text-[11px] text-[#94A3B8]">Google, Coursera &amp; University</p>
+              <div className="text-xs font-semibold text-[#63A9FF]">Honors &amp; AI Credentials</div>
+              <p className="text-[11px] text-[#B9D5F5]">Google, Coursera &amp; University</p>
             </SpotlightCard>
 
             <SpotlightCard
               onClick={() => onNavigate('experience')}
               className="rounded-2xl p-5 space-y-1.5"
             >
-              <div className="text-2xl sm:text-3xl font-black font-mono text-[#F8FAFC]">
+              <div className="text-2xl sm:text-3xl font-black font-mono text-[#F4F7FB]">
                 <AnimatedStat target={3} />
               </div>
-              <div className="text-xs font-semibold text-[#3B82F6]">Leadership Roles</div>
-              <p className="text-[11px] text-[#94A3B8]">The Sports Room, ACM &amp; Ambassador</p>
+              <div className="text-xs font-semibold text-[#8BC5FF]">Leadership Roles</div>
+              <p className="text-[11px] text-[#B9D5F5]">The Sports Room, ACM &amp; Ambassador</p>
             </SpotlightCard>
           </div>
         </MotionReveal>
@@ -375,13 +375,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
         {/* Mobile-only 3-Column Quick Practice Strip (App-Style Layout) */}
         <div className="lg:hidden space-y-3 pt-1">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-extrabold font-display text-[#F8FAFC] tracking-tight">
+            <h2 className="text-sm font-extrabold font-display text-[#F4F7FB] tracking-tight">
               Explore by Practice
             </h2>
             <button
               type="button"
               onClick={() => onNavigate('services')}
-              className="text-[11px] font-mono font-semibold text-[#3B82F6] cursor-pointer"
+              className="text-[11px] font-mono font-semibold text-[#63A9FF] hover:text-[#8BC5FF] cursor-pointer"
             >
               View All
             </button>
@@ -390,12 +390,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
             <button
               type="button"
               onClick={() => onNavigate('web-development')}
-              className="surface-card rounded-2xl p-2.5 text-center space-y-2 hover:border-[#3B82F6]/45 transition-colors cursor-pointer"
+              className="surface-card rounded-2xl p-2.5 text-center space-y-2 hover:border-[#63A9FF] transition-colors cursor-pointer"
             >
-              <div className="aspect-square rounded-xl bg-[#3B82F6]/12 border border-[#3B82F6]/25 flex items-center justify-center text-[#3B82F6]">
+              <div className="aspect-square rounded-xl bg-[#101827] border border-[#344B69] flex items-center justify-center text-[#63A9FF]">
                 <Code2 className="w-6 h-6" />
               </div>
-              <span className="block text-[11px] font-bold text-[#F8FAFC] truncate">
+              <span className="block text-[11px] font-bold text-[#F4F7FB] truncate">
                 Web Dev
               </span>
             </button>
@@ -403,12 +403,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
             <button
               type="button"
               onClick={() => onNavigate('seo-expert')}
-              className="surface-card rounded-2xl p-2.5 text-center space-y-2 hover:border-[#3B82F6]/45 transition-colors cursor-pointer"
+              className="surface-card rounded-2xl p-2.5 text-center space-y-2 hover:border-[#63A9FF] transition-colors cursor-pointer"
             >
-              <div className="aspect-square rounded-xl bg-emerald-500/12 border border-emerald-400/25 flex items-center justify-center text-emerald-400">
+              <div className="aspect-square rounded-xl bg-[#101827] border border-[#344B69] flex items-center justify-center text-[#8BC5FF]">
                 <SearchCheck className="w-6 h-6" />
               </div>
-              <span className="block text-[11px] font-bold text-[#F8FAFC] truncate">
+              <span className="block text-[11px] font-bold text-[#F4F7FB] truncate">
                 SEO &amp; GEO
               </span>
             </button>
@@ -416,12 +416,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
             <button
               type="button"
               onClick={() => onNavigate('graphic-design')}
-              className="surface-card rounded-2xl p-2.5 text-center space-y-2 hover:border-[#3B82F6]/45 transition-colors cursor-pointer"
+              className="surface-card rounded-2xl p-2.5 text-center space-y-2 hover:border-[#63A9FF] transition-colors cursor-pointer"
             >
-              <div className="aspect-square rounded-xl bg-[#8B5CF6]/12 border border-[#8B5CF6]/25 flex items-center justify-center text-[#8B5CF6]">
+              <div className="aspect-square rounded-xl bg-[#101827] border border-[#344B69] flex items-center justify-center text-[#B9D5F5]">
                 <Palette className="w-6 h-6" />
               </div>
-              <span className="block text-[11px] font-bold text-[#F8FAFC] truncate">
+              <span className="block text-[11px] font-bold text-[#F4F7FB] truncate">
                 UI Design
               </span>
             </button>
@@ -439,14 +439,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
       >
         <MotionReveal>
           <div className="space-y-3">
-            <div className="flex items-center gap-2 text-[#8B5CF6] font-mono text-xs font-semibold uppercase tracking-wider">
+            <div className="flex items-center gap-2 text-[#63A9FF] font-mono text-xs font-semibold uppercase tracking-wider">
               <Award className="w-4 h-4" />
               <span>Honors, Awards &amp; Credentials</span>
             </div>
-            <h3 id="recognition-certifications-heading" className="text-3xl sm:text-4xl font-black font-display text-[#F8FAFC] tracking-tight">
+            <h3 id="recognition-certifications-heading" className="text-3xl sm:text-4xl font-black font-display text-[#F4F7FB] tracking-tight">
               Recognition &amp; Certifications
             </h3>
-            <p className="text-[#94A3B8] text-sm sm:text-base max-w-3xl leading-relaxed">
+            <p className="text-[#B9D5F5] text-sm sm:text-base max-w-3xl leading-relaxed">
               A collection of my academic achievements and professional certifications, reflecting my commitment to continuous learning, technical growth, and academic excellence.
             </p>
           </div>
@@ -466,7 +466,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                       fallbackImage: '/images/certificates/deans-honor-certificate-2026.png',
                     })
                   }
-                  className="relative group/img overflow-hidden rounded-2xl border border-white/[0.14] bg-[#0D1425] cursor-pointer aspect-[3/4] max-h-80 mx-auto flex items-center justify-center"
+                  className="relative group/img overflow-hidden rounded-2xl border border-[#344B69] bg-[#101827] cursor-pointer aspect-[3/4] max-h-80 mx-auto flex items-center justify-center"
                 >
                   <picture className="block w-full h-full">
                     <source srcSet="/images/certificates/deans-honor-certificate-2026.webp" type="image/webp" />
@@ -487,37 +487,37 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                       className="w-full h-full object-contain p-1.5 group-hover/img:scale-[1.03] transition-transform duration-300"
                     />
                   </picture>
-                  <div className="absolute inset-0 bg-[#080D1B]/75 opacity-0 group-hover/img:opacity-100 transition-opacity flex flex-col items-center justify-center gap-1.5 text-[#F8FAFC] text-xs font-semibold p-4 text-center">
-                    <ZoomIn className="w-5 h-5 text-[#3B82F6]" />
+                  <div className="absolute inset-0 bg-[#101827]/78 opacity-0 group-hover/img:opacity-100 transition-opacity flex flex-col items-center justify-center gap-1.5 text-[#F4F7FB] text-xs font-semibold p-4 text-center">
+                    <ZoomIn className="w-5 h-5 text-[#63A9FF]" />
                     <span>View Full Certificate</span>
                   </div>
                 </div>
               </div>
 
               <div className="lg:col-span-7 space-y-4">
-                <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#94A3B8]">
-                  <span className="text-[#3B82F6] font-semibold">Latest Achievement</span>
+                <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#AAB8CA]">
+                  <span className="text-[#63A9FF] font-semibold">Latest Achievement</span>
                   <span aria-hidden="true">&middot;</span>
                   <span>November 2026</span>
                 </div>
 
                 <div className="space-y-2">
-                  <div className="flex items-center gap-2 text-xs font-mono text-[#8B5CF6] font-semibold">
+                  <div className="flex items-center gap-2 text-xs font-mono text-[#8BC5FF] font-semibold">
                     <Award className="w-4 h-4" />
                     <span>Academic Excellence &bull; KFUEIT</span>
                   </div>
-                  <h4 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F8FAFC]">
+                  <h4 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
                     Dean&apos;s Honor Certificate
                   </h4>
-                  <p className="text-[#94A3B8] text-sm leading-relaxed">
+                  <p className="text-[#B9D5F5] text-sm leading-relaxed">
                     Received in recognition of achieving a good CGPA in a single semester. Awarded to{' '}
-                    <strong className="text-[#F8FAFC]">Abdul Hanan Irfan</strong> by the{' '}
-                    <strong className="text-[#F8FAFC]">Faculty of Information Technology</strong> at Khwaja Fareed University of Engineering and Information Technology (KFUEIT).
+                    <strong className="text-[#F4F7FB]">Abdul Hanan Irfan</strong> by the{' '}
+                    <strong className="text-[#F4F7FB]">Faculty of Information Technology</strong> at Khwaja Fareed University of Engineering and Information Technology (KFUEIT).
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-white/[0.1] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
-                  <span className="text-[#94A3B8] font-medium">KFUEIT &bull; BS Computer Science</span>
+                <div className="pt-4 border-t border-[#344B69] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+                  <span className="text-[#AAB8CA] font-medium">KFUEIT &bull; BS Computer Science</span>
                   <button
                     type="button"
                     onClick={() =>
@@ -528,7 +528,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                         fallbackImage: '/images/certificates/deans-honor-certificate-2026.png',
                       })
                     }
-                    className="text-[#3B82F6] hover:text-[#F8FAFC] font-semibold inline-flex items-center gap-1 cursor-pointer transition-colors"
+                    className="text-[#63A9FF] hover:text-[#8BC5FF] font-semibold inline-flex items-center gap-1 cursor-pointer transition-colors"
                   >
                     <span>View Certificate</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
@@ -553,7 +553,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                       pdfUrl: '/assets/aistudio/Coursera_X7TCM4MBEUWP_694dbd0c.pdf',
                     })
                   }
-                  className="relative group/img overflow-hidden rounded-2xl border border-white/[0.14] bg-[#0D1425] cursor-pointer aspect-[4/3] max-h-80 mx-auto flex items-center justify-center"
+                  className="relative group/img overflow-hidden rounded-2xl border border-[#344B69] bg-[#101827] cursor-pointer aspect-[4/3] max-h-80 mx-auto flex items-center justify-center"
                 >
                   <img
                     src="/images/certificates/google-ai-professional-certificate-2026.png"
@@ -565,36 +565,36 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-contain p-1.5 group-hover/img:scale-[1.03] transition-transform duration-300"
                   />
-                  <div className="absolute inset-0 bg-[#080D1B]/75 opacity-0 group-hover/img:opacity-100 transition-opacity flex flex-col items-center justify-center gap-1.5 text-[#F8FAFC] text-xs font-semibold p-4 text-center">
-                    <ZoomIn className="w-5 h-5 text-[#3B82F6]" />
+                  <div className="absolute inset-0 bg-[#101827]/78 opacity-0 group-hover/img:opacity-100 transition-opacity flex flex-col items-center justify-center gap-1.5 text-[#F4F7FB] text-xs font-semibold p-4 text-center">
+                    <ZoomIn className="w-5 h-5 text-[#63A9FF]" />
                     <span>View Full Certificate</span>
                   </div>
                 </div>
               </div>
 
               <div className="lg:col-span-7 space-y-4">
-                <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#94A3B8]">
-                  <span className="text-[#3B82F6] font-semibold">8-Course Specialization</span>
+                <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#AAB8CA]">
+                  <span className="text-[#63A9FF] font-semibold">8-Course Specialization</span>
                   <span aria-hidden="true">&middot;</span>
                   <span>16 Nov 2026</span>
                 </div>
 
                 <div className="space-y-2">
-                  <div className="flex items-center gap-2 text-xs font-mono text-[#8B5CF6] font-semibold">
+                  <div className="flex items-center gap-2 text-xs font-mono text-[#8BC5FF] font-semibold">
                     <Cpu className="w-4 h-4" />
                     <span>Google Career Certificates &bull; Coursera</span>
                   </div>
-                  <h4 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F8FAFC]">
+                  <h4 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
                     Google AI Professional Certificate
                   </h4>
-                  <p className="text-[#94A3B8] text-sm leading-relaxed">
-                    Awarded to <strong className="text-[#F8FAFC]">Abdul Hanan Irfan</strong> by{' '}
-                    <strong className="text-[#F8FAFC]">Google &amp; Coursera</strong> after completing all 8 courses covering AI Fundamentals, Brainstorming &amp; Planning, Research &amp; Insights, Writing &amp; Communicating, Content Creation, Data Analysis, App Building, and App Deployment.
+                  <p className="text-[#B9D5F5] text-sm leading-relaxed">
+                    Awarded to <strong className="text-[#F4F7FB]">Abdul Hanan Irfan</strong> by{' '}
+                    <strong className="text-[#F4F7FB]">Google &amp; Coursera</strong> after completing all 8 courses covering AI Fundamentals, Brainstorming &amp; Planning, Research &amp; Insights, Writing &amp; Communicating, Content Creation, Data Analysis, App Building, and App Deployment.
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-white/[0.1] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
-                  <span className="text-[#94A3B8] font-medium">Credential ID: X7TCM4MBEUWP</span>
+                <div className="pt-4 border-t border-[#344B69] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+                  <span className="text-[#AAB8CA] font-medium">Credential ID: X7TCM4MBEUWP</span>
                   <div className="flex flex-wrap items-center gap-4">
                     <button
                       type="button"
@@ -608,7 +608,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                           pdfUrl: '/assets/aistudio/Coursera_X7TCM4MBEUWP_694dbd0c.pdf',
                         })
                       }
-                      className="text-[#3B82F6] hover:text-[#F8FAFC] font-semibold inline-flex items-center gap-1 cursor-pointer"
+                      className="text-[#63A9FF] hover:text-[#8BC5FF] font-semibold inline-flex items-center gap-1 cursor-pointer"
                     >
                       <span>View</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
@@ -617,7 +617,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                       href="/assets/aistudio/Coursera_X7TCM4MBEUWP_694dbd0c.pdf"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[#F8FAFC] hover:text-[#3B82F6] font-semibold inline-flex items-center gap-1"
+                      className="text-[#F4F7FB] hover:text-[#8BC5FF] font-semibold inline-flex items-center gap-1"
                     >
                       <span>Open PDF</span>
                       <FileText className="w-3.5 h-3.5" />
@@ -625,7 +625,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     <a
                       href="/assets/aistudio/Coursera_X7TCM4MBEUWP_694dbd0c.pdf"
                       download="Hanan_Irfan_Google_AI_Certificate.pdf"
-                      className="text-[#94A3B8] hover:text-[#F8FAFC] font-semibold inline-flex items-center gap-1"
+                      className="text-[#B9D5F5] hover:text-[#F4F7FB] font-semibold inline-flex items-center gap-1"
                     >
                       <span>Save</span>
                       <Download className="w-3.5 h-3.5" />
@@ -634,7 +634,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                       href="https://coursera.org/verify/professional-cert/X7TCM4MBEUWP"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[#8B5CF6] hover:text-[#F8FAFC] font-semibold inline-flex items-center gap-1"
+                      className="text-[#63A9FF] hover:text-[#8BC5FF] font-semibold inline-flex items-center gap-1"
                     >
                       <span>Verify</span>
                       <ExternalLink className="w-3.5 h-3.5" />
@@ -644,12 +644,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
               </div>
             </div>
 
-            <div className="mt-7 pt-6 border-t border-white/[0.1] space-y-4">
+            <div className="mt-7 pt-6 border-t border-[#344B69] space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="text-xs font-mono text-[#F8FAFC] font-bold uppercase tracking-wider">
+                <span className="text-xs font-mono text-[#F4F7FB] font-bold uppercase tracking-wider">
                   Earned Google AI &amp; Coursera Course Badges
                 </span>
-                <span className="text-xs font-mono text-[#94A3B8]">
+                <span className="text-xs font-mono text-[#AAB8CA]">
                   {GOOGLE_AI_BADGES.length} Verified Badges &amp; Certificates
                 </span>
               </div>
@@ -658,11 +658,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                 {GOOGLE_AI_BADGES.map((badge) => (
                   <div
                     key={badge.title}
-                    className="rounded-2xl p-3 sm:p-3.5 border border-white/[0.12] bg-[#0D1425]/70 hover:border-[#3B82F6]/45 transition-colors flex flex-col justify-between gap-2.5 sm:gap-3"
+                    className="rounded-2xl p-3 sm:p-3.5 border border-[#344B69] bg-[#101827]/75 hover:border-[#63A9FF] transition-colors flex flex-col justify-between gap-2.5 sm:gap-3"
                   >
                     <div className="space-y-2.5">
-                      <div className="flex items-center justify-between gap-1 text-[10px] font-mono text-[#94A3B8]">
-                        <span className="text-[#3B82F6] font-semibold truncate">{badge.type}</span>
+                      <div className="flex items-center justify-between gap-1 text-[10px] font-mono text-[#AAB8CA]">
+                        <span className="text-[#63A9FF] font-semibold truncate">{badge.type}</span>
                         <span className="shrink-0">{badge.date}</span>
                       </div>
 
@@ -676,7 +676,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                             verifyUrl: badge.verifyUrl,
                           })
                         }
-                        className="relative overflow-hidden rounded-xl border border-white/[0.1] bg-[#080D1B] cursor-pointer aspect-[4/3] flex items-center justify-center p-1.5 group/badge"
+                        className="relative overflow-hidden rounded-xl border border-[#344B69] bg-[#101827] cursor-pointer aspect-[4/3] flex items-center justify-center p-1.5 group/badge"
                       >
                         <picture className="block w-full h-full">
                           {badge.image.endsWith('.webp') && (
@@ -701,12 +701,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                         </picture>
                       </div>
 
-                      <h5 className="text-xs font-bold font-display text-[#F8FAFC] leading-snug">
+                      <h5 className="text-xs font-bold font-display text-[#F4F7FB] leading-snug">
                         {badge.title}
                       </h5>
                     </div>
 
-                    <div className="pt-2 border-t border-white/[0.08] flex items-center justify-between text-[11px] font-mono">
+                    <div className="pt-2 border-t border-[#344B69]/75 flex items-center justify-between text-[11px] font-mono">
                       <button
                         type="button"
                         onClick={() =>
@@ -718,7 +718,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                             verifyUrl: badge.verifyUrl,
                           })
                         }
-                        className="text-[#3B82F6] hover:underline inline-flex items-center gap-0.5 cursor-pointer"
+                        className="text-[#63A9FF] hover:text-[#8BC5FF] hover:underline inline-flex items-center gap-0.5 cursor-pointer"
                       >
                         <span>View</span>
                         <ArrowUpRight className="w-3 h-3" />
@@ -727,7 +727,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                         href={badge.verifyUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[#8B5CF6] hover:underline inline-flex items-center gap-0.5"
+                        className="text-[#B9D5F5] hover:text-[#8BC5FF] hover:underline inline-flex items-center gap-0.5"
                       >
                         <span>Verify</span>
                         <ExternalLink className="w-3 h-3" />
@@ -742,8 +742,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
           {/* 3. ACM KFUEIT Certificate of Appreciation */}
           <article className="surface-card surface-card-hover rounded-3xl p-6 flex flex-col justify-between space-y-4">
             <div className="space-y-4">
-              <div className="flex items-center justify-between gap-2 text-xs font-mono text-[#94A3B8]">
-                <span className="text-[#3B82F6] font-semibold">Web Developer</span>
+              <div className="flex items-center justify-between gap-2 text-xs font-mono text-[#AAB8CA]">
+                <span className="text-[#63A9FF] font-semibold">Web Developer</span>
                 <span>Session 2025–26</span>
               </div>
 
@@ -756,7 +756,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     fallbackImage: '/certificate.jpg',
                   })
                 }
-                className="relative group/img overflow-hidden rounded-2xl border border-white/[0.12] bg-[#0D1425] cursor-pointer aspect-[4/3] flex items-center justify-center"
+                className="relative group/img overflow-hidden rounded-2xl border border-[#344B69] bg-[#101827] cursor-pointer aspect-[4/3] flex items-center justify-center"
               >
                 <picture className="block w-full h-full">
                   <source srcSet="/certificate.webp" type="image/webp" />
@@ -780,17 +780,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
               </div>
 
               <div className="space-y-1.5">
-                <h4 className="text-lg font-bold font-display text-[#F8FAFC]">
+                <h4 className="text-lg font-bold font-display text-[#F4F7FB]">
                   Certificate of Appreciation — ACM KFUEIT
                 </h4>
-                <p className="text-[#94A3B8] text-xs sm:text-sm leading-relaxed">
-                  Presented to <strong className="text-[#F8FAFC]">Abdul Hanan Irfan</strong> for dedication and contributions as Web Developer for <strong className="text-[#F8FAFC]">ACM KFUEIT</strong> during session 2025–26.
+                <p className="text-[#B9D5F5] text-xs sm:text-sm leading-relaxed">
+                  Presented to <strong className="text-[#F4F7FB]">Abdul Hanan Irfan</strong> for dedication and contributions as Web Developer for <strong className="text-[#F4F7FB]">ACM KFUEIT</strong> during session 2025–26.
                 </p>
               </div>
             </div>
 
-            <div className="pt-4 border-t border-white/[0.1] flex items-center justify-between text-xs font-mono">
-              <span className="text-[#94A3B8] truncate pr-2">ACM KFUEIT Chapter</span>
+            <div className="pt-4 border-t border-[#344B69] flex items-center justify-between text-xs font-mono">
+              <span className="text-[#AAB8CA] truncate pr-2">ACM KFUEIT Chapter</span>
               <button
                 type="button"
                 onClick={() =>
@@ -801,7 +801,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     fallbackImage: '/certificate.jpg',
                   })
                 }
-                className="text-[#3B82F6] hover:underline font-semibold inline-flex items-center gap-1 shrink-0 cursor-pointer"
+                className="text-[#63A9FF] hover:text-[#8BC5FF] hover:underline font-semibold inline-flex items-center gap-1 shrink-0 cursor-pointer"
               >
                 <span>View</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
@@ -812,8 +812,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
           {/* 4. Nayi Manzil Web Development Certificate */}
           <article className="surface-card surface-card-hover rounded-3xl p-6 flex flex-col justify-between space-y-4">
             <div className="space-y-4">
-              <div className="flex items-center justify-between gap-2 text-xs font-mono text-[#94A3B8]">
-                <span className="text-[#8B5CF6] font-semibold">Program Completion</span>
+              <div className="flex items-center justify-between gap-2 text-xs font-mono text-[#AAB8CA]">
+                <span className="text-[#8BC5FF] font-semibold">Program Completion</span>
                 <span>Web Development</span>
               </div>
 
@@ -826,7 +826,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     fallbackImage: '/assets/aistudio/NM-CCC-2026-KBJNSFEG5E_page-0001_3ed9f65f.jpg',
                   })
                 }
-                className="relative group/img overflow-hidden rounded-2xl border border-white/[0.12] bg-[#0D1425] cursor-pointer aspect-[4/3] flex items-center justify-center"
+                className="relative group/img overflow-hidden rounded-2xl border border-[#344B69] bg-[#101827] cursor-pointer aspect-[4/3] flex items-center justify-center"
               >
                 <picture className="block w-full h-full">
                   <source srcSet="/abdul-hanan-irfan-nayi-manzil-web-development-certificate.webp" type="image/webp" />
@@ -850,17 +850,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
               </div>
 
               <div className="space-y-1.5">
-                <h4 className="text-lg font-bold font-display text-[#F8FAFC]">
+                <h4 className="text-lg font-bold font-display text-[#F4F7FB]">
                   Web Development Certificate — Nayi Manzil
                 </h4>
-                <p className="text-[#94A3B8] text-xs sm:text-sm leading-relaxed">
-                  Awarded to <strong className="text-[#F8FAFC]">Abdul Hanan Irfan</strong> upon completing the Nayi Manzil Web Development curriculum and practical projects.
+                <p className="text-[#B9D5F5] text-xs sm:text-sm leading-relaxed">
+                  Awarded to <strong className="text-[#F4F7FB]">Abdul Hanan Irfan</strong> upon completing the Nayi Manzil Web Development curriculum and practical projects.
                 </p>
               </div>
             </div>
 
-            <div className="pt-4 border-t border-white/[0.1] flex items-center justify-between text-xs font-mono">
-              <span className="text-[#94A3B8]">Nayi Manzil</span>
+            <div className="pt-4 border-t border-[#344B69] flex items-center justify-between text-xs font-mono">
+              <span className="text-[#AAB8CA]">Nayi Manzil</span>
               <button
                 type="button"
                 onClick={() =>
@@ -871,7 +871,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     fallbackImage: '/assets/aistudio/NM-CCC-2026-KBJNSFEG5E_page-0001_3ed9f65f.jpg',
                   })
                 }
-                className="text-[#3B82F6] hover:underline font-semibold inline-flex items-center gap-1 cursor-pointer"
+                className="text-[#63A9FF] hover:text-[#8BC5FF] hover:underline font-semibold inline-flex items-center gap-1 cursor-pointer"
               >
                 <span>View</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
@@ -882,8 +882,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
           {/* 5. D'Educationist Ambassador */}
           <article className="md:col-span-2 lg:col-span-1 surface-card surface-card-hover rounded-3xl p-6 flex flex-col justify-between space-y-4">
             <div className="space-y-4">
-              <div className="flex items-center justify-between gap-2 text-xs font-mono text-[#94A3B8]">
-                <span className="text-[#3B82F6] font-semibold inline-flex items-center gap-1">
+              <div className="flex items-center justify-between gap-2 text-xs font-mono text-[#AAB8CA]">
+                <span className="text-[#63A9FF] font-semibold inline-flex items-center gap-1">
                   <GraduationCap className="w-3.5 h-3.5" /> Campus Role
                 </span>
                 <span>KFUEIT Campus</span>
@@ -898,7 +898,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     fallbackImage: '/deducationist-ambassador.jpg',
                   })
                 }
-                className="relative group/img overflow-hidden rounded-2xl border border-white/[0.12] bg-[#0D1425] cursor-pointer aspect-[4/3] flex items-center justify-center"
+                className="relative group/img overflow-hidden rounded-2xl border border-[#344B69] bg-[#101827] cursor-pointer aspect-[4/3] flex items-center justify-center"
               >
                 <picture className="block w-full h-full">
                   <source srcSet="/deducationist-ambassador.webp" type="image/webp" />
@@ -922,17 +922,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
               </div>
 
               <div className="space-y-1.5">
-                <h4 className="text-lg font-bold font-display text-[#F8FAFC]">
+                <h4 className="text-lg font-bold font-display text-[#F4F7FB]">
                   Ambassador of D&apos;Educationist @ KFUEIT
                 </h4>
-                <p className="text-[#94A3B8] text-xs sm:text-sm leading-relaxed">
-                  Representing D&apos;Educationist across the <strong className="text-[#F8FAFC]">KFUEIT</strong> community, sharing academic guidance and global study pathways with students.
+                <p className="text-[#B9D5F5] text-xs sm:text-sm leading-relaxed">
+                  Representing D&apos;Educationist across the <strong className="text-[#F4F7FB]">KFUEIT</strong> community, sharing academic guidance and global study pathways with students.
                 </p>
               </div>
             </div>
 
-            <div className="pt-4 border-t border-white/[0.1] flex items-center justify-between text-xs font-mono">
-              <span className="text-[#94A3B8]">D&apos;Educationist &bull; KFUEIT</span>
+            <div className="pt-4 border-t border-[#344B69] flex items-center justify-between text-xs font-mono">
+              <span className="text-[#AAB8CA]">D&apos;Educationist &bull; KFUEIT</span>
               <button
                 type="button"
                 onClick={() =>
@@ -943,7 +943,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                     fallbackImage: '/deducationist-ambassador.jpg',
                   })
                 }
-                className="text-[#3B82F6] hover:underline font-semibold inline-flex items-center gap-1 cursor-pointer"
+                className="text-[#63A9FF] hover:text-[#8BC5FF] hover:underline font-semibold inline-flex items-center gap-1 cursor-pointer"
               >
                 <span>View</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
@@ -965,7 +965,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 onClick={() => setActiveCertificate(null)}
-                className="fixed inset-0 bg-[#040712]/80 backdrop-blur-md"
+                className="fixed inset-0 bg-[#101827]/85 backdrop-blur-md"
               />
 
               <motion.div
@@ -973,30 +973,30 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.97, y: 16 }}
                 transition={{ type: 'spring', damping: 28, stiffness: 320 }}
-                className="relative w-full max-w-4xl bg-[#0D1425]/92 backdrop-blur-2xl border border-white/[0.14] rounded-3xl p-6 sm:p-8 shadow-2xl z-10 max-h-[92vh] overflow-y-auto text-[#F8FAFC]"
+                className="relative w-full max-w-4xl bg-[#263B58]/95 backdrop-blur-2xl border border-[#344B69] rounded-3xl p-6 sm:p-8 shadow-2xl z-10 max-h-[92vh] overflow-y-auto text-[#F4F7FB]"
               >
                 <button
                   type="button"
                   onClick={() => setActiveCertificate(null)}
-                  className="absolute top-5 right-5 p-2 rounded-full bg-white/[0.06] border border-white/[0.12] text-[#94A3B8] hover:bg-white/[0.12] hover:text-[#F8FAFC] transition-colors cursor-pointer"
+                  className="absolute top-5 right-5 p-2 rounded-full bg-[#101827]/70 border border-[#344B69] text-[#B9D5F5] hover:bg-[#101827] hover:text-[#F4F7FB] transition-colors cursor-pointer"
                   aria-label="Close certificate modal"
                 >
                   <X className="w-5 h-5" />
                 </button>
 
                 <div className="space-y-1 mb-4 pr-10">
-                  <span className="text-xs font-mono text-[#3B82F6] font-semibold uppercase tracking-wider">
+                  <span className="text-xs font-mono text-[#63A9FF] font-semibold uppercase tracking-wider">
                     Verified Credential
                   </span>
-                  <h3 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F8FAFC]">
+                  <h3 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
                     {activeCertificate.title}
                   </h3>
                   {activeCertificate.subtitle && (
-                    <p className="text-xs font-mono text-[#94A3B8]">{activeCertificate.subtitle}</p>
+                    <p className="text-xs font-mono text-[#AAB8CA]">{activeCertificate.subtitle}</p>
                   )}
                 </div>
 
-                <div className="rounded-2xl overflow-hidden border border-white/[0.12] bg-[#080D1B] p-2 flex items-center justify-center max-h-[68vh]">
+                <div className="rounded-2xl overflow-hidden border border-[#344B69] bg-[#101827] p-2 flex items-center justify-center max-h-[68vh]">
                   <img
                     src={activeCertificate.image}
                     alt={activeCertificate.title}
@@ -1012,14 +1012,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                 </div>
 
                 <div className="pt-4 flex flex-wrap items-center justify-between gap-4 mt-2">
-                  <span className="text-xs font-mono text-[#94A3B8]">Abdul Hanan Irfan</span>
+                  <span className="text-xs font-mono text-[#AAB8CA]">Abdul Hanan Irfan</span>
                   <div className="flex flex-wrap items-center gap-2">
                     {activeCertificate.verifyUrl && (
                       <a
                         href={activeCertificate.verifyUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="px-4 py-2 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-[#F8FAFC] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
+                        className="px-4 py-2 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] text-xs font-bold inline-flex items-center gap-1.5 transition-colors"
                       >
                         <span>Verify Credential</span>
                         <ExternalLink className="w-3.5 h-3.5" />
@@ -1029,7 +1029,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                       <a
                         href={activeCertificate.pdfUrl}
                         download="Hanan_Irfan_Certificate.pdf"
-                        className="px-4 py-2 rounded-xl bg-white/[0.06] border border-white/[0.12] hover:bg-white/[0.1] text-[#F8FAFC] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
+                        className="px-4 py-2 rounded-xl bg-[#101827]/75 border border-[#344B69] hover:border-[#63A9FF]/60 hover:text-[#8BC5FF] text-[#F4F7FB] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
                       >
                         <span>Download PDF</span>
                         <FileText className="w-3.5 h-3.5" />
@@ -1039,7 +1039,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                       href={activeCertificate.image}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="px-4 py-2 rounded-xl bg-white/[0.06] border border-white/[0.12] hover:bg-white/[0.1] text-[#F8FAFC] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
+                      className="px-4 py-2 rounded-xl bg-[#101827]/75 border border-[#344B69] hover:border-[#63A9FF]/60 hover:text-[#8BC5FF] text-[#F4F7FB] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
                     >
                       <span>Open Full Image</span>
                       <ExternalLink className="w-3.5 h-3.5" />
@@ -1057,17 +1057,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4">
             <div className="space-y-1">
-              <span className="text-xs font-mono font-semibold text-[#3B82F6] uppercase tracking-wider">
+              <span className="text-xs font-mono font-semibold text-[#63A9FF] uppercase tracking-wider">
                 Selected Engineering &amp; Product Work
               </span>
-              <h2 className="text-3xl sm:text-4xl font-black font-display text-[#F8FAFC] tracking-tight">
+              <h2 className="text-3xl sm:text-4xl font-black font-display text-[#F4F7FB] tracking-tight">
                 Featured Projects
               </h2>
             </div>
             <button
               type="button"
               onClick={() => onNavigate('projects')}
-              className="text-xs font-mono font-semibold text-[#3B82F6] hover:text-[#F8FAFC] inline-flex items-center gap-1 cursor-pointer transition-colors"
+              className="text-xs font-mono font-semibold text-[#63A9FF] hover:text-[#8BC5FF] inline-flex items-center gap-1 cursor-pointer transition-colors"
             >
               <span>View All {PROJECTS.length} Projects</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -1083,17 +1083,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4">
             <div className="space-y-1">
-              <span className="text-xs font-mono font-semibold text-[#3B82F6] uppercase tracking-wider">
+              <span className="text-xs font-mono font-semibold text-[#63A9FF] uppercase tracking-wider">
                 Core Disciplines
               </span>
-              <h2 className="text-3xl sm:text-4xl font-black font-display text-[#F8FAFC] tracking-tight">
+              <h2 className="text-3xl sm:text-4xl font-black font-display text-[#F4F7FB] tracking-tight">
                 Skills &amp; Professional Areas
               </h2>
             </div>
             <button
               type="button"
               onClick={() => onNavigate('skills')}
-              className="text-xs font-mono font-semibold text-[#3B82F6] hover:text-[#F8FAFC] inline-flex items-center gap-1 cursor-pointer transition-colors"
+              className="text-xs font-mono font-semibold text-[#63A9FF] hover:text-[#8BC5FF] inline-flex items-center gap-1 cursor-pointer transition-colors"
             >
               <span>Explore Full Tech Stack</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -1105,10 +1105,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
               <MotionReveal key={area} delay={idx * 0.03} yOffset={10}>
                 <SpotlightCard
                   onClick={() => onNavigate('skills')}
-                  className="rounded-2xl p-3.5 sm:p-4 h-full flex items-center gap-2 sm:gap-2.5 text-[11px] sm:text-xs font-semibold text-[#F8FAFC]"
+                  className="rounded-2xl p-3.5 sm:p-4 h-full flex items-center gap-2 sm:gap-2.5 text-[11px] sm:text-xs font-semibold text-[#F4F7FB]"
                 >
                   <div className="flex items-center gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#3B82F6] shrink-0" />
+                    <CheckCircle2 className="w-4 h-4 text-[#63A9FF] shrink-0" />
                     <span>{area}</span>
                   </div>
                 </SpotlightCard>
@@ -1123,12 +1123,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <SpotlightCard hoverable={false} className="rounded-3xl p-6 sm:p-10">
             <div className="space-y-8">
-              <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-white/[0.1] pb-6">
+              <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-[#344B69] pb-6">
                 <div>
-                  <span className="text-xs font-mono font-semibold text-[#8B5CF6] uppercase tracking-wider">
+                  <span className="text-xs font-mono font-semibold text-[#8BC5FF] uppercase tracking-wider">
                     Experience &amp; Leadership
                   </span>
-                  <h2 className="text-2xl sm:text-4xl font-black font-display text-[#F8FAFC] mt-1">
+                  <h2 className="text-2xl sm:text-4xl font-black font-display text-[#F4F7FB] mt-1">
                     Leadership &amp; Milestones
                   </h2>
                 </div>
@@ -1137,7 +1137,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                   whileHover={shouldReduceMotion ? undefined : { y: -1 }}
                   whileTap={shouldReduceMotion ? undefined : { scale: 0.97 }}
                   onClick={() => onNavigate('experience')}
-                  className="px-4 py-2.5 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-[#F8FAFC] text-xs font-semibold transition-colors inline-flex items-center gap-1.5 cursor-pointer"
+                  className="px-4 py-2.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] text-xs font-bold transition-colors inline-flex items-center gap-1.5 cursor-pointer"
                 >
                   <span>Full Timeline</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -1147,13 +1147,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 {EXPERIENCE_ITEMS.slice(0, 3).map((exp, idx) => (
                   <MotionReveal key={exp.id} delay={idx * 0.05} yOffset={12}>
-                    <div className="p-5 rounded-2xl bg-[#0D1425]/80 border border-white/[0.1] hover:border-[#3B82F6]/35 transition-colors space-y-2.5 h-full">
-                      <span className="text-[11px] font-mono text-[#3B82F6] font-bold block">{exp.period}</span>
-                      <h3 className="text-lg font-bold font-display text-[#F8FAFC] leading-snug">{exp.title}</h3>
+                    <div className="p-5 rounded-2xl bg-[#101827]/75 border border-[#344B69] hover:border-[#63A9FF]/55 transition-colors space-y-2.5 h-full">
+                      <span className="text-[11px] font-mono text-[#63A9FF] font-bold block">{exp.period}</span>
+                      <h3 className="text-lg font-bold font-display text-[#F4F7FB] leading-snug">{exp.title}</h3>
                       {exp.organization && (
-                        <p className="text-xs font-mono text-[#94A3B8]">{exp.organization}</p>
+                        <p className="text-xs font-mono text-[#AAB8CA]">{exp.organization}</p>
                       )}
-                      <p className="text-xs sm:text-sm text-[#94A3B8] leading-relaxed line-clamp-3">
+                      <p className="text-xs sm:text-sm text-[#B9D5F5] leading-relaxed line-clamp-3">
                         {exp.description}
                       </p>
                     </div>
@@ -1170,17 +1170,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4">
             <div className="space-y-1">
-              <span className="text-xs font-mono font-semibold text-[#3B82F6] uppercase tracking-wider">
+              <span className="text-xs font-mono font-semibold text-[#63A9FF] uppercase tracking-wider">
                 Consulting &amp; Engineering
               </span>
-              <h2 className="text-3xl sm:text-4xl font-black font-display text-[#F8FAFC] tracking-tight">
+              <h2 className="text-3xl sm:text-4xl font-black font-display text-[#F4F7FB] tracking-tight">
                 Capabilities &amp; Services
               </h2>
             </div>
             <button
               type="button"
               onClick={() => onNavigate('services')}
-              className="text-xs font-mono font-semibold text-[#3B82F6] hover:text-[#F8FAFC] inline-flex items-center gap-1 cursor-pointer transition-colors"
+              className="text-xs font-mono font-semibold text-[#63A9FF] hover:text-[#8BC5FF] inline-flex items-center gap-1 cursor-pointer transition-colors"
             >
               <span>View All {SERVICES.length} Services</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -1196,13 +1196,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                 >
                   <div className="flex flex-col justify-between h-full">
                     <div>
-                      <div className="text-xs font-mono font-bold text-[#8B5CF6] mb-3">0{Number(service.number)}.</div>
-                      <h3 className="text-xl font-bold font-display text-[#F8FAFC] group-hover:text-[#3B82F6] transition-colors mb-2">
+                      <div className="text-xs font-mono font-bold text-[#8BC5FF] mb-3">0{Number(service.number)}.</div>
+                      <h3 className="text-xl font-bold font-display text-[#F4F7FB] group-hover:text-[#63A9FF] transition-colors mb-2">
                         {service.title}
                       </h3>
-                      <p className="text-xs sm:text-sm text-[#94A3B8] leading-relaxed mb-5">{service.shortDesc}</p>
+                      <p className="text-xs sm:text-sm text-[#B9D5F5] leading-relaxed mb-5">{service.shortDesc}</p>
                     </div>
-                    <div className="inline-flex items-center gap-1 text-xs font-semibold text-[#3B82F6]">
+                    <div className="inline-flex items-center gap-1 text-xs font-semibold text-[#63A9FF]">
                       <span>Explore Service</span>
                       <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                     </div>
@@ -1222,13 +1222,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
         >
           <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4">
             <div className="space-y-1">
-              <span className="text-xs font-mono font-semibold text-[#3B82F6] uppercase tracking-wider inline-flex items-center gap-1.5">
+              <span className="text-xs font-mono font-semibold text-[#63A9FF] uppercase tracking-wider inline-flex items-center gap-1.5">
                 <HelpCircle className="w-3.5 h-3.5" />
                 <span>Direct Answers (AEO &amp; GEO)</span>
               </span>
               <h2
                 id="home-aeo-faq-heading"
-                className="text-3xl sm:text-4xl font-black font-display text-[#F8FAFC] tracking-tight"
+                className="text-3xl sm:text-4xl font-black font-display text-[#F4F7FB] tracking-tight"
               >
                 Frequently Asked Questions
               </h2>
@@ -1236,7 +1236,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
             <button
               type="button"
               onClick={() => onNavigate('seo-expert')}
-              className="text-xs font-mono font-semibold text-[#3B82F6] hover:text-[#F8FAFC] inline-flex items-center gap-1 cursor-pointer transition-colors"
+              className="text-xs font-mono font-semibold text-[#63A9FF] hover:text-[#8BC5FF] inline-flex items-center gap-1 cursor-pointer transition-colors"
             >
               <span>SEO, AEO &amp; GEO Services</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -1249,26 +1249,26 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
               return (
                 <article
                   key={faq.question}
-                  className="surface-card rounded-2xl border border-white/[0.12] overflow-hidden"
+                  className="surface-card rounded-2xl border border-[#344B69] overflow-hidden"
                 >
                   <button
                     type="button"
                     onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
                     aria-expanded={isOpen}
-                    className="w-full text-left p-4 sm:p-5 flex items-center justify-between gap-3 font-display font-bold text-sm sm:text-base text-[#F8FAFC] hover:text-[#3B82F6] transition-colors cursor-pointer"
+                    className="w-full text-left p-4 sm:p-5 flex items-center justify-between gap-3 font-display font-bold text-sm sm:text-base text-[#F4F7FB] hover:text-[#63A9FF] transition-colors cursor-pointer"
                   >
                     <span className="flex items-center gap-2.5">
-                      <span className="text-xs font-mono text-[#3B82F6]">0{idx + 1}</span>
+                      <span className="text-xs font-mono text-[#63A9FF]">0{idx + 1}</span>
                       <span>{faq.question}</span>
                     </span>
                     <ChevronDown
-                      className={`w-4 h-4 text-[#94A3B8] shrink-0 transition-transform ${
-                        isOpen ? 'rotate-180 text-[#3B82F6]' : ''
+                      className={`w-4 h-4 text-[#AAB8CA] shrink-0 transition-transform ${
+                        isOpen ? 'rotate-180 text-[#63A9FF]' : ''
                       }`}
                     />
                   </button>
                   <div
-                    className={`px-5 pb-4 pt-2 text-xs sm:text-sm text-[#94A3B8] leading-relaxed border-t border-white/[0.08] bg-[#0D1425]/60 ${
+                    className={`px-5 pb-4 pt-2 text-xs sm:text-sm text-[#B9D5F5] leading-relaxed border-t border-[#344B69] bg-[#101827]/75 ${
                       isOpen ? 'block' : 'hidden'
                     }`}
                   >
@@ -1286,16 +1286,16 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SpotlightCard
             hoverable={false}
-            className="rounded-3xl p-8 sm:p-14 border-[#3B82F6]/30 text-center bg-gradient-to-br from-[#3B82F6]/12 via-white/[0.04] to-[#8B5CF6]/12"
+            className="rounded-3xl p-8 sm:p-14 border-[#63A9FF]/35 text-center bg-gradient-to-br from-[#263B58] via-[#1B2B44] to-[#101827]"
           >
             <div className="space-y-5">
-              <span className="text-xs font-mono uppercase tracking-wider text-[#3B82F6] block">
+              <span className="text-xs font-mono uppercase tracking-wider text-[#63A9FF] block">
                 Open for Collaboration &amp; Projects
               </span>
-              <h2 className="text-3xl sm:text-5xl font-black font-display tracking-tight text-[#F8FAFC]">
+              <h2 className="text-3xl sm:text-5xl font-black font-display tracking-tight text-[#F4F7FB]">
                 Let&apos;s Build Something Useful Together
               </h2>
-              <p className="text-[#94A3B8] text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+              <p className="text-[#B9D5F5] text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
                 Interested in collaborating on AI web applications, full-stack software, or SEO/AEO/GEO growth? Reach out directly.
               </p>
               <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
@@ -1304,14 +1304,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
                   whileHover={shouldReduceMotion ? undefined : { y: -2 }}
                   whileTap={shouldReduceMotion ? undefined : { scale: 0.97 }}
                   onClick={() => onNavigate('contact')}
-                  className="px-7 py-3.5 rounded-xl bg-[#3B82F6] hover:bg-[#2563EB] text-[#F8FAFC] font-semibold text-sm transition-colors inline-flex items-center gap-2 cursor-pointer shadow-[0_0_24px_rgba(59,130,246,0.28)]"
+                  className="px-7 py-3.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] font-bold text-sm transition-colors inline-flex items-center gap-2 cursor-pointer shadow-[0_0_24px_rgba(99,169,255,0.22)]"
                 >
                   <span>Contact Channels</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </motion.button>
                 <a
                   href={`mailto:${PERSONAL_INFO.email}`}
-                  className="px-7 py-3.5 rounded-xl bg-white/[0.06] border border-white/[0.14] hover:bg-white/[0.1] hover:border-[#3B82F6]/45 text-[#F8FAFC] font-semibold text-sm transition-colors"
+                  className="px-7 py-3.5 rounded-xl bg-[#101827]/75 border border-[#344B69] hover:border-[#63A9FF]/60 hover:text-[#8BC5FF] text-[#F4F7FB] font-semibold text-sm transition-colors"
                 >
                   {PERSONAL_INFO.email}
                 </a>

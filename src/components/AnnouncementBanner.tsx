@@ -8,7 +8,7 @@ export const AnnouncementBanner: React.FC = () => {
     <div
       role="region"
       aria-label="Upcoming student project announcement"
-      className="relative z-30 w-full m-0 p-0 pb-2 sm:pb-3 overflow-hidden bg-[#080D1B]"
+      className="relative z-30 w-full m-0 p-0 pb-2 sm:pb-3 overflow-hidden bg-[#101827]"
     >
       <div className="relative w-full max-w-5xl mx-auto aspect-[4.55/1] overflow-hidden m-0 p-0">
         <img
@@ -28,7 +28,7 @@ export const AnnouncementBanner: React.FC = () => {
           id="btn-banner-discover-whatsapp"
           aria-label="Discover What's Coming — Redirect to Hanan Irfan on WhatsApp (+923066687519)"
           title="Chat on WhatsApp (+923066687519)"
-          className="absolute left-[7.2%] top-[71.9%] w-[21.6%] h-[20.8%] rounded-full cursor-pointer transition-all duration-200 hover:ring-2 hover:ring-[#60A5FA]/80 hover:shadow-[0_0_24px_rgba(59,130,246,0.55)] focus-visible:ring-2 focus-visible:ring-[#60A5FA] before:content-[''] before:absolute before:-inset-y-3 before:-inset-x-2 sm:before:inset-0"
+          className="absolute left-[7.2%] top-[71.9%] w-[21.6%] h-[20.8%] rounded-full cursor-pointer transition-all duration-200 hover:ring-2 hover:ring-[#8BC5FF]/85 hover:shadow-[0_0_24px_rgba(99,169,255,0.45)] focus-visible:ring-2 focus-visible:ring-[#63A9FF] before:content-[''] before:absolute before:-inset-y-3 before:-inset-x-2 sm:before:inset-0"
         >
           <span className="sr-only">Discover What&apos;s Coming on WhatsApp (+923066687519)</span>
         </a>

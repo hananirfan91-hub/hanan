@@ -57,12 +57,12 @@ export const PageLoader: React.FC<PageLoaderProps> = ({ onComplete }) => {
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, y: -40, filter: 'blur(10px)' }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="fixed inset-0 z-[100] bg-[#05060a] flex flex-col items-center justify-between p-8 sm:p-12 text-white overflow-hidden selection:bg-none select-none"
+          className="fixed inset-0 z-[100] bg-[#101827] flex flex-col items-center justify-between p-8 sm:p-12 text-[#F4F7FB] overflow-hidden selection:bg-none select-none"
         >
           {/* Top subtle bar */}
-          <div className="w-full max-w-7xl flex items-center justify-between text-xs font-mono text-slate-500 border-b border-white/5 pb-4">
+          <div className="w-full max-w-7xl flex items-center justify-between text-xs font-mono text-[#AAB8CA] border-b border-[#344B69] pb-4">
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-[#63A9FF] animate-pulse" />
               <span>HANAN IRFAN // PORTFOLIO V2026</span>
             </div>
             <span>RAHIM YAR KHAN, PAKISTAN</span>
@@ -76,9 +76,9 @@ export const PageLoader: React.FC<PageLoaderProps> = ({ onComplete }) => {
               transition={{ duration: 0.5 }}
               className="relative"
             >
-              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-tr from-purple-600/30 via-indigo-600/20 to-cyan-500/30 border border-purple-500/40 p-0.5 shadow-2xl shadow-purple-600/20 flex items-center justify-center relative group">
-                <div className="w-full h-full bg-[#080a12] rounded-[22px] flex items-center justify-center">
-                  <span className="text-3xl sm:text-4xl font-black font-display tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-300 to-cyan-300">
+              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-tr from-[#63A9FF]/30 via-[#263B58] to-[#B9D5F5]/25 border border-[#63A9FF]/50 p-0.5 shadow-2xl shadow-[#63A9FF]/20 flex items-center justify-center relative group">
+                <div className="w-full h-full bg-[#263B58] rounded-[22px] flex items-center justify-center">
+                  <span className="text-3xl sm:text-4xl font-black font-display tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-[#F4F7FB] via-[#B9D5F5] to-[#63A9FF]">
                     HI
                   </span>
                 </div>
@@ -86,43 +86,43 @@ export const PageLoader: React.FC<PageLoaderProps> = ({ onComplete }) => {
               <motion.div
                 animate={{ rotate: 360 }}
                 transition={{ duration: 8, repeat: Infinity, ease: 'linear' }}
-                className="absolute -inset-2 border border-dashed border-purple-500/20 rounded-full pointer-events-none"
+                className="absolute -inset-2 border border-dashed border-[#63A9FF]/25 rounded-full pointer-events-none"
               />
             </motion.div>
 
             <div className="space-y-3 max-w-md w-full">
-              <h1 className="text-2xl sm:text-3xl font-black font-display tracking-wide text-white">
+              <h1 className="text-2xl sm:text-3xl font-black font-display tracking-wide text-[#F4F7FB]">
                 HANAN IRFAN
               </h1>
-              <p className="text-xs font-mono text-purple-400 uppercase tracking-widest min-h-[1.5rem]">
+              <p className="text-xs font-mono text-[#63A9FF] uppercase tracking-widest min-h-[1.5rem]">
                 {loadingText}
               </p>
             </div>
 
             {/* Percentage Bar */}
             <div className="w-64 sm:w-80 space-y-2">
-              <div className="h-1.5 w-full bg-white/10 rounded-full overflow-hidden p-0.5 border border-white/5">
+              <div className="h-1.5 w-full bg-[#263B58] rounded-full overflow-hidden p-0.5 border border-[#344B69]">
                 <motion.div
-                  className="h-full bg-gradient-to-r from-purple-500 via-indigo-500 to-cyan-400 rounded-full"
+                  className="h-full bg-gradient-to-r from-[#63A9FF] via-[#8BC5FF] to-[#B9D5F5] rounded-full"
                   style={{ width: `${progress}%` }}
                 />
               </div>
-              <div className="flex items-center justify-between text-[10px] font-mono text-slate-400">
+              <div className="flex items-center justify-between text-[10px] font-mono text-[#AAB8CA]">
                 <span>SYSTEM INIT</span>
-                <span className="font-bold text-white">{progress}%</span>
+                <span className="font-bold text-[#F4F7FB]">{progress}%</span>
               </div>
             </div>
           </div>
 
           {/* Bottom stats footer */}
-          <div className="w-full max-w-7xl flex items-center justify-between text-[11px] font-mono text-slate-600 border-t border-white/5 pt-4">
+          <div className="w-full max-w-7xl flex items-center justify-between text-[11px] font-mono text-[#AAB8CA] border-t border-[#344B69] pt-4">
             <div className="flex items-center gap-4">
               <span className="flex items-center gap-1">
-                <Terminal className="w-3 h-3 text-purple-400" />
+                <Terminal className="w-3 h-3 text-[#63A9FF]" />
                 <span>FULL-STACK</span>
               </span>
               <span className="flex items-center gap-1">
-                <Cpu className="w-3 h-3 text-cyan-400" />
+                <Cpu className="w-3 h-3 text-[#8BC5FF]" />
                 <span>TECHNICAL SEO</span>
               </span>
             </div>
