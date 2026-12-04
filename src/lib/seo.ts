@@ -124,38 +124,58 @@ const SEO_CONFIGS: Record<PageId, PageSeoConfig> = {
     breadcrumbLabel: 'Contact',
   },
   'privacy-policy': {
-    title: 'Privacy Policy | Hanan Irfan Portfolio',
+    title: 'Privacy Policy | Hanan Irfan',
     description:
-      'Privacy Policy detailing browser storage, Service Worker caching, and Android TWA privacy practices for Hanan Irfan Portfolio.',
+      "Read the Privacy Policy of Hanan Irfan's portfolio website to understand information collection, usage, security, and privacy practices.",
     keywords: 'Hanan Irfan Privacy Policy, Android TWA com.hananirfan.app Privacy Policy',
     canonicalPath: '/privacy-policy',
     ogType: 'website',
     breadcrumbLabel: 'Privacy Policy',
   },
   privacy: {
-    title: 'Privacy Policy | Hanan Irfan Portfolio',
-    description: 'Privacy Policy for Hanan Irfan Portfolio and Android App.',
+    title: 'Privacy Policy | Hanan Irfan',
+    description:
+      "Read the Privacy Policy of Hanan Irfan's portfolio website to understand information collection, usage, security, and privacy practices.",
     keywords: 'Hanan Irfan Privacy Policy',
     canonicalPath: '/privacy-policy',
     ogType: 'website',
     breadcrumbLabel: 'Privacy Policy',
   },
   'terms-and-conditions': {
-    title: 'Terms & Conditions | Hanan Irfan Portfolio',
+    title: 'Terms and Conditions | Hanan Irfan',
     description:
-      'Terms and Conditions governing use of Hanan Irfan Portfolio, intellectual property, third-party demos, and consulting disclosures.',
+      "Read the Terms and Conditions for using Hanan Irfan's portfolio website, projects, content, and professional services.",
     keywords: 'Hanan Irfan Portfolio Terms and Conditions',
     canonicalPath: '/terms-and-conditions',
     ogType: 'website',
-    breadcrumbLabel: 'Terms & Conditions',
+    breadcrumbLabel: 'Terms and Conditions',
   },
   terms: {
-    title: 'Terms & Conditions | Hanan Irfan Portfolio',
-    description: 'Terms and Conditions for Hanan Irfan Portfolio.',
+    title: 'Terms and Conditions | Hanan Irfan',
+    description:
+      "Read the Terms and Conditions for using Hanan Irfan's portfolio website, projects, content, and professional services.",
     keywords: 'Hanan Irfan Portfolio Terms',
     canonicalPath: '/terms-and-conditions',
     ogType: 'website',
-    breadcrumbLabel: 'Terms & Conditions',
+    breadcrumbLabel: 'Terms and Conditions',
+  },
+  'block-master-privacy-policy': {
+    title: 'BLOCK MASTER — Privacy Policy | Hanan Irfan',
+    description:
+      'Read the Privacy Policy for the BLOCK MASTER mobile block puzzle game developed by Hanan Irfan, covering local game data, Google Play closed testing, permissions, and privacy practices.',
+    keywords: 'BLOCK MASTER Privacy Policy, Hanan Irfan Game Privacy Policy, Google Play Privacy Policy',
+    canonicalPath: '/block-master/privacy-policy',
+    ogType: 'website',
+    breadcrumbLabel: 'BLOCK MASTER Privacy Policy',
+  },
+  'block-master-terms-and-conditions': {
+    title: 'BLOCK MASTER — Terms and Conditions | Hanan Irfan',
+    description:
+      'Read the Terms and Conditions for the BLOCK MASTER block puzzle game by Hanan Irfan, covering gameplay licensing, closed testing builds, fair play, and intellectual property.',
+    keywords: 'BLOCK MASTER Terms and Conditions, Hanan Irfan Game Terms',
+    canonicalPath: '/block-master/terms-and-conditions',
+    ogType: 'website',
+    breadcrumbLabel: 'BLOCK MASTER Terms and Conditions',
   },
   disclaimer: {
     title: 'Disclaimer | Hanan Irfan Portfolio',

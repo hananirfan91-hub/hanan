@@ -11,6 +11,8 @@ export type PageId =
   | 'contact'
   | 'privacy-policy'
   | 'terms-and-conditions'
+  | 'block-master-privacy-policy'
+  | 'block-master-terms-and-conditions'
   | 'disclaimer'
   | 'privacy'
   | 'terms';

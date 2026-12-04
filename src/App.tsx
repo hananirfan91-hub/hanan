@@ -32,11 +32,31 @@ const GraphicDesignPage = lazy(() => import('./pages/GraphicDesignPage').then((m
 const ContactPage = lazy(() => import('./pages/ContactPage').then((m) => ({ default: m.ContactPage })));
 const PrivacyPage = lazy(() => import('./pages/PrivacyPage').then((m) => ({ default: m.PrivacyPage })));
 const TermsPage = lazy(() => import('./pages/TermsPage').then((m) => ({ default: m.TermsPage })));
+const BlockMasterPrivacyPage = lazy(() =>
+  import('./pages/BlockMasterPrivacyPage').then((m) => ({ default: m.BlockMasterPrivacyPage }))
+);
+const BlockMasterTermsPage = lazy(() =>
+  import('./pages/BlockMasterTermsPage').then((m) => ({ default: m.BlockMasterTermsPage }))
+);
 const DisclaimerPage = lazy(() => import('./pages/DisclaimerPage').then((m) => ({ default: m.DisclaimerPage })));
 
 function getPageFromPath(path: string): PageId {
   const cleanPath = path.replace(/^\/+|\/+$/g, '').toLowerCase();
   if (cleanPath === '' || cleanPath === 'home') return 'home';
+  if (
+    cleanPath === 'block-master/privacy-policy' ||
+    cleanPath === 'block-master/privacy' ||
+    cleanPath === 'block-master-privacy-policy'
+  ) {
+    return 'block-master-privacy-policy';
+  }
+  if (
+    cleanPath === 'block-master/terms-and-conditions' ||
+    cleanPath === 'block-master/terms' ||
+    cleanPath === 'block-master-terms-and-conditions'
+  ) {
+    return 'block-master-terms-and-conditions';
+  }
   if (cleanPath === 'privacy' || cleanPath === 'privacy-policy') return 'privacy-policy';
   if (cleanPath === 'terms' || cleanPath === 'terms-and-conditions') return 'terms-and-conditions';
   if (cleanPath === 'disclaimer') return 'disclaimer';
@@ -121,7 +141,14 @@ export default function App() {
 
     setCurrentPage(normalized);
     if (pushState && typeof window !== 'undefined') {
-      const targetPath = normalized === 'home' ? '/' : `/${normalized}`;
+      const targetPath =
+        normalized === 'home'
+          ? '/'
+          : normalized === 'block-master-privacy-policy'
+          ? '/block-master/privacy-policy'
+          : normalized === 'block-master-terms-and-conditions'
+          ? '/block-master/terms-and-conditions'
+          : `/${normalized}`;
       if (window.location.pathname !== targetPath) {
         try {
           window.history.pushState({ page: normalized }, '', targetPath);
@@ -175,6 +202,10 @@ export default function App() {
       case 'terms-and-conditions':
       case 'terms':
         return <TermsPage onNavigate={handleNavigate} />;
+      case 'block-master-privacy-policy':
+        return <BlockMasterPrivacyPage onNavigate={handleNavigate} />;
+      case 'block-master-terms-and-conditions':
+        return <BlockMasterTermsPage onNavigate={handleNavigate} />;
       case 'disclaimer':
         return <DisclaimerPage onNavigate={handleNavigate} />;
       default:

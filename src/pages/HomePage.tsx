@@ -6,6 +6,7 @@ import { Project3DCarousel } from '../components/Project3DCarousel';
 import { SpotlightCard } from '../components/SpotlightCard';
 import { EditorialMarquee } from '../components/EditorialMarquee';
 import { MotionReveal, AnimatedStat } from '../components/MotionReveal';
+import { BlockMasterAnnouncement } from '../components/BlockMasterAnnouncement';
 import {
   ArrowUpRight,
   Cpu,
@@ -428,6 +429,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProject 
           </div>
         </div>
       </section>
+
+      {/* ================= BLOCK MASTER TESTER ANNOUNCEMENT ================= */}
+      <MotionReveal delay={0.05}>
+        <BlockMasterAnnouncement onNavigate={onNavigate} />
+      </MotionReveal>
 
       {/* Editorial Kinetic Marquee Ribbon */}
       <EditorialMarquee />

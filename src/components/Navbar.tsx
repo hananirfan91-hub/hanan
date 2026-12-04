@@ -299,6 +299,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                       { id: 'graphic-design', label: 'UI & Design' },
                       { id: 'privacy-policy', label: 'Privacy Policy' },
                       { id: 'terms-and-conditions', label: 'Terms' },
+                      { id: 'block-master-privacy-policy', label: 'BLOCK MASTER Privacy' },
+                      { id: 'block-master-terms-and-conditions', label: 'BLOCK MASTER Terms' },
                       { id: 'disclaimer', label: 'Disclaimer' },
                     ] as { id: PageId; label: string }[]
                   ).map((sub) => {
