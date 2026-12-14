@@ -35,6 +35,8 @@ async function startServer() {
         setHeaders: (res, filePath) => {
           if (filePath.endsWith('assetlinks.json')) {
             res.setHeader('Content-Type', 'application/json');
+          } else if (filePath.endsWith('sitemap.xml')) {
+            res.setHeader('Content-Type', 'application/xml; charset=utf-8');
           } else if (filePath.endsWith('llms.txt') || filePath.endsWith('llms-full.txt')) {
             res.setHeader('Content-Type', 'text/plain; charset=utf-8');
           }

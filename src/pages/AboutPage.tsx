@@ -414,7 +414,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                   className="w-full text-left p-4 sm:p-5 flex items-center justify-between font-display font-bold text-sm sm:text-base text-[#F4F7FB] hover:text-[#8BC5FF] transition-colors cursor-pointer"
                 >
                   <span className="flex items-center gap-3">
-                    <span className="text-xs font-mono text-[#63A9FF]">0{idx + 1}</span>
+                    <span className="text-xs font-mono text-[#63A9FF]">{String(idx + 1).padStart(2, '0')}</span>
                     <span>{faq.question}</span>
                   </span>
                   <ChevronDown

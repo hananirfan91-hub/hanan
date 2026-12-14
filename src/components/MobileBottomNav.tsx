@@ -37,10 +37,16 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
           const isActive = currentPage === item.id;
 
           return (
-            <button
+            <a
               key={item.id}
-              type="button"
-              onClick={() => onNavigate(item.id)}
+              href={item.id === 'home' ? '/' : `/${item.id}`}
+              onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+                  return;
+                }
+                e.preventDefault();
+                onNavigate(item.id);
+              }}
               aria-current={isActive ? 'page' : undefined}
               id={`mobile-bottom-nav-${item.id}`}
               className={`relative flex flex-col items-center justify-center gap-1 transition-colors cursor-pointer select-none ${
@@ -67,7 +73,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
               <span className="text-[10px] font-medium tracking-tight leading-none">
                 {item.label}
               </span>
-            </button>
+            </a>
           );
         })}
       </div>

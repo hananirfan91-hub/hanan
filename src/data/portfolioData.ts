@@ -615,37 +615,73 @@ export const AEO_FAQS: FAQItem[] = [
   {
     question: 'Who is Hanan Irfan?',
     answer:
-      "Hanan Irfan is a Multidisciplinary Developer, SEO Specialist & Entrepreneur from Rahim Yar Khan, Pakistan. He is a 5th Semester BS Computer Science student at KFUEIT (CGPA 3.65), Founder & AI Developer of The Sports Room, ACM KFUEIT Development Team Head, and Ambassador of D'Educationist.",
+      'Hanan Irfan, full name Abdul Hanan Irfan, is an AI developer, full stack web developer, and SEO, AEO, and GEO specialist based in Rahim Yar Khan, Pakistan. He is studying BS Computer Science at KFUEIT in his 5th semester with a 3.65 CGPA and earned a Dean Honor Certificate from the Faculty of Information Technology. He is also the founder and AI developer of The Sports Room, Development Team Head at ACM KFUEIT, and Campus Ambassador for D Educationist.',
     category: 'General',
   },
   {
-    question: 'What is Hanan Irfan studying?',
+    question: 'Why do people look for Hanan Irfan as an AI developer in Rahim Yar Khan?',
     answer:
-      'Hanan Irfan is pursuing a Bachelor of Science in Computer Science (BSCS) at Khwaja Fareed University of Engineering and Information Technology (KFUEIT) in Rahim Yar Khan, currently in his 5th Semester with a 3.65 CGPA and a Spring 2026 Dean’s Honor Certificate.',
-    category: 'Education',
-  },
-  {
-    question: 'What are Hanan Irfan’s core professional areas?',
-    answer:
-      'His core areas span AI Development, Frontend Development, Full-Stack Web Application Development, Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Technical SEO, Keyword Research & Clustering, and Content Strategy.',
+      'Clients and student teams in Rahim Yar Khan work with Hanan Irfan because he builds working AI web products rather than just talking about concepts. He holds the Google AI Professional Certificate covering eight courses on Coursera, leads developer initiatives at ACM KFUEIT, and ships practical tools like AI Tool Guide, AI Course by Hanan Irfan, and AI workflows inside The Sports Room.',
     category: 'Development',
   },
   {
-    question: 'What leadership roles and projects is Hanan Irfan known for?',
+    question: 'Does Hanan Irfan provide SEO, AEO, and GEO services across Pakistan?',
     answer:
-      "Hanan Irfan is Founder and AI Developer of The Sports Room (co-founded with Urwah Farooq, 2026–present), Development Team Head at ACM KFUEIT, and Campus Ambassador of D'Educationist. His deployed software products include The Sports Room, NEXA POS System, Free Tools Hub, AI Tool Guide, and HI Digital Group.",
-    category: 'Development',
-  },
-  {
-    question: 'How does Hanan Irfan approach SEO, AEO, and GEO?',
-    answer:
-      'He combines technical crawlability, Schema.org structured data, Core Web Vitals performance, keyword clustering, and clear answer-first content strategy so websites perform well in both traditional search engines and AI answer engines.',
+      'Yes. From his base in Rahim Yar Khan, Punjab, Hanan Irfan works with startups, founders, publishers, and businesses across Pakistan and internationally on Technical SEO, Answer Engine Optimization, and Generative Engine Optimization. His work focuses on clean code, structured data, fast page speed, search console indexing, and helpful human content.',
     category: 'SEO',
   },
   {
-    question: 'How can I contact Hanan Irfan?',
+    question: 'What is the difference between SEO, AEO, and GEO for a website?',
     answer:
-      'You can reach Hanan Irfan directly via email at hananirfan91@gmail.com, on the Contact page at https://hanan56.vercel.app/contact, or on GitHub (github.com/hananirfan91-hub), X (@hananirfan91), LinkedIn (linkedin.com/in/hananirfan), and Instagram (@hananirfan2026).',
+      'SEO helps your pages rank in traditional Google and Bing search results through technical health, keywords, and speed. AEO, or Answer Engine Optimization, structures clear questions and direct answers so voice assistants and featured snippets pick up your explanations. GEO, or Generative Engine Optimization, organizes verified facts, entity relationships, and trustworthy citations so AI search tools like ChatGPT Search, Gemini, and Perplexity reference your site accurately.',
+    category: 'SEO',
+  },
+  {
+    question: 'How does Hanan Irfan help websites index and rank in Google Search Console?',
+    answer:
+      'He audits how Googlebot crawls every page, fixes canonical URLs, ensures XML sitemaps and robots rules are clean, adds accurate JSON-LD structured data, checks internal linking with crawlable anchor links, and improves Core Web Vitals so Google Search Console can discover, index, and rank important pages without crawl bottlenecks.',
+    category: 'SEO',
+  },
+  {
+    question: 'What projects has Hanan Irfan built as a full stack and AI developer?',
+    answer:
+      'Hanan Irfan has shipped more than eleven live web products and platforms, including The Sports Room digital sports media platform, NEXA POS System for retail billing and inventory, Free Tools Hub, AI Tool Guide, ACM KFUEIT portal, HI Digital Group, AI Course by Hanan Irfan, and his upcoming mobile puzzle game BLOCK MASTER.',
+    category: 'Development',
+  },
+  {
+    question: 'What is Hanan Irfan studying at KFUEIT in Rahim Yar Khan?',
+    answer:
+      'He is pursuing a Bachelor of Science in Computer Science at Khwaja Fareed University of Engineering and Information Technology in Rahim Yar Khan. Currently in his 5th semester with a 3.65 CGPA, his core coursework covers C++, Java, Python, SQL databases, data structures, and artificial intelligence.',
+    category: 'Education',
+  },
+  {
+    question: 'What technologies does Hanan Irfan use for web and software development?',
+    answer:
+      'His primary stack includes React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Python, Firebase, Supabase, and WordPress performance tuning. He builds responsive Progressive Web Apps and Android Trusted Web Activity wrappers configured for fast mobile performance.',
+    category: 'Development',
+  },
+  {
+    question: 'How does Generative Engine Optimization help businesses in Pakistan?',
+    answer:
+      'More people now ask AI assistants directly for recommendations like top developers, best tools, or trusted local services in Pakistan. GEO makes your business details, credentials, services, and answers clear and verifiable across Schema.org markup, llms.txt references, and authoritative page copy so generative engines understand who you are and what you offer.',
+    category: 'SEO',
+  },
+  {
+    question: 'Can local businesses in Rahim Yar Khan hire Hanan Irfan for web design or SEO?',
+    answer:
+      'Yes. Local businesses, startups, educational groups, and service brands in Rahim Yar Khan can collaborate with Hanan Irfan for modern mobile-friendly websites, local SEO visibility, Google Search Console setup, UI design, and custom web applications.',
+    category: 'General',
+  },
+  {
+    question: 'What leadership roles and certificates verify Hanan Irfan work?',
+    answer:
+      'Beyond founding The Sports Room with Urwah Farooq under HI Digital Group, Hanan serves as Development Team Head at ACM KFUEIT and Ambassador for D Educationist. His verified honors include the Spring 2026 KFUEIT Dean Honor Certificate, the Google AI Professional Certificate on Coursera with Credly badges, the ACM KFUEIT Web Developer Certificate of Appreciation, and the Nayi Manzil Web Development Certificate.',
+    category: 'Education',
+  },
+  {
+    question: 'How can I contact Hanan Irfan for AI development or SEO consulting?',
+    answer:
+      'You can email Hanan Irfan directly at hananirfan91@gmail.com, send a brief from the Contact page at https://hanan56.vercel.app/contact, or connect on LinkedIn, GitHub, X, and Instagram.',
     category: 'Contact',
   },
 ];

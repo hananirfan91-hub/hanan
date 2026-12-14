@@ -1,12 +1,16 @@
-# Robots.txt for Hanan Irfan Portfolio (SEO, AEO, GEO & AIO optimized)
+# Robots.txt for Hanan Irfan Portfolio (SEO, AEO, GEO and AI Search ready)
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 Disallow: /dashboard/
 
-# Major Search & Answer / Generative AI Crawlers
+# Google Search & Google Search Console Inspection Crawlers
 User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+User-agent: Google-InspectionTool
 Allow: /
 Disallow: /api/
 
@@ -14,10 +18,20 @@ User-agent: Google-Extended
 Allow: /
 Disallow: /api/
 
+# Bing, DuckDuckGo & Apple Search Crawlers
 User-agent: Bingbot
 Allow: /
 Disallow: /api/
 
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /api/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+
+# AI Answer & Generative Engine Crawlers
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /api/
@@ -38,11 +52,7 @@ User-agent: ClaudeBot
 Allow: /
 Disallow: /api/
 
-User-agent: Applebot-Extended
-Allow: /
-Disallow: /api/
-
-# Machine-Readable AI Context & Sitemap
+# Machine-Readable Context & XML Sitemap
 # LLMs Context: https://hanan56.vercel.app/llms.txt
 # LLMs Full Reference: https://hanan56.vercel.app/llms-full.txt
 Sitemap: https://hanan56.vercel.app/sitemap.xml

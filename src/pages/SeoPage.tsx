@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { PageId } from '../types';
-import { PERSONAL_INFO } from '../data/portfolioData';
+import { PERSONAL_INFO, AEO_FAQS } from '../data/portfolioData';
 import {
   Search,
   TrendingUp,
@@ -12,6 +12,8 @@ import {
   Shield,
   Zap,
   Mail,
+  HelpCircle,
+  ChevronDown,
 } from 'lucide-react';
 
 interface SeoPageProps {
@@ -21,56 +23,61 @@ interface SeoPageProps {
 export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
   const [auditDomain, setAuditDomain] = useState('');
   const [auditMessage, setAuditMessage] = useState('');
+  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
 
   const handleAuditSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!auditDomain.trim()) return;
     setAuditMessage(
-      `Ready: share ${auditDomain.trim()} via ${PERSONAL_INFO.email} or X (@hananirfan91) so Hanan Irfan can prepare a technical SEO, AEO & GEO review.`
+      `Ready: share ${auditDomain.trim()} via ${PERSONAL_INFO.email} or X (@hananirfan91) so Hanan Irfan can prepare a technical SEO, AEO, and GEO review.`
     );
   };
 
   const seoCapabilities = [
     {
       title: 'Technical SEO Architecture',
-      desc: 'XML sitemaps, robots.txt rules, canonical URLs, Core Web Vitals optimization, and clean crawl indexing.',
+      desc: 'Clean XML sitemaps, robots rules, canonical URLs, Core Web Vitals speed optimization, and smooth Google Search Console indexing.',
       icon: Zap,
     },
     {
       title: 'Answer Engine Optimization (AEO)',
-      desc: 'Direct-answer section formatting, FAQ structuring, and clear entity signals designed for answer engines.',
+      desc: 'Helpful direct answers, well-structured FAQ sections, and clear entity relationships built so answer engines find your explanations fast.',
       icon: Target,
     },
     {
       title: 'Generative Engine Optimization (GEO)',
-      desc: 'Structured Schema.org graphs, verifiable facts, and citation-ready authority signals for AI search discovery.',
+      desc: 'Structured Schema.org graphs, verifiable background facts, and trustworthy source context designed for AI search discovery.',
       icon: TrendingUp,
     },
     {
-      title: 'Keyword Research & Clustering',
-      desc: 'Search intent mapping, semantic topic clusters, and structured internal linking plans across content pillars.',
+      title: 'Keyword Research and Clustering',
+      desc: 'Real search intent mapping, natural topic clusters, and practical internal linking plans tailored for local and national audiences.',
       icon: Search,
     },
     {
-      title: 'Content Strategy',
-      desc: 'Editorial topic planning, readable heading hierarchy (H1–H3), and helpful content designed for real readers.',
+      title: 'Human-First Content Strategy',
+      desc: 'Readable page headings, clear natural writing without robotic filler, and content structured around the exact questions users ask.',
       icon: BarChart3,
     },
     {
-      title: 'Local SEO & Search Console',
-      desc: 'Google Business Profile accuracy, regional metadata for Rahim Yar Khan & global markets, and index diagnostics.',
+      title: 'Local SEO for Rahim Yar Khan and Pakistan',
+      desc: 'Regional search visibility for businesses and professionals in Rahim Yar Khan, Punjab, and across Pakistan alongside Search Console diagnostics.',
       icon: Shield,
     },
   ];
 
+  const seoFaqs = AEO_FAQS.filter(
+    (item) => item.category === 'SEO' || item.category === 'General'
+  );
+
   const encodedSubject = encodeURIComponent(
     auditDomain.trim()
-      ? `SEO / AEO / GEO Review Request: ${auditDomain.trim()}`
-      : 'SEO / AEO / GEO Consultation Request'
+      ? `SEO, AEO and GEO Review Request: ${auditDomain.trim()}`
+      : 'SEO, AEO and GEO Consultation Request'
   );
   const encodedBody = encodeURIComponent(
     auditDomain.trim()
-      ? `Hi Hanan,\n\nI would like to request a technical SEO, AEO, and GEO review for: ${auditDomain.trim()}\n\nGoals & timeline:\n`
+      ? `Hi Hanan,\n\nI would like to request a technical SEO, AEO, and GEO review for: ${auditDomain.trim()}\n\nGoals and timeline:\n`
       : `Hi Hanan,\n\nI would like to discuss SEO, AEO, and GEO strategy.\n`
   );
 
@@ -80,18 +87,16 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
       <div className="space-y-4">
         <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#AAB8CA]">
           <span className="font-semibold text-[#63A9FF] uppercase tracking-wider">
-            Search, Answer &amp; Generative Optimization
+            Search, Answer and Generative Optimization
           </span>
-          <span aria-hidden="true">&middot;</span>
-          <span>SEO &bull; AEO &bull; GEO</span>
         </div>
 
         <h1 className="text-3xl sm:text-6xl font-black font-display text-[#F4F7FB] tracking-tight leading-tight">
-          SEO, AEO &amp; GEO Strategy
+          SEO, AEO and GEO Specialist in Rahim Yar Khan and Pakistan
         </h1>
 
         <p className="text-[#B9D5F5] text-base sm:text-lg max-w-3xl leading-relaxed">
-          {PERSONAL_INFO.name} provides Technical SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), keyword research &amp; clustering, and content strategy from {PERSONAL_INFO.location}.
+          {PERSONAL_INFO.name} helps founders, businesses, and creators in {PERSONAL_INFO.location} and across Pakistan grow organic visibility through Technical SEO, Answer Engine Optimization, Generative Engine Optimization, and AI-assisted web engineering.
         </p>
 
         <div className="pt-2 flex flex-wrap gap-3">
@@ -114,19 +119,19 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
       {/* Overview */}
       <section className="surface-card rounded-3xl p-7 sm:p-10 space-y-6">
         <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
-          Built for Search Engines and Modern Answer Engines
+          Built for Google Search Console and Modern AI Search
         </h2>
         <p className="text-[#B9D5F5] text-sm sm:text-base leading-relaxed max-w-4xl">
-          Sustainable search visibility depends on clean engineering, accurate structured metadata, and genuinely helpful content — not shortcuts. Every engagement focuses on verifiable technical improvements and clear editorial architecture.
+          Lasting search rankings come from clean site architecture, clear answers for real people, and verifiable facts that search engines can trust. Whether someone searches on Google, asks ChatGPT Search, or checks Perplexity for a developer or SEO specialist in Rahim Yar Khan or Pakistan, your website should be easy to crawl, index, understand, and recommend.
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 pt-2">
           {[
-            'Technical SEO Audits & Crawl Health',
-            'Answer Engine Optimization (AEO) Formatting',
-            'Generative Engine Optimization (GEO) Entity Markup',
-            'Keyword Research & Semantic Topic Clustering',
-            'Content Strategy & Internal Linking Maps',
+            'Technical SEO Audits and Crawl Health',
+            'Answer Engine Optimization Formatting',
+            'Generative Engine Optimization Entity Markup',
+            'Keyword Research and Semantic Clustering',
+            'Human-First Content and Internal Linking',
             'Google Search Console Index Diagnostics',
           ].map((item) => (
             <div
@@ -147,7 +152,7 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
             Optimization Pillars
           </span>
           <h2 className="text-2xl sm:text-4xl font-extrabold font-display text-[#F4F7FB]">
-            Core Search &amp; Content Disciplines
+            Core Search and Content Disciplines
           </h2>
           <p className="text-[#B9D5F5] text-sm">
             Practical search engineering applied across independent ventures and client sites.
@@ -168,8 +173,59 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
                 <h3 className="text-lg font-bold font-display text-[#F4F7FB] group-hover:text-[#63A9FF] transition-colors">
                   {item.title}
                 </h3>
-                <p className="text-[#B9D5F5] text-xs leading-relaxed">{item.desc}</p>
+                <p className="text-[#B9D5F5] text-xs sm:text-sm leading-relaxed">{item.desc}</p>
               </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* AEO & GEO FAQs on SEO Page */}
+      <section aria-labelledby="seo-faq-heading" className="surface-card rounded-3xl p-7 sm:p-10 space-y-6">
+        <div className="space-y-1.5">
+          <span className="text-xs font-mono font-semibold text-[#63A9FF] uppercase tracking-wider inline-flex items-center gap-1.5">
+            <HelpCircle className="w-4 h-4" />
+            <span>Common Questions</span>
+          </span>
+          <h2 id="seo-faq-heading" className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
+            Frequently Asked Questions on SEO, AEO, GEO and AI Development
+          </h2>
+        </div>
+
+        <div className="space-y-3">
+          {seoFaqs.map((faq, idx) => {
+            const isOpen = openFaqIndex === idx;
+            return (
+              <article
+                key={faq.question}
+                className="border border-[#344B69] rounded-2xl overflow-hidden bg-[#101827]/75"
+              >
+                <button
+                  type="button"
+                  onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                  aria-expanded={isOpen}
+                  className="w-full text-left p-4 sm:p-5 flex items-center justify-between gap-3 font-display font-bold text-sm sm:text-base text-[#F4F7FB] hover:text-[#8BC5FF] transition-colors cursor-pointer"
+                >
+                  <span className="flex items-center gap-3">
+                    <span className="text-xs font-mono text-[#63A9FF]">
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
+                    <span>{faq.question}</span>
+                  </span>
+                  <ChevronDown
+                    className={`w-4 h-4 text-[#AAB8CA] shrink-0 transition-transform ${
+                      isOpen ? 'rotate-180 text-[#63A9FF]' : ''
+                    }`}
+                  />
+                </button>
+                <div
+                  className={`px-5 pb-5 pt-2 text-xs sm:text-sm text-[#B9D5F5] leading-relaxed border-t border-[#344B69] bg-[#101827] ${
+                    isOpen ? 'block' : 'hidden'
+                  }`}
+                >
+                  {faq.answer}
+                </div>
+              </article>
             );
           })}
         </div>
@@ -185,7 +241,7 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
             Site Review Brief
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
-            Prepare a Technical SEO, AEO &amp; GEO Review
+            Prepare a Technical SEO, AEO and GEO Review
           </h2>
           <p className="text-[#B9D5F5] text-xs sm:text-sm max-w-2xl">
             Enter your website URL below to generate a pre-filled email draft or jump to direct contact channels.
@@ -237,13 +293,13 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
         <div className="space-y-4">
           <span className="text-xs font-mono font-semibold text-[#8BC5FF] uppercase tracking-wider">
-            Why Engineering + SEO Matters
+            Why Engineering and SEO Work Better Together
           </span>
           <h3 className="text-2xl sm:text-3xl font-extrabold font-display text-[#F4F7FB]">
-            Code-Level Search &amp; Content Alignment
+            Code-Level Search and Content Alignment
           </h3>
           <p className="text-[#B9D5F5] text-sm leading-relaxed">
-            Combining full-stack frontend development with technical SEO, keyword clustering, AEO, and GEO eliminates the gap between recommendations and actual implementation.
+            Combining full stack frontend development with technical SEO, keyword clustering, AEO, and GEO removes the usual gap between audit recommendations and real code changes.
           </p>
         </div>
 
@@ -252,7 +308,7 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
             Ready to Strengthen Your Search Visibility?
           </h3>
           <p className="text-[#B9D5F5] text-xs sm:text-sm leading-relaxed">
-            Connect directly with {PERSONAL_INFO.name} via email or X to review site architecture, structured metadata, and content priorities.
+            Connect directly with {PERSONAL_INFO.name} via email or X to review site structure, metadata, Search Console indexing, and content priorities.
           </p>
           <button
             type="button"

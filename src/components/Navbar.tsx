@@ -11,6 +11,15 @@ interface NavbarProps {
   toggleAudio: () => void;
 }
 
+function getPathForPage(page: PageId): string {
+  if (page === 'home') return '/';
+  if (page === 'privacy') return '/privacy-policy';
+  if (page === 'terms') return '/terms-and-conditions';
+  if (page === 'block-master-privacy-policy') return '/block-master/privacy-policy';
+  if (page === 'block-master-terms-and-conditions') return '/block-master/terms-and-conditions';
+  return `/${page}`;
+}
+
 export const Navbar: React.FC<NavbarProps> = ({
   currentPage,
   onNavigate,
@@ -48,6 +57,17 @@ export const Navbar: React.FC<NavbarProps> = ({
     setMobileMenuOpen(false);
   };
 
+  const handleLinkClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    page: PageId
+  ) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+      return;
+    }
+    e.preventDefault();
+    handleNavClick(page);
+  };
+
   return (
     <>
       <header
@@ -64,9 +84,9 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         {/* Desktop Header (Unchanged on lg+) */}
         <div className="hidden lg:flex max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 items-center justify-between gap-4">
-          <button
-            type="button"
-            onClick={() => handleNavClick('home')}
+          <a
+            href="/"
+            onClick={(e) => handleLinkClick(e, 'home')}
             className="group text-left flex items-center gap-3 shrink-0 cursor-pointer"
             id="nav-brand-logo"
           >
@@ -96,16 +116,16 @@ export const Navbar: React.FC<NavbarProps> = ({
                 Developer &amp; SEO Specialist
               </span>
             </div>
-          </button>
+          </a>
 
           <nav aria-label="Primary navigation" className="flex items-center gap-1">
             {navItems.map((item) => {
               const isActive = currentPage === item.id;
               return (
-                <button
-                  type="button"
+                <a
                   key={item.id}
-                  onClick={() => handleNavClick(item.id)}
+                  href={getPathForPage(item.id)}
+                  onClick={(e) => handleLinkClick(e, item.id)}
                   id={`nav-link-${item.id}`}
                   aria-current={isActive ? 'page' : undefined}
                   className={`relative px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
@@ -122,7 +142,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     />
                   )}
                   <span className="relative z-10">{item.label}</span>
-                </button>
+                </a>
               );
             })}
           </nav>
@@ -145,17 +165,17 @@ export const Navbar: React.FC<NavbarProps> = ({
               )}
             </motion.button>
 
-            <motion.button
-              type="button"
+            <motion.a
+              href="/contact"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.97 }}
-              onClick={() => handleNavClick('contact')}
+              onClick={(e) => handleLinkClick(e, 'contact')}
               id="btn-nav-contact"
               className="rounded-xl px-4 py-2.5 text-xs font-bold bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] shadow-[0_0_24px_rgba(99,169,255,0.18)] transition-all flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer"
             >
               <span>Connect</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
-            </motion.button>
+            </motion.a>
           </div>
         </div>
 
@@ -271,17 +291,17 @@ export const Navbar: React.FC<NavbarProps> = ({
                   ).map((item) => {
                     const isActive = currentPage === item.id;
                     return (
-                      <button
-                        type="button"
+                      <a
                         key={item.id}
-                        onClick={() => handleNavClick(item.id)}
+                        href={getPathForPage(item.id)}
+                        onClick={(e) => handleLinkClick(e, item.id)}
                         className={`text-left text-lg font-display font-bold py-3.5 transition-colors flex items-center justify-between cursor-pointer ${
                           isActive ? 'text-[#63A9FF]' : 'text-[#F4F7FB] hover:text-[#8BC5FF]'
                         }`}
                       >
                         <span>{item.label}</span>
                         <ArrowUpRight className="w-4 h-4 text-[#AAB8CA]" />
-                      </button>
+                      </a>
                     );
                   })}
                 </div>
@@ -306,18 +326,18 @@ export const Navbar: React.FC<NavbarProps> = ({
                   ).map((sub) => {
                     const isSubActive = currentPage === sub.id;
                     return (
-                      <button
-                        type="button"
+                      <a
                         key={sub.id}
-                        onClick={() => handleNavClick(sub.id)}
-                        className={`text-left px-3 py-2.5 rounded-xl border font-medium transition-colors cursor-pointer ${
+                        href={getPathForPage(sub.id)}
+                        onClick={(e) => handleLinkClick(e, sub.id)}
+                        className={`text-left px-3 py-2.5 rounded-xl border font-medium transition-colors cursor-pointer block ${
                           isSubActive
                             ? 'bg-[#63A9FF]/18 border-[#63A9FF] text-[#63A9FF]'
                             : 'bg-[#263B58]/80 border-[#344B69] text-[#F4F7FB] hover:border-[#63A9FF]'
                         }`}
                       >
                         {sub.label}
-                      </button>
+                      </a>
                     );
                   })}
                 </div>

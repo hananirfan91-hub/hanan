@@ -24,101 +24,101 @@ interface PageSeoConfig {
 
 const SEO_CONFIGS: Record<PageId, PageSeoConfig> = {
   home: {
-    title: 'Hanan Irfan | Multidisciplinary Developer, SEO Specialist & Entrepreneur',
+    title: 'Hanan Irfan - AI Developer and SEO, AEO, GEO Specialist in Rahim Yar Khan, Pakistan',
     description:
-      'Official portfolio of Hanan Irfan — Multidisciplinary Developer, AI Developer & SEO/AEO/GEO Specialist from Rahim Yar Khan, Pakistan. BSCS 5th Semester (CGPA 3.65) at KFUEIT.',
+      'Official portfolio of Hanan Irfan, an AI developer, full stack web engineer, and SEO, AEO, and GEO specialist from Rahim Yar Khan, Pakistan. Explore projects, services, and verified credentials.',
     keywords:
-      'Hanan Irfan, Abdul Hanan Irfan, AI Developer, Full-Stack Developer, Technical SEO, AEO, GEO, AIO, ASO, The Sports Room, NEXA POS, KFUEIT, Rahim Yar Khan',
+      'Hanan Irfan, Abdul Hanan Irfan, AI developer Rahim Yar Khan, best AI developer RYK, best AI developer Pakistan, top SEO expert Pakistan, SEO AEO GEO specialist Pakistan, RYK SEO expert, Rahim Yar Khan web developer, Answer Engine Optimization Pakistan, Generative Engine Optimization expert, full stack developer KFUEIT, The Sports Room, NEXA POS, BLOCK MASTER',
     canonicalPath: '/',
     ogType: 'profile',
     breadcrumbLabel: 'Home',
   },
   about: {
-    title: 'About Hanan Irfan | BSCS (5th Semester) @ KFUEIT & Founder of The Sports Room',
+    title: 'About Hanan Irfan - AI Developer and BSCS Student at KFUEIT Rahim Yar Khan',
     description:
-      "Learn about Hanan Irfan's Computer Science academic record at KFUEIT (CGPA 3.65, Dean's Honor Certificate), leadership at The Sports Room and ACM KFUEIT, and verified Google AI credentials.",
+      'Learn about Hanan Irfan, a Computer Science student at KFUEIT in Rahim Yar Khan with a 3.65 CGPA, Dean Honor Certificate, Google AI Professional Certificate, and leadership at The Sports Room and ACM KFUEIT.',
     keywords:
-      "Hanan Irfan biography, KFUEIT BS Computer Science, Dean's Honor Certificate, Google AI Professional Certificate, ACM KFUEIT, D'Educationist Ambassador",
+      'About Hanan Irfan, Hanan Irfan KFUEIT, AI developer Rahim Yar Khan, Dean Honor Certificate KFUEIT, Google AI Professional Certificate Pakistan, ACM KFUEIT Development Head, The Sports Room founder',
     canonicalPath: '/about',
     ogType: 'profile',
     breadcrumbLabel: 'About',
   },
   skills: {
-    title: 'Skills & Expertise | AI Dev, Full-Stack, SEO, AEO & GEO — Hanan Irfan',
+    title: 'Skills and Tech Stack - AI Development, Full Stack, SEO, AEO and GEO by Hanan Irfan',
     description:
-      'Technical stack and expertise of Hanan Irfan: AI Development, React, Next.js, TypeScript, Technical SEO, Answer Engine Optimization (AEO), GEO, Keyword Clustering & Content Strategy.',
+      'Explore Hanan Irfan technical skills across AI application development, React, Next.js, TypeScript, Firebase, Supabase, Technical SEO, Answer Engine Optimization, and Generative Engine Optimization.',
     keywords:
-      'Hanan Irfan skills, React TypeScript developer, AI development, Technical SEO, Answer Engine Optimization, Generative Engine Optimization, Firebase, Supabase',
+      'Hanan Irfan skills, AI developer tech stack Pakistan, React Next.js TypeScript developer RYK, Technical SEO specialist Pakistan, AEO GEO optimization skills, keyword research and clustering, prompt engineering Pakistan',
     canonicalPath: '/skills',
     ogType: 'website',
     breadcrumbLabel: 'Skills',
   },
   experience: {
-    title: 'Experience & Leadership | Hanan Irfan Portfolio',
+    title: 'Experience and Leadership - Hanan Irfan Portfolio',
     description:
-      "Leadership and software engineering experience of Hanan Irfan across The Sports Room, ACM KFUEIT, D'Educationist, HI Digital Group, and KFUEIT.",
+      'Leadership and engineering work of Hanan Irfan across The Sports Room, ACM KFUEIT, D Educationist, HI Digital Group, and software consulting in Rahim Yar Khan and Pakistan.',
     keywords:
-      'Hanan Irfan experience, The Sports Room founder, ACM KFUEIT Development Team Head, HI Digital Group, Full-Stack Developer Pakistan',
+      'Hanan Irfan experience, AI developer portfolio Pakistan, The Sports Room AI developer, ACM KFUEIT web developer, Rahim Yar Khan software engineer, SEO consultant Pakistan',
     canonicalPath: '/experience',
     ogType: 'profile',
     breadcrumbLabel: 'Experience',
   },
   projects: {
-    title: 'Projects Portfolio | Hanan Irfan — Web Apps, AI & SEO',
+    title: 'Projects Portfolio - AI Apps, SaaS, Web Tools and Games by Hanan Irfan',
     description:
-      'Explore 11 live web apps and platforms built by Hanan Irfan, including The Sports Room, NEXA POS System, ACM KFUEIT, Free Tools Hub, and AI Tool Guide.',
+      'Browse live web applications, AI directories, SaaS platforms, and games built by Hanan Irfan including The Sports Room, NEXA POS System, Free Tools Hub, AI Tool Guide, ACM KFUEIT, and BLOCK MASTER.',
     keywords:
-      'Hanan Irfan projects, The Sports Room, NEXA POS System, Free Tools Hub, AI Tool Guide, HI Digital Group, React SaaS projects',
+      'Hanan Irfan projects, AI projects Pakistan, The Sports Room, NEXA POS System, Free Tools Hub, AI Tool Guide, BLOCK MASTER game, React TypeScript portfolio Pakistan, web developer RYK projects',
     canonicalPath: '/projects',
     ogType: 'website',
     breadcrumbLabel: 'Projects',
   },
   services: {
-    title: 'Digital & Technical Services | AI, Web Apps, SEO, AEO & GEO — Hanan Irfan',
+    title: 'Services - AI Development, Web Apps, SEO, AEO and GEO in Rahim Yar Khan and Pakistan',
     description:
-      'AI development, full-stack React/Next.js web applications, technical SEO, AEO, GEO, keyword strategy, and UI/UX services by Hanan Irfan.',
+      'Work with Hanan Irfan for AI application development, full stack React and Next.js websites, Technical SEO, Answer Engine Optimization, and Generative Engine Optimization in Rahim Yar Khan and across Pakistan.',
     keywords:
-      'AI development services, full-stack web consulting, Technical SEO consultant Pakistan, AEO GEO optimization, WordPress speed optimization',
+      'AI developer services Rahim Yar Khan, hire AI developer Pakistan, best SEO services RYK, SEO AEO GEO consultant Pakistan, web app developer Rahim Yar Khan, Google Search Console expert Pakistan',
     canonicalPath: '/services',
     ogType: 'website',
     breadcrumbLabel: 'Services',
   },
   'web-development': {
-    title: 'Web & Full-Stack Development | Hanan Irfan — Rahim Yar Khan',
+    title: 'Full Stack Web Development in Rahim Yar Khan and Pakistan - Hanan Irfan',
     description:
-      'Mobile-first React, Next.js, TypeScript, Firebase, and Supabase web application engineering by Hanan Irfan in Rahim Yar Khan, Pakistan.',
+      'Fast, mobile-friendly React, Next.js, TypeScript, Firebase, and Supabase web applications built with clean SEO architecture by Hanan Irfan in Rahim Yar Khan, Pakistan.',
     keywords:
-      'Web Developer Rahim Yar Khan, React Developer Pakistan, Next.js TypeScript Engineer, Full-Stack SaaS Developer',
+      'web developer Rahim Yar Khan, best web developer RYK, React Next.js developer Pakistan, full stack developer Pakistan, SaaS MVP builder RYK, PWA developer Pakistan',
     canonicalPath: '/web-development',
     ogType: 'website',
     breadcrumbLabel: 'Web Development',
   },
   'seo-expert': {
-    title: 'SEO, AEO, GEO & AIO Consulting | Hanan Irfan — Rahim Yar Khan',
+    title: 'SEO, AEO and GEO Expert in Rahim Yar Khan and Pakistan - Hanan Irfan',
     description:
-      'Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AIO, and keyword clustering by Hanan Irfan.',
+      'Grow search and AI visibility with Hanan Irfan, an SEO, AEO, and GEO specialist in Rahim Yar Khan, Pakistan. Technical SEO audits, Google Search Console indexing, schema markup, and human content strategy.',
     keywords:
-      'SEO Specialist Rahim Yar Khan, Technical SEO audit, Answer Engine Optimization AEO, Generative Engine Optimization GEO, llms.txt AIO',
+      'SEO expert Rahim Yar Khan, best SEO expert RYK, top SEO expert Pakistan, Pakistan top SEO AEO GEO expert, AEO specialist Pakistan, GEO specialist Pakistan, Google Search Console indexing expert, Answer Engine Optimization RYK, Generative Engine Optimization Pakistan',
     canonicalPath: '/seo-expert',
     ogType: 'website',
-    breadcrumbLabel: 'SEO, AEO & GEO',
+    breadcrumbLabel: 'SEO, AEO and GEO',
   },
   'graphic-design': {
-    title: 'UI/UX & Brand Design | Hanan Irfan — Rahim Yar Khan',
+    title: 'UI, UX and Visual Design in Rahim Yar Khan - Hanan Irfan',
     description:
-      'Human-centered UI/UX wireframes, responsive design systems, and clean visual brand assets engineered by Hanan Irfan.',
+      'Clean UI and UX layouts, responsive design systems, and brand graphics created for web apps and digital businesses by Hanan Irfan.',
     keywords:
-      'UI UX Designer Rahim Yar Khan, Design Systems, Brand Identity, Tailwind CSS UI Architecture',
+      'UI UX designer Rahim Yar Khan, product design RYK, web interface designer Pakistan, brand visual design Hanan Irfan',
     canonicalPath: '/graphic-design',
     ogType: 'website',
-    breadcrumbLabel: 'UI/UX & Design',
+    breadcrumbLabel: 'UI and Design',
   },
   contact: {
-    title: 'Contact Hanan Irfan | Email, Location & Verified Social Profiles',
+    title: 'Contact Hanan Irfan - AI Developer and SEO Expert in Rahim Yar Khan, Pakistan',
     description:
-      'Contact Hanan Irfan directly via email (hananirfan91@gmail.com), WhatsApp, GitHub, LinkedIn, X (@hananirfan91), Instagram, Facebook, and TikTok.',
+      'Reach Hanan Irfan directly via email at hananirfan91@gmail.com or connect on LinkedIn, GitHub, X, and Instagram for AI development, web apps, and SEO, AEO, and GEO projects.',
     keywords:
-      'Contact Hanan Irfan, hananirfan91@gmail.com, Hire Full-Stack Developer Rahim Yar Khan, SEO Consultant Pakistan',
+      'Contact Hanan Irfan, hire AI developer RYK, hire SEO expert Pakistan, hananirfan91@gmail.com, Rahim Yar Khan developer contact',
     canonicalPath: '/contact',
     ogType: 'website',
     breadcrumbLabel: 'Contact',
@@ -305,10 +305,10 @@ function buildRouteJsonLd(page: PageId, config: PageSeoConfig, canonicalUrl: str
       name: config.breadcrumbLabel,
       url: canonicalUrl,
       provider: { '@id': `${BASE_URL}/#person` },
-      areaServed: ['Rahim Yar Khan', 'Pakistan', 'Worldwide'],
+      areaServed: ['Rahim Yar Khan', 'Punjab', 'Pakistan', 'Worldwide'],
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
-        name: 'Engineering, AI & Search Services',
+        name: 'Engineering, AI and Search Services',
         itemListElement: SERVICES.map((svc) => ({
           '@type': 'Offer',
           itemOffered: {
@@ -319,6 +319,18 @@ function buildRouteJsonLd(page: PageId, config: PageSeoConfig, canonicalUrl: str
         })),
       },
     });
+    if (page === 'seo-expert') {
+      graph.push({
+        '@type': 'FAQPage',
+        mainEntity: AEO_FAQS.filter(
+          (f) => f.category === 'SEO' || f.category === 'General'
+        ).map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
+      });
+    }
   } else if (page === 'contact') {
     graph.push({
       '@type': 'ContactPage',
