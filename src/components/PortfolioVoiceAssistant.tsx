@@ -329,18 +329,14 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
           whileHover={{ scale: 1.03 }}
           whileTap={{ scale: 0.97 }}
           aria-label="Open Portfolio Voice Assistant"
-          className="fixed bottom-20 right-4 lg:bottom-6 lg:right-6 z-40 safe-bottom rounded-full px-4 py-2.5 bg-[#263B58] hover:bg-[#2E486B] border border-[#63A9FF]/70 hover:border-[#8BC5FF] text-[#F4F7FB] shadow-[0_12px_30px_-8px_rgba(8,13,24,0.85),0_0_24px_rgba(99,169,255,0.22)] flex items-center gap-2.5 transition-all cursor-pointer"
+          className="fixed bottom-24 right-4 lg:bottom-24 lg:right-6 z-40 safe-bottom rounded-xl px-3.5 py-2 bg-[#140e24]/95 hover:bg-[#1f1636] border border-[#4d3b70] hover:border-[#a985f5] text-[#f4f2fc] shadow-[0_12px_30px_-8px_rgba(3,2,8,0.88)] flex items-center gap-2.5 transition-all cursor-pointer"
         >
-          <span className="relative w-8 h-8 rounded-full bg-[#63A9FF] text-[#101827] flex items-center justify-center shrink-0">
-            <Mic className="w-4 h-4" />
-            <span className="absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-[#8BC5FF] ring-2 ring-[#263B58]" />
+          <span className="relative w-7 h-7 rounded-lg bg-[#efeef7] text-[#0e0a19] flex items-center justify-center shrink-0">
+            <Mic className="w-3.5 h-3.5" />
           </span>
           <span className="text-left leading-tight pr-0.5">
-            <span className="block text-xs font-display font-bold text-[#F4F7FB]">
+            <span className="block text-xs font-medium text-[#f4f2fc]">
               Ask Assistant
-            </span>
-            <span className="hidden sm:block text-[10px] font-mono text-[#B9D5F5]">
-              Voice &amp; Instant Q&amp;A
             </span>
           </span>
         </motion.button>
@@ -357,19 +353,19 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 16, scale: 0.96 }}
             transition={{ type: 'spring', damping: 28, stiffness: 320 }}
-            className="fixed bottom-20 right-4 left-4 sm:left-auto sm:w-[410px] lg:bottom-6 lg:right-6 z-50 safe-bottom rounded-3xl bg-[#101827]/96 backdrop-blur-xl border border-[#344B69] shadow-[0_24px_60px_-12px_rgba(6,10,20,0.9),0_0_32px_rgba(99,169,255,0.18)] flex flex-col overflow-hidden max-h-[75vh] sm:max-h-[580px]"
+            className="fixed bottom-24 right-4 left-4 sm:left-auto sm:w-[400px] lg:bottom-24 lg:right-6 z-50 safe-bottom rounded-2xl bg-[#0e0a19]/96 border border-[#463668] shadow-[0_24px_60px_-12px_rgba(3,2,8,0.92)] flex flex-col overflow-hidden max-h-[70vh] sm:max-h-[540px]"
           >
             {/* Header */}
-            <div className="px-4 py-3.5 bg-[#263B58] border-b border-[#344B69] flex items-center justify-between gap-3">
+            <div className="px-4 py-3.5 bg-[#17112a] border-b border-[#342a4b] flex items-center justify-between gap-3">
               <div className="flex items-center gap-2.5 min-w-0">
-                <div className="w-9 h-9 rounded-xl bg-[#63A9FF]/20 border border-[#63A9FF]/50 flex items-center justify-center text-[#63A9FF] shrink-0">
+                <div className="w-9 h-9 rounded-lg bg-[#271b45] border border-[#594387] flex items-center justify-center text-[#c9b4fa] shrink-0">
                   <Sparkles className="w-4 h-4" />
                 </div>
                 <div className="min-w-0">
-                  <h2 className="text-sm font-bold font-display text-[#F4F7FB] truncate">
+                  <h2 className="text-sm font-semibold font-royal text-[#f4f2fc] truncate">
                     Portfolio Assistant
                   </h2>
-                  <p className="text-[11px] font-mono text-[#B9D5F5] truncate">
+                  <p className="text-[11px] font-mono text-[#d4d0e6] truncate">
                     {isListening
                       ? 'Listening to voice...'
                       : isSpeaking
@@ -391,8 +387,8 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                     title={voiceOutputEnabled ? 'Mute voice playback' : 'Enable voice playback'}
                     className={`p-2 rounded-xl border transition-colors cursor-pointer ${
                       voiceOutputEnabled
-                        ? 'bg-[#101827]/75 border-[#63A9FF]/45 text-[#63A9FF]'
-                        : 'bg-[#101827]/60 border-[#344B69] text-[#AAB8CA] hover:text-[#F4F7FB]'
+                        ? 'bg-[#07060d]/75 border-[#c9a65e]/45 text-[#c9a65e]'
+                        : 'bg-[#07060d]/60 border-[#382c54] text-[#a8a2c2] hover:text-[#f6f4fc]'
                     }`}
                   >
                     {voiceOutputEnabled ? (
@@ -408,7 +404,7 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                   onClick={handleReset}
                   aria-label="Reset conversation"
                   title="Reset conversation"
-                  className="p-2 rounded-xl bg-[#101827]/60 border border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF]/50 transition-colors cursor-pointer"
+                  className="p-2 rounded-xl bg-[#07060d]/60 border border-[#382c54] text-[#d4d0e6] hover:text-[#f6f4fc] hover:border-[#c9a65e]/50 transition-colors cursor-pointer"
                 >
                   <RotateCcw className="w-4 h-4" />
                 </button>
@@ -417,7 +413,7 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                   type="button"
                   onClick={handleClose}
                   aria-label="Close Portfolio Assistant"
-                  className="p-2 rounded-xl bg-[#101827]/60 border border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF]/50 transition-colors cursor-pointer"
+                  className="p-2 rounded-xl bg-[#07060d]/60 border border-[#382c54] text-[#d4d0e6] hover:text-[#f6f4fc] hover:border-[#c9a65e]/50 transition-colors cursor-pointer"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -438,17 +434,17 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                     <div
                       className={`max-w-[90%] rounded-2xl px-3.5 py-2.5 leading-relaxed ${
                         isUser
-                          ? 'bg-[#63A9FF] text-[#101827] font-semibold rounded-br-sm'
-                          : 'bg-[#263B58] border border-[#344B69] text-[#F4F7FB] rounded-bl-sm'
+                          ? 'bg-[#c9a65e] text-[#07060d] font-semibold rounded-br-sm'
+                          : 'bg-[#161026] border border-[#382c54] text-[#f6f4fc] rounded-bl-sm'
                       }`}
                     >
                       {!isUser && msg.reply?.title && msg.uid !== 'assistant-welcome' && (
-                        <div className="text-[11px] font-mono font-bold text-[#63A9FF] uppercase tracking-wider mb-1">
+                        <div className="text-[11px] font-mono font-bold text-[#c9a65e] uppercase tracking-wider mb-1">
                           {msg.reply.title}
                         </div>
                       )}
 
-                      <p className={isUser ? 'text-xs sm:text-[13px]' : 'text-xs sm:text-[13px] text-[#B9D5F5]'}>
+                      <p className={isUser ? 'text-xs sm:text-[13px]' : 'text-xs sm:text-[13px] text-[#d4d0e6]'}>
                         {msg.text}
                       </p>
 
@@ -461,7 +457,7 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                                 href={action.externalUrl}
                                 target={action.externalUrl.startsWith('mailto:') ? undefined : '_blank'}
                                 rel={action.externalUrl.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
-                                className="px-2.5 py-1 rounded-lg bg-[#101827]/85 border border-[#344B69] hover:border-[#63A9FF] text-[#8BC5FF] text-[11px] font-mono font-semibold inline-flex items-center gap-1 transition-colors"
+                                className="px-2.5 py-1 rounded-lg bg-[#07060d]/85 border border-[#382c54] hover:border-[#c9a65e] text-[#e0c37f] text-[11px] font-mono font-semibold inline-flex items-center gap-1 transition-colors"
                               >
                                 <span>{action.label}</span>
                                 <ExternalLink className="w-3 h-3" />
@@ -471,7 +467,7 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                                 key={action.label}
                                 type="button"
                                 onClick={() => handleActionClick(action)}
-                                className="px-2.5 py-1 rounded-lg bg-[#101827]/85 border border-[#344B69] hover:border-[#63A9FF] text-[#8BC5FF] text-[11px] font-mono font-semibold inline-flex items-center gap-1 transition-colors cursor-pointer"
+                                className="px-2.5 py-1 rounded-lg bg-[#07060d]/85 border border-[#382c54] hover:border-[#c9a65e] text-[#e0c37f] text-[11px] font-mono font-semibold inline-flex items-center gap-1 transition-colors cursor-pointer"
                               >
                                 <span>{action.label}</span>
                                 <ArrowUpRight className="w-3 h-3" />
@@ -489,16 +485,16 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                                   speakText(msg.reply?.spokenSummary || msg.text, msg.uid);
                                 }
                               }}
-                              className="px-2.5 py-1 rounded-lg bg-[#101827]/65 border border-[#344B69] hover:border-[#63A9FF] text-[#AAB8CA] hover:text-[#F4F7FB] text-[11px] font-mono inline-flex items-center gap-1 transition-colors cursor-pointer"
+                              className="px-2.5 py-1 rounded-lg bg-[#07060d]/65 border border-[#382c54] hover:border-[#c9a65e] text-[#a8a2c2] hover:text-[#f6f4fc] text-[11px] font-mono inline-flex items-center gap-1 transition-colors cursor-pointer"
                             >
                               {isCurrentlySpeaking ? (
                                 <>
-                                  <VolumeX className="w-3 h-3 text-[#63A9FF]" />
+                                  <VolumeX className="w-3 h-3 text-[#c9a65e]" />
                                   <span>Stop</span>
                                 </>
                               ) : (
                                 <>
-                                  <Volume2 className="w-3 h-3 text-[#63A9FF]" />
+                                  <Volume2 className="w-3 h-3 text-[#c9a65e]" />
                                   <span>Listen</span>
                                 </>
                               )}
@@ -513,8 +509,8 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
 
               {/* Quick Suggested Questions */}
               <div className="pt-1 space-y-1.5">
-                <span className="text-[10px] font-mono text-[#AAB8CA] uppercase tracking-wider flex items-center gap-1">
-                  <MessageSquare className="w-3 h-3 text-[#63A9FF]" />
+                <span className="text-[10px] font-mono text-[#a8a2c2] uppercase tracking-wider flex items-center gap-1">
+                  <MessageSquare className="w-3 h-3 text-[#c9a65e]" />
                   <span>Suggested Questions</span>
                 </span>
                 <div className="flex flex-wrap gap-1.5">
@@ -523,7 +519,7 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                       key={prompt}
                       type="button"
                       onClick={() => submitQuery(prompt)}
-                      className="px-2.5 py-1.5 rounded-xl bg-[#263B58]/70 hover:bg-[#263B58] border border-[#344B69] hover:border-[#63A9FF]/70 text-[#B9D5F5] hover:text-[#F4F7FB] text-[11px] font-medium text-left transition-colors cursor-pointer"
+                      className="px-2.5 py-1.5 rounded-xl bg-[#161026]/70 hover:bg-[#161026] border border-[#382c54] hover:border-[#c9a65e]/70 text-[#d4d0e6] hover:text-[#f6f4fc] text-[11px] font-medium text-left transition-colors cursor-pointer"
                     >
                       {prompt}
                     </button>
@@ -536,7 +532,7 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
 
             {/* Status Hint */}
             {voiceStatusNote && (
-              <div className="px-4 py-1.5 bg-[#263B58]/80 border-t border-[#344B69] text-[11px] font-mono text-[#8BC5FF]">
+              <div className="px-4 py-1.5 bg-[#161026]/80 border-t border-[#382c54] text-[11px] font-mono text-[#e0c37f]">
                 {voiceStatusNote}
               </div>
             )}
@@ -544,7 +540,7 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
             {/* Voice + Text Input Composer */}
             <form
               onSubmit={handleFormSubmit}
-              className="p-3 bg-[#101827] border-t border-[#344B69] flex items-center gap-2"
+              className="p-3 bg-[#07060d] border-t border-[#382c54] flex items-center gap-2"
             >
               <button
                 type="button"
@@ -559,8 +555,8 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                 }
                 className={`p-2.5 rounded-xl border transition-all shrink-0 cursor-pointer ${
                   isListening
-                    ? 'bg-[#63A9FF] border-[#8BC5FF] text-[#101827] animate-pulse'
-                    : 'bg-[#263B58] border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF]'
+                    ? 'bg-[#c9a65e] border-[#e0c37f] text-[#07060d] animate-pulse'
+                    : 'bg-[#161026] border-[#382c54] text-[#d4d0e6] hover:text-[#f6f4fc] hover:border-[#c9a65e]'
                 }`}
               >
                 {isListening ? <MicOff className="w-4 h-4" /> : <Mic className="w-4 h-4" />}
@@ -573,14 +569,14 @@ export const PortfolioVoiceAssistant: React.FC<PortfolioVoiceAssistantProps> = (
                 onChange={(e) => setInputValue(e.target.value)}
                 placeholder={isListening ? 'Listening...' : 'Ask about projects, skills, CV...'}
                 aria-label="Ask Hanan Irfan's portfolio assistant"
-                className="flex-1 min-w-0 px-3.5 py-2.5 rounded-xl bg-[#263B58]/70 border border-[#344B69] text-[#F4F7FB] placeholder-[#AAB8CA]/80 text-xs focus:outline-none focus:border-[#63A9FF]"
+                className="flex-1 min-w-0 px-3.5 py-2.5 rounded-xl bg-[#161026]/70 border border-[#382c54] text-[#f6f4fc] placeholder-[#a8a2c2]/80 text-xs focus:outline-none focus:border-[#c9a65e]"
               />
 
               <button
                 type="submit"
                 disabled={!inputValue.trim()}
                 aria-label="Send question"
-                className="p-2.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] disabled:opacity-45 disabled:hover:bg-[#63A9FF] text-[#101827] font-bold transition-colors shrink-0 cursor-pointer disabled:cursor-not-allowed"
+                className="p-2.5 rounded-xl bg-[#c9a65e] hover:bg-[#e0c37f] disabled:opacity-45 disabled:hover:bg-[#c9a65e] text-[#07060d] font-bold transition-colors shrink-0 cursor-pointer disabled:cursor-not-allowed"
               >
                 <Send className="w-4 h-4" />
               </button>

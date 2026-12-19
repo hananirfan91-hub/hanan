@@ -79,18 +79,18 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
     >
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-6">
         <div className="flex items-center gap-3">
-          <span className="text-xs font-mono font-bold text-[#63A9FF]">
+          <span className="text-xs font-mono font-bold text-[#c9a65e]">
             {viewMode === 'carousel'
               ? `Project ${activeIndex + 1} of ${projects.length}`
               : `Showing All ${projects.length} Projects`}
           </span>
           {viewMode === 'carousel' && (
             <>
-              <span aria-hidden="true" className="hidden sm:inline text-[#AAB8CA]/60">
+              <span aria-hidden="true" className="hidden sm:inline text-[#a8a2c2]/60">
                 &middot;
               </span>
-              <div className="hidden sm:flex items-center gap-1.5 text-xs font-mono text-[#AAB8CA]">
-                <MoveHorizontal className="w-3.5 h-3.5 text-[#63A9FF]" />
+              <div className="hidden sm:flex items-center gap-1.5 text-xs font-mono text-[#a8a2c2]">
+                <MoveHorizontal className="w-3.5 h-3.5 text-[#c9a65e]" />
                 <span>Drag, swipe, or tap card to explore</span>
               </div>
             </>
@@ -101,7 +101,7 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
           <button
             type="button"
             onClick={() => setViewMode((m) => (m === 'carousel' ? 'grid' : 'carousel'))}
-            className="px-3 py-2 rounded-xl bg-[#263B58]/80 border border-[#344B69] text-[#F4F7FB] hover:border-[#63A9FF] hover:text-[#8BC5FF] transition-colors cursor-pointer inline-flex items-center gap-1.5 text-xs font-mono font-semibold"
+            className="px-3 py-2 rounded-xl bg-[#161026]/80 border border-[#382c54] text-[#f6f4fc] hover:border-[#c9a65e] hover:text-[#e0c37f] transition-colors cursor-pointer inline-flex items-center gap-1.5 text-xs font-mono font-semibold"
           >
             {viewMode === 'carousel' ? (
               <>
@@ -121,7 +121,7 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
               <button
                 type="button"
                 onClick={prevSlide}
-                className="p-2.5 rounded-xl bg-[#263B58]/80 border border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF] transition-colors cursor-pointer"
+                className="p-2.5 rounded-xl bg-[#161026]/80 border border-[#382c54] text-[#d4d0e6] hover:text-[#f6f4fc] hover:border-[#c9a65e] transition-colors cursor-pointer"
                 aria-label="Previous Project"
               >
                 <ChevronLeft className="w-5 h-5" />
@@ -129,7 +129,7 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
               <button
                 type="button"
                 onClick={nextSlide}
-                className="p-2.5 rounded-xl bg-[#263B58]/80 border border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF] transition-colors cursor-pointer"
+                className="p-2.5 rounded-xl bg-[#161026]/80 border border-[#382c54] text-[#d4d0e6] hover:text-[#f6f4fc] hover:border-[#c9a65e] transition-colors cursor-pointer"
                 aria-label="Next Project"
               >
                 <ChevronRight className="w-5 h-5" />
@@ -155,16 +155,16 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
 
               <div className="space-y-4">
                 <div className="flex items-center justify-between gap-2 text-xs font-mono">
-                  <span className="text-[#63A9FF] font-bold">Project {project.number}</span>
-                  <span className="text-[#AAB8CA] truncate">{project.category}</span>
+                  <span className="text-[#c9a65e] font-bold">Project {project.number}</span>
+                  <span className="text-[#a8a2c2] truncate">{project.category}</span>
                 </div>
 
                 {project.image && (
                   <div
-                    className={`h-40 rounded-2xl overflow-hidden border border-[#344B69] relative group/img ${
+                    className={`h-40 rounded-2xl overflow-hidden border border-[#382c54] relative group/img ${
                       project.preserveAspectRatio
-                        ? 'bg-[#101827] flex items-center justify-center p-3'
-                        : 'bg-[#101827]'
+                        ? 'bg-[#07060d] flex items-center justify-center p-3'
+                        : 'bg-[#07060d]'
                     }`}
                   >
                     <img
@@ -191,11 +191,11 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                   </div>
                 )}
 
-                <h3 className="text-xl font-bold font-display text-[#F4F7FB] group-hover:text-[#63A9FF] transition-colors">
+                <h3 className="text-xl font-bold font-display text-[#f6f4fc] group-hover:text-[#c9a65e] transition-colors">
                   {project.title}
                 </h3>
 
-                <p className="text-[#B9D5F5] text-xs sm:text-sm line-clamp-3 leading-relaxed">
+                <p className="text-[#d4d0e6] text-xs sm:text-sm line-clamp-3 leading-relaxed">
                   {project.description}
                 </p>
 
@@ -203,7 +203,7 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                   {project.technologies.slice(0, 4).map((tech, idx) => (
                     <span
                       key={idx}
-                      className="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-[#101827]/75 border border-[#344B69] text-[#B9D5F5]"
+                      className="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-[#07060d]/75 border border-[#382c54] text-[#d4d0e6]"
                     >
                       {tech}
                     </span>
@@ -211,14 +211,14 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                 </div>
               </div>
 
-              <div className="pt-5 border-t border-[#344B69] flex items-center justify-between gap-3 mt-5">
+              <div className="pt-5 border-t border-[#382c54] flex items-center justify-between gap-3 mt-5">
                 <button
                   type="button"
                   onClick={(e) => {
                     e.stopPropagation();
                     onSelectProject(project);
                   }}
-                  className="px-4 py-2 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
+                  className="px-4 py-2 rounded-xl bg-[#c9a65e] hover:bg-[#e0c37f] text-[#07060d] text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
                 >
                   <span>Explore Details</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -229,7 +229,7 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={(e) => e.stopPropagation()}
-                  className="p-2.5 rounded-xl bg-[#101827]/75 border border-[#344B69] text-[#B9D5F5] hover:text-[#8BC5FF] hover:border-[#63A9FF] transition-colors"
+                  className="p-2.5 rounded-xl bg-[#07060d]/75 border border-[#382c54] text-[#d4d0e6] hover:text-[#e0c37f] hover:border-[#c9a65e] transition-colors"
                   aria-label={`Open ${project.title} live site`}
                 >
                   <ExternalLink className="w-4 h-4" />
@@ -301,8 +301,8 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                       itemType={project.seoTitle ? 'https://schema.org/CreativeWork' : undefined}
                       className={`shrink-0 rounded-3xl p-6 border transition-colors duration-300 ${
                         isCenter
-                          ? 'bg-[#263B58] border-[#63A9FF]/75 shadow-[0_20px_48px_rgba(8,13,24,0.8),0_0_28px_rgba(99,169,255,0.18)]'
-                          : 'bg-[#263B58]/70 border-[#344B69] hover:border-[#63A9FF]/60'
+                          ? 'bg-[#161026] border-[#c9a65e]/75 shadow-[0_20px_48px_rgba(8,13,24,0.8),0_0_28px_rgba(201,166,94,0.18)]'
+                          : 'bg-[#161026]/70 border-[#382c54] hover:border-[#c9a65e]/60'
                       }`}
                     >
                       {project.seoTitle && <meta itemProp="name" content={project.seoTitle} />}
@@ -313,16 +313,16 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
 
                       <div className="space-y-4">
                         <div className="flex items-center justify-between gap-2 text-xs font-mono">
-                          <span className="text-[#63A9FF] font-bold">Project {project.number}</span>
-                          <span className="text-[#AAB8CA] truncate">{project.category}</span>
+                          <span className="text-[#c9a65e] font-bold">Project {project.number}</span>
+                          <span className="text-[#a8a2c2] truncate">{project.category}</span>
                         </div>
 
                         {project.image && (
                           <div
-                            className={`h-40 rounded-2xl overflow-hidden border border-[#344B69] relative group/img ${
+                            className={`h-40 rounded-2xl overflow-hidden border border-[#382c54] relative group/img ${
                               project.preserveAspectRatio
-                                ? 'bg-[#101827] flex items-center justify-center p-3'
-                                : 'bg-[#101827]'
+                                ? 'bg-[#07060d] flex items-center justify-center p-3'
+                                : 'bg-[#07060d]'
                             }`}
                           >
                             <img
@@ -348,11 +348,11 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                           </div>
                         )}
 
-                        <h3 className="text-xl font-bold font-display text-[#F4F7FB] hover:text-[#8BC5FF] transition-colors">
+                        <h3 className="text-xl font-bold font-display text-[#f6f4fc] hover:text-[#e0c37f] transition-colors">
                           {project.title}
                         </h3>
 
-                        <p className="text-[#B9D5F5] text-xs sm:text-sm line-clamp-3 leading-relaxed">
+                        <p className="text-[#d4d0e6] text-xs sm:text-sm line-clamp-3 leading-relaxed">
                           {project.description}
                         </p>
 
@@ -360,7 +360,7 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                           {project.technologies.slice(0, 4).map((tech, idx) => (
                             <span
                               key={idx}
-                              className="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-[#101827]/75 border border-[#344B69] text-[#B9D5F5]"
+                              className="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-[#07060d]/75 border border-[#382c54] text-[#d4d0e6]"
                             >
                               {tech}
                             </span>
@@ -368,14 +368,14 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                         </div>
                       </div>
 
-                      <div className="pt-5 border-t border-[#344B69] flex items-center justify-between gap-3 mt-5">
+                      <div className="pt-5 border-t border-[#382c54] flex items-center justify-between gap-3 mt-5">
                         <button
                           type="button"
                           onClick={(e) => {
                             e.stopPropagation();
                             onSelectProject(project);
                           }}
-                          className="px-4 py-2 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
+                          className="px-4 py-2 rounded-xl bg-[#c9a65e] hover:bg-[#e0c37f] text-[#07060d] text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
                         >
                           <span>Explore Details</span>
                           <ArrowUpRight className="w-3.5 h-3.5" />
@@ -386,7 +386,7 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={(e) => e.stopPropagation()}
-                          className="p-2.5 rounded-xl bg-[#101827]/75 border border-[#344B69] text-[#B9D5F5] hover:text-[#8BC5FF] hover:border-[#63A9FF] transition-colors"
+                          className="p-2.5 rounded-xl bg-[#07060d]/75 border border-[#382c54] text-[#d4d0e6] hover:text-[#e0c37f] hover:border-[#c9a65e] transition-colors"
                           aria-label={`Open ${project.title} live site`}
                         >
                           <ExternalLink className="w-4 h-4" />
@@ -407,8 +407,8 @@ export const Project3DCarousel: React.FC<Project3DCarouselProps> = ({
                 onClick={() => setActiveIndex(idx)}
                 className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
                   activeIndex === idx
-                    ? 'w-8 bg-[#63A9FF]'
-                    : 'w-2 bg-[#344B69] hover:bg-[#63A9FF]/60'
+                    ? 'w-8 bg-[#c9a65e]'
+                    : 'w-2 bg-[#382c54] hover:bg-[#c9a65e]/60'
                 }`}
                 aria-label={`Go to project ${idx + 1}: ${p.title}`}
               />

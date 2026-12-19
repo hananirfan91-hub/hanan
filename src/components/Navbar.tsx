@@ -71,14 +71,16 @@ export const Navbar: React.FC<NavbarProps> = ({
   return (
     <>
       <header
-        className={`sticky top-0 left-0 right-0 z-50 safe-top transition-all duration-300 ${
+        className={`${
+          currentPage === 'home' ? 'fixed' : 'sticky'
+        } top-0 left-0 right-0 z-50 safe-top transition-all duration-300 ${
           scrolled
-            ? 'bg-[#101827]/95 backdrop-blur-md border-b border-[#344B69] py-3 shadow-[0_8px_32px_rgba(8,13,24,0.65)]'
-            : 'bg-[#101827]/88 backdrop-blur-sm border-b border-[#344B69]/75 py-4'
+            ? 'bg-[#090710]/94 border-b border-[#3a2e55] py-3 shadow-[0_8px_32px_rgba(3,2,8,0.75)]'
+            : 'bg-[#090710]/72 border-b border-[#3a2e55]/45 py-3.5'
         }`}
       >
         <div
-          className="absolute bottom-0 left-0 h-[2px] bg-gradient-to-r from-[#63A9FF] to-[#8BC5FF] transition-all duration-150"
+          className="absolute bottom-0 left-0 h-[1.5px] bg-gradient-to-r from-[#8d64df] to-[#e2e4f0] transition-all duration-150"
           style={{ width: `${scrollProgress}%` }}
         />
 
@@ -90,7 +92,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             className="group text-left flex items-center gap-3 shrink-0 cursor-pointer"
             id="nav-brand-logo"
           >
-            <div className="w-10 h-10 rounded-xl overflow-hidden border border-[#344B69] group-hover:border-[#63A9FF] transition-colors shrink-0 bg-[#263B58]">
+            <div className="w-10 h-10 rounded-xl overflow-hidden border border-[#382c54] group-hover:border-[#c9a65e] transition-colors shrink-0 bg-[#161026]">
               <img
                 src="/avatar.webp"
                 alt="Hanan Irfan portrait"
@@ -109,10 +111,10 @@ export const Navbar: React.FC<NavbarProps> = ({
               />
             </div>
             <div>
-              <span className="font-display font-extrabold text-lg sm:text-xl tracking-tight text-[#F4F7FB] group-hover:text-[#63A9FF] transition-colors block leading-none whitespace-nowrap">
+              <span className="font-display font-extrabold text-lg sm:text-xl tracking-tight text-[#f6f4fc] group-hover:text-[#c9a65e] transition-colors block leading-none whitespace-nowrap">
                 {PERSONAL_INFO.name}
               </span>
-              <span className="text-[11px] font-mono text-[#AAB8CA] block mt-0.5 whitespace-nowrap">
+              <span className="text-[11px] font-mono text-[#a8a2c2] block mt-0.5 whitespace-nowrap">
                 Developer &amp; SEO Specialist
               </span>
             </div>
@@ -128,17 +130,17 @@ export const Navbar: React.FC<NavbarProps> = ({
                   onClick={(e) => handleLinkClick(e, item.id)}
                   id={`nav-link-${item.id}`}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`relative px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                  className={`relative px-3.5 py-2 rounded-lg text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                     isActive
-                      ? 'text-[#101827] font-bold'
-                      : 'text-[#B9D5F5] hover:text-[#F4F7FB] hover:bg-[#263B58]/60'
+                      ? 'text-[#0c0816] font-semibold'
+                      : 'text-[#d4d0e6] hover:text-white hover:bg-[#1e1633]/80'
                   }`}
                 >
                   {isActive && (
                     <motion.span
                       layoutId="navbar-active-tab"
                       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                      className="absolute inset-0 rounded-xl bg-[#63A9FF] shadow-[0_0_20px_rgba(99,169,255,0.22)] -z-10"
+                      className="absolute inset-0 rounded-lg bg-[#f2f0fa] -z-10"
                     />
                   )}
                   <span className="relative z-10">{item.label}</span>
@@ -153,15 +155,15 @@ export const Navbar: React.FC<NavbarProps> = ({
               type="button"
               whileTap={{ scale: 0.94 }}
               onClick={toggleAudio}
-              className="p-2.5 rounded-xl bg-[#263B58]/70 border border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF] transition-colors cursor-pointer"
+              className="p-2 rounded-lg bg-[#181229]/90 border border-[#3c3059] text-[#d4d0e6] hover:text-white hover:border-[#a985f5] transition-colors cursor-pointer"
               title={audioEnabled ? 'Mute background music' : 'Play background music'}
               aria-label={audioEnabled ? 'Mute background music' : 'Play background music'}
               id="btn-audio-toggle"
             >
               {audioEnabled ? (
-                <Volume2 className="w-4 h-4 text-[#63A9FF]" />
+                <Volume2 className="w-4 h-4 text-[#bfa5f5]" />
               ) : (
-                <VolumeX className="w-4 h-4 text-[#AAB8CA]" />
+                <VolumeX className="w-4 h-4 text-[#a9a4bf]" />
               )}
             </motion.button>
 
@@ -171,7 +173,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               whileTap={{ scale: 0.97 }}
               onClick={(e) => handleLinkClick(e, 'contact')}
               id="btn-nav-contact"
-              className="rounded-xl px-4 py-2.5 text-xs font-bold bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] shadow-[0_0_24px_rgba(99,169,255,0.18)] transition-all flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer"
+              className="rounded-lg px-4 py-2 text-xs font-semibold bg-[#f2f0fa] hover:bg-white text-[#0c0816] transition-colors flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer"
             >
               <span>Connect</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
@@ -187,7 +189,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 type="button"
                 onClick={() => handleNavClick('home')}
                 aria-label="Back to Home"
-                className="p-2 rounded-xl bg-[#263B58]/80 border border-[#344B69] text-[#F4F7FB] hover:border-[#63A9FF] transition-colors cursor-pointer"
+                className="p-2 rounded-xl bg-[#161026]/80 border border-[#382c54] text-[#f6f4fc] hover:border-[#c9a65e] transition-colors cursor-pointer"
               >
                 <ArrowLeft className="w-4 h-4" />
               </button>
@@ -196,7 +198,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 type="button"
                 onClick={() => handleNavClick('projects')}
                 aria-label="Browse Projects"
-                className="p-2 rounded-xl bg-[#263B58]/80 border border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF] transition-colors cursor-pointer"
+                className="p-2 rounded-xl bg-[#161026]/80 border border-[#382c54] text-[#d4d0e6] hover:text-[#f6f4fc] hover:border-[#c9a65e] transition-colors cursor-pointer"
               >
                 <Search className="w-4 h-4" />
               </button>
@@ -209,7 +211,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             className="flex items-center gap-2 cursor-pointer"
             aria-label="Hanan Irfan Home"
           >
-            <div className="w-8 h-8 rounded-xl overflow-hidden border border-[#63A9FF]/50 bg-[#263B58] shadow-[0_0_16px_rgba(99,169,255,0.18)]">
+            <div className="w-8 h-8 rounded-xl overflow-hidden border border-[#c9a65e]/50 bg-[#161026] shadow-[0_0_16px_rgba(201,166,94,0.18)]">
               <img
                 src="/avatar.webp"
                 alt="Hanan Irfan"
@@ -227,7 +229,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 className="w-full h-full object-cover aspect-square"
               />
             </div>
-            <span className="font-display font-black text-base tracking-tight text-[#F4F7FB]">
+            <span className="font-display font-black text-base tracking-tight text-[#f6f4fc]">
               {PERSONAL_INFO.primaryBrand}
             </span>
           </button>
@@ -237,9 +239,9 @@ export const Navbar: React.FC<NavbarProps> = ({
               type="button"
               onClick={toggleAudio}
               aria-label={audioEnabled ? 'Mute background music' : 'Play background music'}
-              className="p-2 rounded-xl bg-[#263B58]/80 border border-[#344B69] text-[#F4F7FB] cursor-pointer"
+              className="p-2 rounded-xl bg-[#161026]/80 border border-[#382c54] text-[#f6f4fc] cursor-pointer"
             >
-              {audioEnabled ? <Volume2 className="w-4 h-4 text-[#63A9FF]" /> : <VolumeX className="w-4 h-4 text-[#AAB8CA]" />}
+              {audioEnabled ? <Volume2 className="w-4 h-4 text-[#c9a65e]" /> : <VolumeX className="w-4 h-4 text-[#a8a2c2]" />}
             </button>
             <button
               type="button"
@@ -247,7 +249,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               id="btn-mobile-menu-toggle"
               aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileMenuOpen}
-              className="p-2 rounded-xl bg-[#263B58]/80 border border-[#344B69] text-[#F4F7FB] hover:border-[#63A9FF] transition-colors cursor-pointer"
+              className="p-2 rounded-xl bg-[#161026]/80 border border-[#382c54] text-[#f6f4fc] hover:border-[#c9a65e] transition-colors cursor-pointer"
             >
               {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
             </button>
@@ -262,27 +264,27 @@ export const Navbar: React.FC<NavbarProps> = ({
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-[60] safe-top bg-[#101827]/98 pt-4 pb-24 px-6 flex flex-col justify-between overflow-y-auto lg:hidden"
+            className="fixed inset-0 z-[60] safe-top bg-[#07060d]/98 pt-4 pb-24 px-6 flex flex-col justify-between overflow-y-auto lg:hidden"
           >
             <div className="space-y-6">
-              <div className="flex items-center justify-between pb-3 border-b border-[#344B69]">
-                <span className="font-display font-black text-base tracking-tight text-[#F4F7FB]">
+              <div className="flex items-center justify-between pb-3 border-b border-[#382c54]">
+                <span className="font-display font-black text-base tracking-tight text-[#f6f4fc]">
                   {PERSONAL_INFO.primaryBrand}
                 </span>
                 <button
                   type="button"
                   onClick={() => setMobileMenuOpen(false)}
                   aria-label="Close navigation menu"
-                  className="p-2 rounded-xl bg-[#263B58] border border-[#344B69] text-[#F4F7FB] hover:border-[#63A9FF] transition-colors cursor-pointer"
+                  className="p-2 rounded-xl bg-[#161026] border border-[#382c54] text-[#f6f4fc] hover:border-[#c9a65e] transition-colors cursor-pointer"
                 >
                   <X className="w-4 h-4" />
                 </button>
               </div>
               <div>
-                <p className="text-[11px] font-mono uppercase tracking-wider text-[#AAB8CA] mb-3">
+                <p className="text-[11px] font-mono uppercase tracking-wider text-[#a8a2c2] mb-3">
                   More Pages
                 </p>
-                <div className="flex flex-col divide-y divide-[#344B69]/70">
+                <div className="flex flex-col divide-y divide-[#382c54]/70">
                   {(
                     [
                       { id: 'experience', label: 'Experience' },
@@ -296,11 +298,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                         href={getPathForPage(item.id)}
                         onClick={(e) => handleLinkClick(e, item.id)}
                         className={`text-left text-lg font-display font-bold py-3.5 transition-colors flex items-center justify-between cursor-pointer ${
-                          isActive ? 'text-[#63A9FF]' : 'text-[#F4F7FB] hover:text-[#8BC5FF]'
+                          isActive ? 'text-[#c9a65e]' : 'text-[#f6f4fc] hover:text-[#e0c37f]'
                         }`}
                       >
                         <span>{item.label}</span>
-                        <ArrowUpRight className="w-4 h-4 text-[#AAB8CA]" />
+                        <ArrowUpRight className="w-4 h-4 text-[#a8a2c2]" />
                       </a>
                     );
                   })}
@@ -308,7 +310,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               </div>
 
               <div>
-                <p className="text-[11px] font-mono uppercase tracking-wider text-[#AAB8CA] mb-2">
+                <p className="text-[11px] font-mono uppercase tracking-wider text-[#a8a2c2] mb-2">
                   Specialties &amp; Legal
                 </p>
                 <div className="grid grid-cols-2 gap-2 text-xs">
@@ -332,8 +334,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                         onClick={(e) => handleLinkClick(e, sub.id)}
                         className={`text-left px-3 py-2.5 rounded-xl border font-medium transition-colors cursor-pointer block ${
                           isSubActive
-                            ? 'bg-[#63A9FF]/18 border-[#63A9FF] text-[#63A9FF]'
-                            : 'bg-[#263B58]/80 border-[#344B69] text-[#F4F7FB] hover:border-[#63A9FF]'
+                            ? 'bg-[#c9a65e]/18 border-[#c9a65e] text-[#c9a65e]'
+                            : 'bg-[#161026]/80 border-[#382c54] text-[#f6f4fc] hover:border-[#c9a65e]'
                         }`}
                       >
                         {sub.label}
@@ -344,8 +346,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               </div>
             </div>
 
-            <div className="pt-6 border-t border-[#344B69]">
-              <p className="text-center text-xs text-[#AAB8CA] font-mono">
+            <div className="pt-6 border-t border-[#382c54]">
+              <p className="text-center text-xs text-[#a8a2c2] font-mono">
                 {PERSONAL_INFO.location} &bull; {PERSONAL_INFO.education.semester}
               </p>
             </div>

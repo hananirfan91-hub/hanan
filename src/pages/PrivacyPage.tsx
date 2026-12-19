@@ -23,12 +23,12 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
   };
 
   return (
-    <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10 text-[#B9D5F5]">
+    <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10 text-[#d4d0e6]">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <a
           href="/"
           onClick={handleHomeClick}
-          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#263B58]/80 border border-[#344B69] hover:border-[#63A9FF] text-xs font-semibold text-[#F4F7FB] hover:text-[#8BC5FF] transition-colors"
+          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#161026]/80 border border-[#382c54] hover:border-[#c9a65e] text-xs font-semibold text-[#f6f4fc] hover:text-[#e0c37f] transition-colors"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Home</span>
@@ -36,32 +36,32 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         <a
           href="/terms-and-conditions"
           onClick={handleTermsClick}
-          className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[#63A9FF] hover:text-[#8BC5FF] transition-colors"
+          className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[#c9a65e] hover:text-[#e0c37f] transition-colors"
         >
           <span>Terms and Conditions</span>
           <ArrowRight className="w-3.5 h-3.5" />
         </a>
       </div>
 
-      <header className="space-y-4 border-b border-[#344B69] pb-7">
-        <div className="flex items-center gap-2 text-[#63A9FF] text-xs font-mono font-semibold uppercase tracking-wider">
+      <header className="space-y-4 border-b border-[#382c54] pb-7">
+        <div className="flex items-center gap-2 text-[#c9a65e] text-xs font-mono font-semibold uppercase tracking-wider">
           <ShieldCheck className="w-4 h-4" />
           <span>Legal Documentation</span>
         </div>
-        <h1 className="text-3xl sm:text-5xl font-black font-display text-[#F4F7FB] tracking-tight">
+        <h1 className="text-3xl sm:text-5xl font-black font-display text-[#f6f4fc] tracking-tight">
           Privacy Policy
         </h1>
-        <p className="text-xs font-mono text-[#AAB8CA]">
+        <p className="text-xs font-mono text-[#a8a2c2]">
           Last Updated: December 4, 2026
         </p>
-        <p className="text-sm sm:text-base text-[#B9D5F5] leading-relaxed">
+        <p className="text-sm sm:text-base text-[#d4d0e6] leading-relaxed">
           Welcome to the personal portfolio website of Hanan Irfan. Your privacy is important to me. This Privacy Policy explains how information may be collected, used, stored, and protected when you visit this website, use its features, or communicate with me.
         </p>
       </header>
 
       <div className="space-y-8 text-sm sm:text-[15px] leading-relaxed">
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             1. Information We Collect
           </h2>
           <p>
@@ -81,7 +81,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             2. How Information Is Used
           </h2>
           <p>Information may be used to:</p>
@@ -96,7 +96,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             3. Cookies and Analytics
           </h2>
           <p>
@@ -108,7 +108,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             4. Third-Party Services
           </h2>
           <p>
@@ -120,7 +120,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             5. Information Sharing
           </h2>
           <p>I do not sell visitors&apos; personal information.</p>
@@ -130,7 +130,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             6. Data Security
           </h2>
           <p>
@@ -139,7 +139,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             7. Data Retention
           </h2>
           <p>
@@ -148,7 +148,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             8. Children&apos;s Privacy
           </h2>
           <p>
@@ -157,7 +157,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             9. Your Privacy Rights
           </h2>
           <p>
@@ -169,7 +169,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             10. External Links
           </h2>
           <p>
@@ -178,7 +178,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             11. Changes to This Privacy Policy
           </h2>
           <p>
@@ -187,44 +187,44 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
         </section>
 
         <section className="space-y-4">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             12. Contact Information
           </h2>
           <div className="p-5 sm:p-6 rounded-2xl surface-card space-y-3">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
               <div>
-                <span className="text-xs font-mono text-[#AAB8CA] block">Name</span>
-                <span className="font-bold text-[#F4F7FB]">{PERSONAL_INFO.name}</span>
+                <span className="text-xs font-mono text-[#a8a2c2] block">Name</span>
+                <span className="font-bold text-[#f6f4fc]">{PERSONAL_INFO.name}</span>
               </div>
               <div>
-                <span className="text-xs font-mono text-[#AAB8CA] block">Email</span>
+                <span className="text-xs font-mono text-[#a8a2c2] block">Email</span>
                 <a
                   href={`mailto:${PERSONAL_INFO.email}`}
-                  className="text-[#63A9FF] hover:text-[#8BC5FF] underline inline-flex items-center gap-1.5 font-medium break-all"
+                  className="text-[#c9a65e] hover:text-[#e0c37f] underline inline-flex items-center gap-1.5 font-medium break-all"
                 >
                   <Mail className="w-3.5 h-3.5 shrink-0" />
                   <span>{PERSONAL_INFO.email}</span>
                 </a>
               </div>
               <div>
-                <span className="text-xs font-mono text-[#AAB8CA] block">Website</span>
+                <span className="text-xs font-mono text-[#a8a2c2] block">Website</span>
                 <a
                   href="https://hanan56.vercel.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#63A9FF] hover:text-[#8BC5FF] underline inline-flex items-center gap-1.5 font-medium"
+                  className="text-[#c9a65e] hover:text-[#e0c37f] underline inline-flex items-center gap-1.5 font-medium"
                 >
                   <Globe2 className="w-3.5 h-3.5 shrink-0" />
                   <span>https://hanan56.vercel.app</span>
                 </a>
               </div>
               <div>
-                <span className="text-xs font-mono text-[#AAB8CA] block">LinkedIn</span>
+                <span className="text-xs font-mono text-[#a8a2c2] block">LinkedIn</span>
                 <a
                   href="https://linkedin.com/in/hananirfan"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#63A9FF] hover:text-[#8BC5FF] underline inline-flex items-center gap-1.5 font-medium"
+                  className="text-[#c9a65e] hover:text-[#e0c37f] underline inline-flex items-center gap-1.5 font-medium"
                 >
                   <span>https://linkedin.com/in/hananirfan</span>
                   <ExternalLink className="w-3.5 h-3.5 shrink-0" />
@@ -233,17 +233,17 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
             </div>
           </div>
 
-          <p className="text-sm font-medium text-[#F4F7FB] pt-1">
+          <p className="text-sm font-medium text-[#f6f4fc] pt-1">
             By using this website, you acknowledge that you have read this Privacy Policy.
           </p>
         </section>
       </div>
 
-      <footer className="pt-6 border-t border-[#344B69] flex flex-wrap items-center justify-between gap-3">
+      <footer className="pt-6 border-t border-[#382c54] flex flex-wrap items-center justify-between gap-3">
         <a
           href="/"
           onClick={handleHomeClick}
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] text-xs font-bold transition-colors"
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#c9a65e] hover:bg-[#e0c37f] text-[#07060d] text-xs font-bold transition-colors"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Home</span>
@@ -252,7 +252,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onNavigate }) => {
           <button
             type="button"
             onClick={() => onNavigate('contact')}
-            className="px-4 py-2.5 rounded-xl bg-[#263B58]/80 border border-[#344B69] hover:border-[#63A9FF] text-[#F4F7FB] hover:text-[#8BC5FF] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
+            className="px-4 py-2.5 rounded-xl bg-[#161026]/80 border border-[#382c54] hover:border-[#c9a65e] text-[#f6f4fc] hover:text-[#e0c37f] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
           >
             <span>Contact Hanan Irfan</span>
             <ArrowRight className="w-3.5 h-3.5" />

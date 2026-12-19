@@ -70,15 +70,15 @@ export const InteractiveToolsEngine: React.FC = () => {
   };
 
   return (
-    <div className="rounded-2xl p-6 border border-[#344B69] bg-[#101827]/80 text-left my-6">
-      <div className="flex items-center justify-between pb-4 mb-5 border-b border-[#344B69] flex-wrap gap-3">
+    <div className="rounded-2xl p-6 border border-[#382c54] bg-[#07060d]/80 text-left my-6">
+      <div className="flex items-center justify-between pb-4 mb-5 border-b border-[#382c54] flex-wrap gap-3">
         <div className="flex items-center gap-2">
-          <Wrench className="w-5 h-5 text-[#63A9FF]" />
-          <h3 className="text-base sm:text-lg font-bold font-display text-[#F4F7FB]">
+          <Wrench className="w-5 h-5 text-[#c9a65e]" />
+          <h3 className="text-base sm:text-lg font-bold font-display text-[#f6f4fc]">
             Free Tools Hub — Interactive Preview
           </h3>
         </div>
-        <span className="text-xs text-[#63A9FF] font-mono">
+        <span className="text-xs text-[#c9a65e] font-mono">
           Client-Side Processing
         </span>
       </div>
@@ -102,8 +102,8 @@ export const InteractiveToolsEngine: React.FC = () => {
             }}
             className={`flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
               activeTab === id
-                ? 'bg-[#63A9FF] text-[#101827] font-bold'
-                : 'bg-[#263B58]/80 border border-[#344B69] text-[#B9D5F5] hover:text-[#F4F7FB] hover:border-[#63A9FF]'
+                ? 'bg-[#c9a65e] text-[#07060d] font-bold'
+                : 'bg-[#161026]/80 border border-[#382c54] text-[#d4d0e6] hover:text-[#f6f4fc] hover:border-[#c9a65e]'
             }`}
           >
             <Icon className="w-4 h-4" /> {label}
@@ -114,17 +114,17 @@ export const InteractiveToolsEngine: React.FC = () => {
       {activeTab === 'json' && (
         <div className="space-y-4">
           <div>
-            <label className="block text-xs font-medium text-[#B9D5F5] mb-1.5">Unformatted JSON:</label>
+            <label className="block text-xs font-medium text-[#d4d0e6] mb-1.5">Unformatted JSON:</label>
             <textarea
               value={jsonInput}
               onChange={(e) => setJsonInput(e.target.value)}
-              className="w-full h-24 p-3 bg-[#101827] border border-[#344B69] rounded-xl font-mono text-xs text-[#F4F7FB] focus:outline-none focus:border-[#63A9FF]"
+              className="w-full h-24 p-3 bg-[#07060d] border border-[#382c54] rounded-xl font-mono text-xs text-[#f6f4fc] focus:outline-none focus:border-[#c9a65e]"
             />
           </div>
           <button
             type="button"
             onClick={handleFormatJson}
-            className="px-4 py-2 bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] rounded-xl text-xs font-bold transition-colors cursor-pointer"
+            className="px-4 py-2 bg-[#c9a65e] hover:bg-[#e0c37f] text-[#07060d] rounded-xl text-xs font-bold transition-colors cursor-pointer"
           >
             Format &amp; Validate JSON
           </button>
@@ -136,17 +136,17 @@ export const InteractiveToolsEngine: React.FC = () => {
           {jsonOutput && (
             <div className="relative">
               <div className="flex items-center justify-between mb-1.5">
-                <span className="text-xs text-[#63A9FF] font-mono font-semibold">Formatted JSON:</span>
+                <span className="text-xs text-[#c9a65e] font-mono font-semibold">Formatted JSON:</span>
                 <button
                   type="button"
                   onClick={() => copyToClipboard(jsonOutput)}
-                  className="flex items-center gap-1 text-xs text-[#B9D5F5] hover:text-[#F4F7FB] cursor-pointer"
+                  className="flex items-center gap-1 text-xs text-[#d4d0e6] hover:text-[#f6f4fc] cursor-pointer"
                 >
-                  {copied ? <Check className="w-3.5 h-3.5 text-[#63A9FF]" /> : <Copy className="w-3.5 h-3.5" />}
+                  {copied ? <Check className="w-3.5 h-3.5 text-[#c9a65e]" /> : <Copy className="w-3.5 h-3.5" />}
                   {copied ? 'Copied' : 'Copy'}
                 </button>
               </div>
-              <pre className="p-3 bg-[#101827] border border-[#344B69] rounded-xl font-mono text-xs text-[#F4F7FB] overflow-x-auto max-h-40">
+              <pre className="p-3 bg-[#07060d] border border-[#382c54] rounded-xl font-mono text-xs text-[#f6f4fc] overflow-x-auto max-h-40">
                 {jsonOutput}
               </pre>
             </div>
@@ -158,31 +158,31 @@ export const InteractiveToolsEngine: React.FC = () => {
         <div className="space-y-4">
           <div className="flex flex-wrap items-center gap-4">
             <div>
-              <label className="block text-xs text-[#B9D5F5] mb-1">Length: {passLength}</label>
+              <label className="block text-xs text-[#d4d0e6] mb-1">Length: {passLength}</label>
               <input
                 type="range"
                 min="8"
                 max="32"
                 value={passLength}
                 onChange={(e) => setPassLength(Number(e.target.value))}
-                className="w-36 accent-[#63A9FF]"
+                className="w-36 accent-[#c9a65e]"
               />
             </div>
-            <label className="flex items-center gap-2 text-xs text-[#B9D5F5] cursor-pointer">
+            <label className="flex items-center gap-2 text-xs text-[#d4d0e6] cursor-pointer">
               <input
                 type="checkbox"
                 checked={useNumbers}
                 onChange={(e) => setUseNumbers(e.target.checked)}
-                className="accent-[#63A9FF] rounded"
+                className="accent-[#c9a65e] rounded"
               />
               Include Numbers
             </label>
-            <label className="flex items-center gap-2 text-xs text-[#B9D5F5] cursor-pointer">
+            <label className="flex items-center gap-2 text-xs text-[#d4d0e6] cursor-pointer">
               <input
                 type="checkbox"
                 checked={useSymbols}
                 onChange={(e) => setUseSymbols(e.target.checked)}
-                className="accent-[#63A9FF] rounded"
+                className="accent-[#c9a65e] rounded"
               />
               Include Symbols
             </label>
@@ -190,19 +190,19 @@ export const InteractiveToolsEngine: React.FC = () => {
           <button
             type="button"
             onClick={handleGeneratePassword}
-            className="px-4 py-2 bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] rounded-xl text-xs font-bold transition-colors cursor-pointer"
+            className="px-4 py-2 bg-[#c9a65e] hover:bg-[#e0c37f] text-[#07060d] rounded-xl text-xs font-bold transition-colors cursor-pointer"
           >
             Generate Password
           </button>
           {generatedPass && (
-            <div className="flex items-center justify-between p-3 bg-[#101827] border border-[#344B69] rounded-xl font-mono text-sm text-[#F4F7FB]">
+            <div className="flex items-center justify-between p-3 bg-[#07060d] border border-[#382c54] rounded-xl font-mono text-sm text-[#f6f4fc]">
               <span className="break-all">{generatedPass}</span>
               <button
                 type="button"
                 onClick={() => copyToClipboard(generatedPass)}
-                className="p-1.5 hover:bg-[#263B58] rounded-lg text-[#B9D5F5] hover:text-[#F4F7FB] transition-colors ml-2 cursor-pointer"
+                className="p-1.5 hover:bg-[#161026] rounded-lg text-[#d4d0e6] hover:text-[#f6f4fc] transition-colors ml-2 cursor-pointer"
               >
-                {copied ? <Check className="w-4 h-4 text-[#63A9FF]" /> : <Copy className="w-4 h-4" />}
+                {copied ? <Check className="w-4 h-4 text-[#c9a65e]" /> : <Copy className="w-4 h-4" />}
               </button>
             </div>
           )}
@@ -214,27 +214,27 @@ export const InteractiveToolsEngine: React.FC = () => {
           <textarea
             value={textInput}
             onChange={(e) => setTextInput(e.target.value)}
-            className="w-full h-20 p-3 bg-[#101827] border border-[#344B69] rounded-xl font-mono text-xs text-[#F4F7FB] focus:outline-none focus:border-[#63A9FF]"
+            className="w-full h-20 p-3 bg-[#07060d] border border-[#382c54] rounded-xl font-mono text-xs text-[#f6f4fc] focus:outline-none focus:border-[#c9a65e]"
           />
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
               onClick={() => setCaseOutput(textInput.toUpperCase())}
-              className="px-3 py-1.5 bg-[#263B58]/80 border border-[#344B69] hover:border-[#63A9FF] text-xs text-[#F4F7FB] rounded-lg transition-colors cursor-pointer"
+              className="px-3 py-1.5 bg-[#161026]/80 border border-[#382c54] hover:border-[#c9a65e] text-xs text-[#f6f4fc] rounded-lg transition-colors cursor-pointer"
             >
               UPPERCASE
             </button>
             <button
               type="button"
               onClick={() => setCaseOutput(textInput.toLowerCase())}
-              className="px-3 py-1.5 bg-[#263B58]/80 border border-[#344B69] hover:border-[#63A9FF] text-xs text-[#F4F7FB] rounded-lg transition-colors cursor-pointer"
+              className="px-3 py-1.5 bg-[#161026]/80 border border-[#382c54] hover:border-[#c9a65e] text-xs text-[#f6f4fc] rounded-lg transition-colors cursor-pointer"
             >
               lowercase
             </button>
             <button
               type="button"
               onClick={() => setCaseOutput(textInput.replace(/\b\w/g, (c) => c.toUpperCase()))}
-              className="px-3 py-1.5 bg-[#263B58]/80 border border-[#344B69] hover:border-[#63A9FF] text-xs text-[#F4F7FB] rounded-lg transition-colors cursor-pointer"
+              className="px-3 py-1.5 bg-[#161026]/80 border border-[#382c54] hover:border-[#c9a65e] text-xs text-[#f6f4fc] rounded-lg transition-colors cursor-pointer"
             >
               Title Case
             </button>
@@ -245,24 +245,24 @@ export const InteractiveToolsEngine: React.FC = () => {
                   textInput.toLowerCase().replace(/[^a-zA-Z0-9]+(.)/g, (_, chr: string) => chr.toUpperCase())
                 )
               }
-              className="px-3 py-1.5 bg-[#263B58]/80 border border-[#344B69] hover:border-[#63A9FF] text-xs text-[#F4F7FB] rounded-lg transition-colors cursor-pointer"
+              className="px-3 py-1.5 bg-[#161026]/80 border border-[#382c54] hover:border-[#c9a65e] text-xs text-[#f6f4fc] rounded-lg transition-colors cursor-pointer"
             >
               camelCase
             </button>
           </div>
           {caseOutput && (
-            <div className="p-3 bg-[#101827] border border-[#344B69] rounded-xl font-mono text-xs text-[#F4F7FB] flex items-center justify-between">
+            <div className="p-3 bg-[#07060d] border border-[#382c54] rounded-xl font-mono text-xs text-[#f6f4fc] flex items-center justify-between">
               <span>{caseOutput}</span>
               <button
                 type="button"
                 onClick={() => copyToClipboard(caseOutput)}
-                className="text-[#B9D5F5] hover:text-[#F4F7FB] ml-2 cursor-pointer"
+                className="text-[#d4d0e6] hover:text-[#f6f4fc] ml-2 cursor-pointer"
               >
-                {copied ? <Check className="w-3.5 h-3.5 text-[#63A9FF]" /> : <Copy className="w-3.5 h-3.5" />}
+                {copied ? <Check className="w-3.5 h-3.5 text-[#c9a65e]" /> : <Copy className="w-3.5 h-3.5" />}
               </button>
             </div>
           )}
-          <div className="text-[11px] text-[#AAB8CA] font-mono">
+          <div className="text-[11px] text-[#a8a2c2] font-mono">
             Words: {textInput.trim() ? textInput.trim().split(/\s+/).length : 0} &bull; Characters: {textInput.length}
           </div>
         </div>
@@ -273,33 +273,33 @@ export const InteractiveToolsEngine: React.FC = () => {
           <textarea
             value={b64Input}
             onChange={(e) => setB64Input(e.target.value)}
-            className="w-full h-20 p-3 bg-[#101827] border border-[#344B69] rounded-xl font-mono text-xs text-[#F4F7FB] focus:outline-none focus:border-[#63A9FF]"
+            className="w-full h-20 p-3 bg-[#07060d] border border-[#382c54] rounded-xl font-mono text-xs text-[#f6f4fc] focus:outline-none focus:border-[#c9a65e]"
           />
           <div className="flex gap-2">
             <button
               type="button"
               onClick={handleBase64Encode}
-              className="px-4 py-2 bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] rounded-xl text-xs font-bold transition-colors cursor-pointer"
+              className="px-4 py-2 bg-[#c9a65e] hover:bg-[#e0c37f] text-[#07060d] rounded-xl text-xs font-bold transition-colors cursor-pointer"
             >
               Encode Base64
             </button>
             <button
               type="button"
               onClick={handleBase64Decode}
-              className="px-4 py-2 bg-[#263B58]/80 hover:bg-[#263B58] border border-[#344B69] hover:border-[#63A9FF] text-[#F4F7FB] rounded-xl text-xs font-semibold transition-colors cursor-pointer"
+              className="px-4 py-2 bg-[#161026]/80 hover:bg-[#161026] border border-[#382c54] hover:border-[#c9a65e] text-[#f6f4fc] rounded-xl text-xs font-semibold transition-colors cursor-pointer"
             >
               Decode Base64
             </button>
           </div>
           {b64Output && (
-            <div className="p-3 bg-[#101827] border border-[#344B69] rounded-xl font-mono text-xs text-[#F4F7FB] flex items-center justify-between break-all">
+            <div className="p-3 bg-[#07060d] border border-[#382c54] rounded-xl font-mono text-xs text-[#f6f4fc] flex items-center justify-between break-all">
               <span>{b64Output}</span>
               <button
                 type="button"
                 onClick={() => copyToClipboard(b64Output)}
-                className="text-[#B9D5F5] hover:text-[#F4F7FB] ml-2 cursor-pointer"
+                className="text-[#d4d0e6] hover:text-[#f6f4fc] ml-2 cursor-pointer"
               >
-                {copied ? <Check className="w-3.5 h-3.5 text-[#63A9FF]" /> : <Copy className="w-3.5 h-3.5" />}
+                {copied ? <Check className="w-3.5 h-3.5 text-[#c9a65e]" /> : <Copy className="w-3.5 h-3.5" />}
               </button>
             </div>
           )}

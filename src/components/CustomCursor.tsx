@@ -73,7 +73,7 @@ export const CustomCursor: React.FC = () => {
       {/* Primary Dot */}
       <div
         ref={dotElRef}
-        className="fixed top-0 left-0 w-2 h-2 bg-[#63A9FF] rounded-full pointer-events-none z-[9999] will-change-transform"
+        className="fixed top-0 left-0 w-2 h-2 bg-[#c9a65e] rounded-full pointer-events-none z-[9999] will-change-transform"
         style={{
           transform: 'translate3d(-100px, -100px, 0)'
         }}
@@ -83,8 +83,8 @@ export const CustomCursor: React.FC = () => {
         ref={auraElRef}
         className={`fixed top-0 left-0 rounded-full pointer-events-none z-[9998] transition-all duration-300 border will-change-transform ${
           isHovered
-            ? 'w-12 h-12 border-[#8BC5FF]/80 bg-[#63A9FF]/12 shadow-[0_0_20px_rgba(99,169,255,0.28)]'
-            : 'w-8 h-8 border-[#63A9FF]/45 bg-transparent'
+            ? 'w-12 h-12 border-[#e0c37f]/80 bg-[#c9a65e]/12 shadow-[0_0_20px_rgba(201,166,94,0.28)]'
+            : 'w-8 h-8 border-[#c9a65e]/45 bg-transparent'
         }`}
         style={{
           transform: 'translate3d(-100px, -100px, 0)'

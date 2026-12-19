@@ -29,12 +29,12 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
   };
 
   return (
-    <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10 text-[#B9D5F5]">
+    <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10 text-[#d4d0e6]">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <a
           href="/"
           onClick={(e) => handleNav(e, 'home')}
-          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#263B58]/80 border border-[#344B69] hover:border-[#63A9FF] text-xs font-semibold text-[#F4F7FB] hover:text-[#8BC5FF] transition-colors"
+          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#161026]/80 border border-[#382c54] hover:border-[#c9a65e] text-xs font-semibold text-[#f6f4fc] hover:text-[#e0c37f] transition-colors"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Home</span>
@@ -49,39 +49,39 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </a>
       </div>
 
-      <header className="space-y-4 border-b border-[#344B69] pb-7">
+      <header className="space-y-4 border-b border-[#382c54] pb-7">
         <div className="flex flex-wrap items-center gap-2 text-xs font-mono font-semibold uppercase tracking-wider">
           <span className="inline-flex items-center gap-1.5 text-[#A78BFA]">
             <Gamepad2 className="w-4 h-4" />
             <span>BLOCK MASTER Game Project</span>
           </span>
-          <span aria-hidden="true" className="text-[#344B69]">
+          <span aria-hidden="true" className="text-[#382c54]">
             &middot;
           </span>
-          <span className="inline-flex items-center gap-1.5 text-[#63A9FF]">
+          <span className="inline-flex items-center gap-1.5 text-[#c9a65e]">
             <ShieldCheck className="w-4 h-4" />
             <span>Privacy Policy</span>
           </span>
         </div>
 
-        <h1 className="text-3xl sm:text-5xl font-black font-display text-[#F4F7FB] tracking-tight">
+        <h1 className="text-3xl sm:text-5xl font-black font-display text-[#f6f4fc] tracking-tight">
           Privacy Policy — BLOCK MASTER
         </h1>
 
-        <p className="text-xs font-mono text-[#AAB8CA]">
+        <p className="text-xs font-mono text-[#a8a2c2]">
           Last Updated: December 4, 2026 &bull; Developer: {PERSONAL_INFO.name}
         </p>
 
-        <p className="text-sm sm:text-base text-[#B9D5F5] leading-relaxed">
+        <p className="text-sm sm:text-base text-[#d4d0e6] leading-relaxed">
           This Privacy Policy explains how information is handled when you download, install, test, or play the{' '}
-          <strong className="text-[#F4F7FB]">BLOCK MASTER</strong> mobile block puzzle game developed by{' '}
-          <strong className="text-[#F4F7FB]">{PERSONAL_INFO.name}</strong> and distributed through Google Play (including Closed Testing and public releases).
+          <strong className="text-[#f6f4fc]">BLOCK MASTER</strong> mobile block puzzle game developed by{' '}
+          <strong className="text-[#f6f4fc]">{PERSONAL_INFO.name}</strong> and distributed through Google Play (including Closed Testing and public releases).
         </p>
       </header>
 
       <div className="space-y-8 text-sm sm:text-[15px] leading-relaxed">
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             1. Overview &amp; Game Data Principles
           </h2>
           <p>
@@ -90,7 +90,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             2. Information Stored Locally on Your Device
           </h2>
           <p>
@@ -106,7 +106,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             3. Closed Testing &amp; Voluntary Feedback
           </h2>
           <p>
@@ -123,7 +123,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             4. Platform Diagnostics &amp; Third-Party Services
           </h2>
           <p>
@@ -135,7 +135,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             5. Device Permissions
           </h2>
           <p>
@@ -144,7 +144,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             6. Information Sharing &amp; Security
           </h2>
           <p>
@@ -156,7 +156,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             7. Data Retention &amp; Your Controls
           </h2>
           <p>
@@ -168,7 +168,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             8. Children&apos;s Privacy
           </h2>
           <p>
@@ -177,7 +177,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             9. Changes to This Privacy Policy
           </h2>
           <p>
@@ -186,36 +186,36 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
         </section>
 
         <section className="space-y-4">
-          <h2 className="text-lg sm:text-xl font-bold font-display text-[#F4F7FB]">
+          <h2 className="text-lg sm:text-xl font-bold font-display text-[#f6f4fc]">
             10. Developer Contact Information
           </h2>
           <div className="p-5 sm:p-6 rounded-2xl surface-card space-y-3">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
               <div>
-                <span className="text-xs font-mono text-[#AAB8CA] block">Developer</span>
-                <span className="font-bold text-[#F4F7FB]">{PERSONAL_INFO.name}</span>
+                <span className="text-xs font-mono text-[#a8a2c2] block">Developer</span>
+                <span className="font-bold text-[#f6f4fc]">{PERSONAL_INFO.name}</span>
               </div>
               <div>
-                <span className="text-xs font-mono text-[#AAB8CA] block">Game Project</span>
+                <span className="text-xs font-mono text-[#a8a2c2] block">Game Project</span>
                 <span className="font-bold text-[#A78BFA]">BLOCK MASTER</span>
               </div>
               <div>
-                <span className="text-xs font-mono text-[#AAB8CA] block">Support Email</span>
+                <span className="text-xs font-mono text-[#a8a2c2] block">Support Email</span>
                 <a
                   href={`mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent('BLOCK MASTER Privacy Inquiry')}`}
-                  className="text-[#63A9FF] hover:text-[#8BC5FF] underline inline-flex items-center gap-1.5 font-medium break-all"
+                  className="text-[#c9a65e] hover:text-[#e0c37f] underline inline-flex items-center gap-1.5 font-medium break-all"
                 >
                   <Mail className="w-3.5 h-3.5 shrink-0" />
                   <span>{PERSONAL_INFO.email}</span>
                 </a>
               </div>
               <div>
-                <span className="text-xs font-mono text-[#AAB8CA] block">Portfolio Website</span>
+                <span className="text-xs font-mono text-[#a8a2c2] block">Portfolio Website</span>
                 <a
                   href="https://hanan56.vercel.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#63A9FF] hover:text-[#8BC5FF] underline inline-flex items-center gap-1.5 font-medium"
+                  className="text-[#c9a65e] hover:text-[#e0c37f] underline inline-flex items-center gap-1.5 font-medium"
                 >
                   <Globe2 className="w-3.5 h-3.5 shrink-0" />
                   <span>https://hanan56.vercel.app</span>
@@ -225,17 +225,17 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
             </div>
           </div>
 
-          <p className="text-sm font-medium text-[#F4F7FB] pt-1">
+          <p className="text-sm font-medium text-[#f6f4fc] pt-1">
             By installing or playing BLOCK MASTER, you acknowledge that you have read this Privacy Policy.
           </p>
         </section>
       </div>
 
-      <footer className="pt-6 border-t border-[#344B69] flex flex-wrap items-center justify-between gap-3">
+      <footer className="pt-6 border-t border-[#382c54] flex flex-wrap items-center justify-between gap-3">
         <a
           href="/"
           onClick={(e) => handleNav(e, 'home')}
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#63A9FF] hover:bg-[#8BC5FF] text-[#101827] text-xs font-bold transition-colors"
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#c9a65e] hover:bg-[#e0c37f] text-[#07060d] text-xs font-bold transition-colors"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Home</span>
@@ -244,7 +244,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
           <a
             href="/block-master/terms-and-conditions"
             onClick={(e) => handleNav(e, 'block-master-terms-and-conditions')}
-            className="px-4 py-2.5 rounded-xl bg-[#263B58]/80 border border-[#344B69] hover:border-[#A78BFA] text-[#F4F7FB] hover:text-[#DDD6FE] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
+            className="px-4 py-2.5 rounded-xl bg-[#161026]/80 border border-[#382c54] hover:border-[#A78BFA] text-[#f6f4fc] hover:text-[#DDD6FE] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
           >
             <span>BLOCK MASTER Terms</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -252,7 +252,7 @@ export const BlockMasterPrivacyPage: React.FC<BlockMasterPrivacyPageProps> = ({
           <a
             href="/privacy-policy"
             onClick={(e) => handleNav(e, 'privacy-policy')}
-            className="px-4 py-2.5 rounded-xl bg-[#263B58]/80 border border-[#344B69] hover:border-[#63A9FF] text-[#F4F7FB] hover:text-[#8BC5FF] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
+            className="px-4 py-2.5 rounded-xl bg-[#161026]/80 border border-[#382c54] hover:border-[#c9a65e] text-[#f6f4fc] hover:text-[#e0c37f] text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
           >
             <span>Portfolio Privacy Policy</span>
             <ArrowRight className="w-3.5 h-3.5" />

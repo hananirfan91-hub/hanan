@@ -215,6 +215,9 @@ export default defineConfig(() => {
             if (id.includes('/node_modules/lenis/') || id.includes('/node_modules/gsap/')) {
               return 'vendor-scroll';
             }
+            if (id.includes('/node_modules/three/')) {
+              return 'vendor-three';
+            }
           },
         },
       },

@@ -16,9 +16,9 @@ interface Snowflake {
 }
 
 const TINT_RGB: Record<Snowflake['tint'], string> = {
-  white: '244, 247, 251', // #F4F7FB
-  ice: '185, 213, 245',   // #B9D5F5
-  blue: '139, 197, 255',  // #8BC5FF
+  white: '244, 247, 251', // #f6f4fc
+  ice: '185, 213, 245',   // #d4d0e6
+  blue: '139, 197, 255',  // #e0c37f
 };
 
 function createFlake(width: number, height: number, spawnAtTop = false): Snowflake {
